@@ -1,0 +1,600 @@
+{
+  "slug": "wa-seattle",
+  "city": "Seattle",
+  "citySlug": "seattle",
+  "state": "WA",
+  "stateName": "Washington",
+  "focus": "City of Seattle — Downtown, South Lake Union, Lower Queen Anne, Interbay, Capitol Hill, First Hill, Ballard, Fremont, Wallingford, Roosevelt, North Seattle near Northgate, West Seattle and Othello",
+  "lastUpdated": "2026-11-28",
+  "intro": "This first Seattle page covers 14 UPS Store locations inside the city whose official location and mailbox-services pages list staffed hours and package acceptance from all carriers — from Downtown and South Lake Union to Capitol Hill, Ballard, Fremont, Wallingford, Roosevelt, North Seattle, West Seattle and Othello. 11 of the 14 publish Sunday hours, and 9 stay open until 7:00 PM on weekdays. None of these stores’ own pages confirm 24-hour lobby access or publish mailbox prices, so ask about both. It is not a complete inventory: independent pack-and-ship stores, USPS Premium PO Boxes, and Bellevue, Shoreline or Burien storefronts are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+  "listings": [
+    {
+      "name": "The UPS Store — 10002 Aurora Ave North",
+      "area": "North Seattle · Aurora Ave N near Northgate (98133)",
+      "address": "10002 Aurora Ave North, Ste 36, Seattle, WA 98133",
+      "phone": "(206) 527-5065",
+      "website": "https://locations.theupsstore.com/wa/seattle/10002-aurora-ave-north",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/10002-aurora-ave-north/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day, January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/wa/seattle/10002-aurora-ave-north"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/wa/seattle/10002-aurora-ave-north/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store — 1037 NE 65th St",
+      "area": "Roosevelt · NE 65th St (98115)",
+      "address": "1037 NE 65th St, Seattle, WA 98115",
+      "phone": "(206) 528-7447",
+      "website": "https://locations.theupsstore.com/wa/seattle/1037-ne-65th-st",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/1037-ne-65th-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day, January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/wa/seattle/1037-ne-65th-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/wa/seattle/1037-ne-65th-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store — 1416 NW 46th St",
+      "area": "Ballard · NW 46th St (98107)",
+      "address": "1416 NW 46th St, Ste 105, Seattle, WA 98107",
+      "phone": "(206) 784-5514",
+      "website": "https://locations.theupsstore.com/wa/seattle/1416-nw-46th-st",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/1416-nw-46th-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:00 AM–7:00 PM",
+        "sunday": "10:00 AM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day, January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/wa/seattle/1416-nw-46th-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/wa/seattle/1416-nw-46th-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store — 1425 Broadway",
+      "area": "Capitol Hill / First Hill · Broadway (98122)",
+      "address": "1425 Broadway, Seattle, WA 98122",
+      "phone": "(206) 324-5600",
+      "website": "https://locations.theupsstore.com/wa/seattle/1425-broadway",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/1425-broadway/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–7:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day, January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/wa/seattle/1425-broadway"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/wa/seattle/1425-broadway/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store — 1570 W Armory Way",
+      "area": "Interbay · W Armory Way (98119)",
+      "address": "1570 W Armory Way, Ste 101, Seattle, WA 98119",
+      "phone": "(206) 432-9198",
+      "website": "https://locations.theupsstore.com/wa/seattle/1570-w-armory-way",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/1570-w-armory-way/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day, January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/wa/seattle/1570-w-armory-way"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/wa/seattle/1570-w-armory-way/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store — 1700 7th Ave",
+      "area": "Downtown · 7th Ave (98101)",
+      "address": "1700 7th Ave, Ste 116, Seattle, WA 98101",
+      "phone": "(206) 624-1550",
+      "website": "https://locations.theupsstore.com/wa/seattle/1700-7th-ave",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/1700-7th-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "10:00 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day, January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/wa/seattle/1700-7th-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/wa/seattle/1700-7th-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store — 2311 N 45th St",
+      "area": "Wallingford · N 45th St (98103)",
+      "address": "2311 N 45th St, Seattle, WA 98103",
+      "phone": "(206) 522-1971",
+      "website": "https://locations.theupsstore.com/wa/seattle/2311-n-45th-st",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/2311-n-45th-st/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day, January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/wa/seattle/2311-n-45th-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/wa/seattle/2311-n-45th-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store — 24 Roy St",
+      "area": "Lower Queen Anne / Uptown · Roy St (98109)",
+      "address": "24 Roy St, Seattle, WA 98109",
+      "phone": "(206) 282-2888",
+      "website": "https://locations.theupsstore.com/wa/seattle/24-roy-st",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/24-roy-st/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:30 AM–5:30 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day, January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/wa/seattle/24-roy-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/wa/seattle/24-roy-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store — 2600 Southwest Barton St",
+      "area": "West Seattle · SW Barton St (98126)",
+      "address": "2600 Southwest Barton St, Suite A-8, Seattle, WA 98126",
+      "phone": "(206) 900-7155",
+      "website": "https://locations.theupsstore.com/wa/seattle/2600-southwest-barton-st",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/2600-southwest-barton-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day, January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/wa/seattle/2600-southwest-barton-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/wa/seattle/2600-southwest-barton-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store — 3518 Fremont Ave N",
+      "area": "Fremont · Fremont Ave N (98103)",
+      "address": "3518 Fremont Ave N, Seattle, WA 98103",
+      "phone": "(206) 547-4410",
+      "website": "https://locations.theupsstore.com/wa/seattle/3518-fremont-ave-n",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/3518-fremont-ave-n/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day, January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/wa/seattle/3518-fremont-ave-n"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/wa/seattle/3518-fremont-ave-n/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store — 3815 S Othello St",
+      "area": "Othello / Rainier Valley · S Othello St (98118)",
+      "address": "3815 S Othello St, Ste 100, Seattle, WA 98118",
+      "phone": "(206) 721-1262",
+      "website": "https://locations.theupsstore.com/wa/seattle/3815-s-othello-st",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/3815-s-othello-st/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day, January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/wa/seattle/3815-s-othello-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/wa/seattle/3815-s-othello-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store — 505 Broadway E",
+      "area": "Capitol Hill · Broadway E (98102)",
+      "address": "505 Broadway E, Seattle, WA 98102",
+      "phone": "(206) 860-0818",
+      "website": "https://locations.theupsstore.com/wa/seattle/505-broadway-e",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/505-broadway-e/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "11:30 AM–5:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day, January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/wa/seattle/505-broadway-e"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/wa/seattle/505-broadway-e/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store — 508 Yale Ave N",
+      "area": "South Lake Union · Yale Ave N (98109)",
+      "address": "508 Yale Ave N, Seattle, WA 98109",
+      "phone": "(206) 588-0901",
+      "website": "https://locations.theupsstore.com/wa/seattle/508-yale-ave-n",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/508-yale-ave-n/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "10:00 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day, January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/wa/seattle/508-yale-ave-n"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/wa/seattle/508-yale-ave-n/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "The UPS Store — 800 Fifth Ave",
+      "area": "Downtown · Fifth Ave (98104)",
+      "address": "800 Fifth Ave, Ste 101, Seattle, WA 98104",
+      "phone": "(206) 382-9177",
+      "website": "https://locations.theupsstore.com/wa/seattle/800-fifth-ave",
+      "bookingUrl": "https://locations.theupsstore.com/wa/seattle/800-fifth-ave/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–5:30 PM",
+        "tuesday": "9:00 AM–5:30 PM",
+        "wednesday": "9:00 AM–5:30 PM",
+        "thursday": "9:00 AM–5:30 PM",
+        "friday": "9:00 AM–5:30 PM",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day, January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/wa/seattle/800-fifth-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/wa/seattle/800-fifth-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    }
+  ]
+}
