@@ -1,0 +1,642 @@
+{
+  "slug": "mi-detroit",
+  "city": "Detroit",
+  "citySlug": "detroit",
+  "state": "MI",
+  "stateName": "Michigan",
+  "focus": "Detroit — Downtown, Midtown, Rivertown, Northwest Detroit and the East Side — plus nearby UPS Store locations in Dearborn, Dearborn Heights, Ferndale, Royal Oak, Oak Park, Southfield and Eastpointe",
+  "lastUpdated": "2026-11-29",
+  "intro": "This first Detroit page covers 15 UPS Store locations whose official location and mailbox-services pages list staffed hours and package acceptance from all carriers: 5 inside the city (Downtown in the Buhl Building, Midtown, Rivertown, Northwest Detroit on Grand River and the East Side on Seven Mile) and 10 in the suburbs just past the city line — Dearborn, Dearborn Heights, Ferndale, Royal Oak, Oak Park, Southfield and Eastpointe. 13 of the 15 publish Sunday hours, and 12 stay open until 7:00 PM or later on weekdays. None of these stores’ own pages confirm 24-hour lobby access or publish mailbox prices, so ask about both. It is not a complete inventory: independent pack-and-ship stores, USPS Premium PO Boxes, and Warren, Livonia or Grosse Pointe storefronts are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+  "listings": [
+    {
+      "name": "The UPS Store — 535 Griswold Street",
+      "area": "Downtown · Buhl Building, Griswold St (48226)",
+      "address": "535 Griswold Street, Suite 111, Detroit, MI 48226",
+      "phone": "(313) 963-7080",
+      "website": "https://locations.theupsstore.com/mi/detroit/535-griswold-street",
+      "bookingUrl": "https://locations.theupsstore.com/mi/detroit/535-griswold-street/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:30 PM",
+        "tuesday": "9:00 AM–7:30 PM",
+        "wednesday": "9:00 AM–7:30 PM",
+        "thursday": "9:00 AM–7:30 PM",
+        "friday": "9:00 AM–7:30 PM",
+        "saturday": "9:00 AM–2:30 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mi/detroit/535-griswold-street"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mi/detroit/535-griswold-street/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store — 4501 Woodward Ave",
+      "area": "Midtown · Woodward Ave (48201)",
+      "address": "4501 Woodward Ave, Ste 101-B, Detroit, MI 48201",
+      "phone": "(313) 656-4017",
+      "website": "https://locations.theupsstore.com/mi/detroit/4501-woodward-ave",
+      "bookingUrl": "https://locations.theupsstore.com/mi/detroit/4501-woodward-ave/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 19 as 9:30 AM – 3:30 PM and December 20 as 10:00 AM – 3:30 PM and December 21 as 8:30 AM – 7:30 PM and December 22 as 8:30 AM – 7:30 PM and December 23 as 8:30 AM – 7:30 PM and December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mi/detroit/4501-woodward-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mi/detroit/4501-woodward-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store — 269 Walker St",
+      "area": "Rivertown / East Riverfront · Walker St (48207)",
+      "address": "269 Walker St, Detroit, MI 48207",
+      "phone": "(313) 392-6000",
+      "website": "https://locations.theupsstore.com/mi/detroit/269-walker-st",
+      "bookingUrl": "https://locations.theupsstore.com/mi/detroit/269-walker-st/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "10:00 AM–6:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mi/detroit/269-walker-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mi/detroit/269-walker-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store — 18701 Grand River",
+      "area": "Northwest Detroit · Grand River Ave (48223)",
+      "address": "18701 Grand River, Detroit, MI 48223",
+      "phone": "(313) 659-0500",
+      "website": "https://locations.theupsstore.com/mi/detroit/18701-grand-river",
+      "bookingUrl": "https://locations.theupsstore.com/mi/detroit/18701-grand-river/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mi/detroit/18701-grand-river"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mi/detroit/18701-grand-river/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store — 7715 E Seven Mile Rd",
+      "area": "East Side · E Seven Mile Rd (48234)",
+      "address": "7715 E Seven Mile Rd, Detroit, MI 48234",
+      "phone": "(313) 826-0403",
+      "website": "https://locations.theupsstore.com/mi/detroit/7715-e-seven-mile-rd",
+      "bookingUrl": "https://locations.theupsstore.com/mi/detroit/7715-e-seven-mile-rd/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "10:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mi/detroit/7715-e-seven-mile-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mi/detroit/7715-e-seven-mile-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store — 3319 Greenfield Rd, Dearborn",
+      "area": "Dearborn · Greenfield Rd (48120)",
+      "address": "3319 Greenfield Rd, Dearborn, MI 48120",
+      "phone": "(313) 336-6099",
+      "website": "https://locations.theupsstore.com/mi/dearborn/3319-greenfield-rd",
+      "bookingUrl": "https://locations.theupsstore.com/mi/dearborn/3319-greenfield-rd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "10:00 AM–2:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mi/dearborn/3319-greenfield-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mi/dearborn/3319-greenfield-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store — 23875 Michigan Ave, Dearborn",
+      "area": "West Dearborn · Michigan Ave (48124)",
+      "address": "23875 Michigan Ave, Dearborn, MI 48124",
+      "phone": "(313) 633-9564",
+      "website": "https://locations.theupsstore.com/mi/dearborn/23875-michigan-ave",
+      "bookingUrl": "https://locations.theupsstore.com/mi/dearborn/23875-michigan-ave/mailbox-services",
+      "hours": {
+        "monday": "7:30 AM–6:30 PM",
+        "tuesday": "7:30 AM–6:30 PM",
+        "wednesday": "7:30 AM–6:30 PM",
+        "thursday": "7:30 AM–6:30 PM",
+        "friday": "7:30 AM–6:30 PM",
+        "saturday": "9:30 AM–2:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 7:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mi/dearborn/23875-michigan-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mi/dearborn/23875-michigan-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store — 26300 Ford Rd, Dearborn Heights",
+      "area": "Dearborn Heights · Ford Rd (48127)",
+      "address": "26300 Ford Rd, Dearborn Heights, MI 48127",
+      "phone": "(313) 563-5270",
+      "website": "https://locations.theupsstore.com/mi/dearborn-heights/26300-ford-rd",
+      "bookingUrl": "https://locations.theupsstore.com/mi/dearborn-heights/26300-ford-rd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "8:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mi/dearborn-heights/26300-ford-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mi/dearborn-heights/26300-ford-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store — 23133 Woodward Ave, Ferndale",
+      "area": "Ferndale · Woodward Ave (48220)",
+      "address": "23133 Woodward Ave, Ferndale, MI 48220",
+      "phone": "(248) 629-6226",
+      "website": "https://locations.theupsstore.com/mi/ferndale/23133-woodward-ave",
+      "bookingUrl": "https://locations.theupsstore.com/mi/ferndale/23133-woodward-ave/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mi/ferndale/23133-woodward-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mi/ferndale/23133-woodward-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store — 29488 Woodward Ave, Royal Oak",
+      "area": "Royal Oak · Woodward Ave (48073)",
+      "address": "29488 Woodward Ave, Royal Oak, MI 48073",
+      "phone": "(248) 548-8178",
+      "website": "https://locations.theupsstore.com/mi/royal-oak/29488-woodward-ave",
+      "bookingUrl": "https://locations.theupsstore.com/mi/royal-oak/29488-woodward-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "10:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mi/royal-oak/29488-woodward-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mi/royal-oak/29488-woodward-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store — 26142 Greenfield Rd, Oak Park",
+      "area": "Oak Park · Greenfield Rd (48237)",
+      "address": "26142 Greenfield Rd, Oak Park, MI 48237",
+      "phone": "(248) 268-1499",
+      "website": "https://locations.theupsstore.com/mi/oak-park/26142-greenfield-rd",
+      "bookingUrl": "https://locations.theupsstore.com/mi/oak-park/26142-greenfield-rd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mi/oak-park/26142-greenfield-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mi/oak-park/26142-greenfield-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store — 21321 Telegraph Road, Southfield",
+      "area": "Southfield · Telegraph Rd (48033)",
+      "address": "21321 Telegraph Road, Southfield, MI 48033",
+      "phone": "(248) 546-7234",
+      "website": "https://locations.theupsstore.com/mi/southfield/21321-telegraph-road",
+      "bookingUrl": "https://locations.theupsstore.com/mi/southfield/21321-telegraph-road/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "10:00 AM–5:00 PM",
+        "sunday": "10:00 AM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mi/southfield/21321-telegraph-road"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mi/southfield/21321-telegraph-road/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store — 19785 W 12 Mile Rd, Southfield",
+      "area": "Southfield · W 12 Mile Rd (48076)",
+      "address": "19785 W 12 Mile Rd, Southfield, MI 48076",
+      "phone": "(248) 559-1690",
+      "website": "https://locations.theupsstore.com/mi/southfield/19785-w-12-mile-rd",
+      "bookingUrl": "https://locations.theupsstore.com/mi/southfield/19785-w-12-mile-rd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "10:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mi/southfield/19785-w-12-mile-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mi/southfield/19785-w-12-mile-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store — 29476 Northwestern Hwy, Southfield",
+      "area": "Southfield · Northwestern Hwy (48034)",
+      "address": "29476 Northwestern Hwy, Southfield, MI 48034",
+      "phone": "(248) 352-6968",
+      "website": "https://locations.theupsstore.com/mi/southfield/29476-northwestern-hwy",
+      "bookingUrl": "https://locations.theupsstore.com/mi/southfield/29476-northwestern-hwy/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mi/southfield/29476-northwestern-hwy"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mi/southfield/29476-northwestern-hwy/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "The UPS Store — 23205 Gratiot Ave, Eastpointe",
+      "area": "Eastpointe · Gratiot Ave (48021)",
+      "address": "23205 Gratiot Ave, Eastpointe, MI 48021",
+      "phone": "(586) 779-5240",
+      "website": "https://locations.theupsstore.com/mi/eastpointe/23205-gratiot-ave",
+      "bookingUrl": "https://locations.theupsstore.com/mi/eastpointe/23205-gratiot-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "10:00 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mi/eastpointe/23205-gratiot-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mi/eastpointe/23205-gratiot-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    }
+  ]
+}
