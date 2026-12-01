@@ -1,0 +1,600 @@
+{
+  "slug": "mn-minneapolis",
+  "city": "Minneapolis",
+  "citySlug": "minneapolis",
+  "state": "MN",
+  "stateName": "Minnesota",
+  "focus": "Minneapolis — Downtown, Uptown, Northeast and Southwest — plus nearby UPS Store locations in Saint Paul, Edina, St. Louis Park, Roseville and Golden Valley",
+  "lastUpdated": "2026-11-30",
+  "intro": "This first Minneapolis page covers 14 UPS Store locations whose official location and mailbox-services pages list staffed hours and package acceptance from all carriers: 4 inside the city (Downtown on S 7th St, Uptown on Hennepin, Northeast on New Brighton Blvd and Southwest on W 50th St) and 10 elsewhere in the Twin Cities — 3 in Saint Paul (Grand Ave, Midway and Highland Park) plus Edina, St. Louis Park, Roseville and Golden Valley. 12 of the 14 publish Sunday hours, and 11 stay open until 7:00 PM or later on weekdays. None of these stores’ own pages confirm 24-hour lobby access or publish mailbox prices, so ask about both. It is not a complete inventory: independent pack-and-ship stores, USPS Premium PO Boxes, and Bloomington, Richfield or northern-suburb storefronts are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+  "listings": [
+    {
+      "name": "The UPS Store — 1730 New Brighton Blvd",
+      "area": "Northeast · New Brighton Blvd (55413)",
+      "address": "1730 New Brighton Blvd, Minneapolis, MN 55413",
+      "phone": "(612) 789-6904",
+      "website": "https://locations.theupsstore.com/mn/minneapolis/1730-new-brighton-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/mn/minneapolis/1730-new-brighton-blvd/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "12:00 PM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mn/minneapolis/1730-new-brighton-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mn/minneapolis/1730-new-brighton-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store — 2801 Hennepin Ave S",
+      "area": "Uptown · Hennepin Ave S (55408)",
+      "address": "2801 Hennepin Ave S, Minneapolis, MN 55408",
+      "phone": "(612) 822-0022",
+      "website": "https://locations.theupsstore.com/mn/minneapolis/2801-hennepin-ave-s",
+      "bookingUrl": "https://locations.theupsstore.com/mn/minneapolis/2801-hennepin-ave-s/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page does not mention 24-hour access for this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mn/minneapolis/2801-hennepin-ave-s"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mn/minneapolis/2801-hennepin-ave-s/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store — 3109 W 50th St",
+      "area": "Southwest · W 50th St (55410)",
+      "address": "3109 W 50th St, Minneapolis, MN 55410",
+      "phone": "(612) 925-0555",
+      "website": "https://locations.theupsstore.com/mn/minneapolis/3109-w-50th-st",
+      "bookingUrl": "https://locations.theupsstore.com/mn/minneapolis/3109-w-50th-st/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mn/minneapolis/3109-w-50th-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mn/minneapolis/3109-w-50th-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store — 40 S 7th St",
+      "area": "Downtown · S 7th St (55402)",
+      "address": "40 S 7th St, Minneapolis, MN 55402",
+      "phone": "(612) 332-4117",
+      "website": "https://locations.theupsstore.com/mn/minneapolis/40-s-7th-st",
+      "bookingUrl": "https://locations.theupsstore.com/mn/minneapolis/40-s-7th-st/mailbox-services",
+      "hours": {
+        "monday": "7:30 AM–6:00 PM",
+        "tuesday": "7:30 AM–6:00 PM",
+        "wednesday": "7:30 AM–6:00 PM",
+        "thursday": "7:30 AM–6:00 PM",
+        "friday": "7:30 AM–6:00 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mn/minneapolis/40-s-7th-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mn/minneapolis/40-s-7th-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store — 1041 Grand Ave, Saint Paul",
+      "area": "Saint Paul · Grand Ave (55105)",
+      "address": "1041 Grand Ave, Saint Paul, MN 55105",
+      "phone": "(651) 222-2019",
+      "website": "https://locations.theupsstore.com/mn/saint-paul/1041-grand-ave",
+      "bookingUrl": "https://locations.theupsstore.com/mn/saint-paul/1041-grand-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "9:30 AM–3:30 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mn/saint-paul/1041-grand-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mn/saint-paul/1041-grand-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store — 1360 University Ave W, Saint Paul",
+      "area": "Saint Paul · University Ave W (Midway) (55104)",
+      "address": "1360 University Ave W, Saint Paul, MN 55104",
+      "phone": "(651) 642-5972",
+      "website": "https://locations.theupsstore.com/mn/saint-paul/1360-university-ave-w",
+      "bookingUrl": "https://locations.theupsstore.com/mn/saint-paul/1360-university-ave-w/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mn/saint-paul/1360-university-ave-w"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mn/saint-paul/1360-university-ave-w/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store — 2038 Ford Pkwy, Saint Paul",
+      "area": "Saint Paul · Ford Pkwy (Highland Park) (55116)",
+      "address": "2038 Ford Pkwy, Saint Paul, MN 55116",
+      "phone": "(651) 698-1685",
+      "website": "https://locations.theupsstore.com/mn/saint-paul/2038-ford-pkwy",
+      "bookingUrl": "https://locations.theupsstore.com/mn/saint-paul/2038-ford-pkwy/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mn/saint-paul/2038-ford-pkwy"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mn/saint-paul/2038-ford-pkwy/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store — 5021 Vernon Ave, Edina",
+      "area": "Edina · Vernon Ave (55436)",
+      "address": "5021 Vernon Ave, Edina, MN 55436",
+      "phone": "(952) 920-1024",
+      "website": "https://locations.theupsstore.com/mn/edina/5021-vernon-ave",
+      "bookingUrl": "https://locations.theupsstore.com/mn/edina/5021-vernon-ave/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mn/edina/5021-vernon-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mn/edina/5021-vernon-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store — 5832 Lincoln Dr, Edina",
+      "area": "Edina · Lincoln Dr (55436)",
+      "address": "5832 Lincoln Dr, Edina, MN 55436",
+      "phone": "(952) 939-9980",
+      "website": "https://locations.theupsstore.com/mn/edina/5832-lincoln-dr",
+      "bookingUrl": "https://locations.theupsstore.com/mn/edina/5832-lincoln-dr/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mn/edina/5832-lincoln-dr"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mn/edina/5832-lincoln-dr/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store — 7455 France Ave S, Edina",
+      "area": "Edina · France Ave S (55435)",
+      "address": "7455 France Ave S, Edina, MN 55435",
+      "phone": "(952) 835-7662",
+      "website": "https://locations.theupsstore.com/mn/edina/7455-france-ave-s",
+      "bookingUrl": "https://locations.theupsstore.com/mn/edina/7455-france-ave-s/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "8:30 AM–4:00 PM",
+        "sunday": "9:30 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mn/edina/7455-france-ave-s"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mn/edina/7455-france-ave-s/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store — 5115 Excelsior Blvd, Saint Louis Park",
+      "area": "St. Louis Park · Excelsior Blvd (55416)",
+      "address": "5115 Excelsior Blvd, Saint Louis Park, MN 55416",
+      "phone": "(952) 927-8137",
+      "website": "https://locations.theupsstore.com/mn/saint-louis-park/5115-excelsior-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/mn/saint-louis-park/5115-excelsior-blvd/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mn/saint-louis-park/5115-excelsior-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mn/saint-louis-park/5115-excelsior-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store — 1769 Lexington Ave N, Roseville",
+      "area": "Roseville · Lexington Ave N (55113)",
+      "address": "1769 Lexington Ave N, Roseville, MN 55113",
+      "phone": "(651) 489-5520",
+      "website": "https://locations.theupsstore.com/mn/roseville/1769-lexington-ave-n",
+      "bookingUrl": "https://locations.theupsstore.com/mn/roseville/1769-lexington-ave-n/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "12:00 PM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mn/roseville/1769-lexington-ave-n"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mn/roseville/1769-lexington-ave-n/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store — 2355 Fairview Ave, Roseville",
+      "area": "Roseville · Fairview Ave (55113)",
+      "address": "2355 Fairview Ave, Roseville, MN 55113",
+      "phone": "(651) 635-0636",
+      "website": "https://locations.theupsstore.com/mn/roseville/2355-fairview-ave",
+      "bookingUrl": "https://locations.theupsstore.com/mn/roseville/2355-fairview-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–8:00 PM",
+        "tuesday": "8:00 AM–8:00 PM",
+        "wednesday": "8:00 AM–8:00 PM",
+        "thursday": "8:00 AM–8:00 PM",
+        "friday": "8:00 AM–8:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mn/roseville/2355-fairview-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mn/roseville/2355-fairview-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "The UPS Store — 8014 Olson Memorial Hwy, Golden Valley",
+      "area": "Golden Valley · Olson Memorial Hwy (55427)",
+      "address": "8014 Olson Memorial Hwy, Golden Valley, MN 55427",
+      "phone": "(763) 525-1590",
+      "website": "https://locations.theupsstore.com/mn/golden-valley/8014-olson-memorial-hwy",
+      "bookingUrl": "https://locations.theupsstore.com/mn/golden-valley/8014-olson-memorial-hwy/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists extra December weekend hours (December 12 and 19, 10:00 AM – 5:00 PM; December 13 and 20, 11:00 AM – 5:00 PM), December 24 as 8:00 AM – 3:00 PM, December 31 as 8:00 AM – 7:00 PM, and Christmas Day, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/mn/golden-valley/8014-olson-memorial-hwy"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/mn/golden-valley/8014-olson-memorial-hwy/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    }
+  ]
+}
