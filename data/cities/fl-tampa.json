@@ -1,0 +1,852 @@
+{
+  "slug": "fl-tampa",
+  "city": "Tampa",
+  "citySlug": "tampa",
+  "state": "FL",
+  "stateName": "Florida",
+  "focus": "Tampa — Downtown, Water Street and the Channel District, Hyde Park and SoHo, South Tampa, Westshore, West Tampa, the University area, North Tampa, New Tampa, Carrollwood, Northdale and Citrus Park",
+  "lastUpdated": "2026-12-01",
+  "intro": "This first Tampa page covers 20 UPS Store locations inside the city of Tampa whose official location and mailbox-services pages list staffed hours and package acceptance from all carriers: Downtown, Water Street and the Channel District; Hyde Park, SoHo and South Tampa; Westshore and West Tampa; and the northern neighborhoods from the University area and North Tampa out to Tampa Palms, New Tampa, Carrollwood, Northdale and Citrus Park. 18 of the 20 publish Sunday hours, and 8 stay open until 7:00 PM or later on weekdays. None of these stores’ own pages confirm 24-hour lobby access or publish mailbox prices, so ask about both. It is not a complete inventory: independent pack-and-ship stores, USPS Premium PO Boxes, several more UPS Stores in western Tampa, and St. Petersburg, Clearwater, Brandon or Temple Terrace storefronts are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+  "listings": [
+    {
+      "name": "The UPS Store — 503 E Jackson St",
+      "area": "Downtown · E Jackson St (33602)",
+      "address": "503 E Jackson St, Tampa, FL 33602",
+      "phone": "(813) 387-3335",
+      "website": "https://locations.theupsstore.com/fl/tampa/503-e-jackson-st",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/503-e-jackson-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/503-e-jackson-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/503-e-jackson-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 505 Water St",
+      "area": "Water Street / Channelside · Water St (33602)",
+      "address": "505 Water St, Tampa, FL 33602",
+      "phone": "(813) 204-6372",
+      "website": "https://locations.theupsstore.com/fl/tampa/505-water-st",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/505-water-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–3:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/505-water-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/505-water-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 510 Water St",
+      "area": "Water Street / Channelside · Water St (33602)",
+      "address": "510 Water St, Tampa, FL 33602",
+      "phone": "(813) 314-6667",
+      "website": "https://locations.theupsstore.com/fl/tampa/510-water-st",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/510-water-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–3:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/510-water-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/510-water-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 107 N 11th St",
+      "area": "Channel District · N 11th St (33602)",
+      "address": "107 N 11th St, Tampa, FL 33602",
+      "phone": "(813) 540-4134",
+      "website": "https://locations.theupsstore.com/fl/tampa/107-n-11th-st",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/107-n-11th-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/107-n-11th-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/107-n-11th-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 301 West Platt St",
+      "area": "Hyde Park · W Platt St (33606)",
+      "address": "301 West Platt St, Tampa, FL 33606",
+      "phone": "(813) 387-3335",
+      "website": "https://locations.theupsstore.com/fl/tampa/301-west-platt-st",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/301-west-platt-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/301-west-platt-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/301-west-platt-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 701 S Howard Ave",
+      "area": "SoHo · S Howard Ave (33606)",
+      "address": "701 S Howard Ave, Tampa, FL 33606",
+      "phone": "(813) 250-0611",
+      "website": "https://locations.theupsstore.com/fl/tampa/701-s-howard-ave",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/701-s-howard-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/701-s-howard-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/701-s-howard-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 4030 Henderson Blvd",
+      "area": "South Tampa · Henderson Blvd (33629)",
+      "address": "4030 Henderson Blvd, Tampa, FL 33629",
+      "phone": "(813) 874-2300",
+      "website": "https://locations.theupsstore.com/fl/tampa/4030-henderson-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/4030-henderson-blvd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/4030-henderson-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/4030-henderson-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 3225 S Macdill Ave",
+      "area": "South Tampa · S MacDill Ave (33629)",
+      "address": "3225 S Macdill Ave, Tampa, FL 33629",
+      "phone": "(813) 839-1456",
+      "website": "https://locations.theupsstore.com/fl/tampa/3225-s-macdill-ave",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/3225-s-macdill-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–3:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/3225-s-macdill-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/3225-s-macdill-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 3690 W Gandy Blvd",
+      "area": "South Tampa · W Gandy Blvd (33611)",
+      "address": "3690 W Gandy Blvd, Tampa, FL 33611",
+      "phone": "(813) 514-8383",
+      "website": "https://locations.theupsstore.com/fl/tampa/3690-w-gandy-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/3690-w-gandy-blvd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "9:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/3690-w-gandy-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/3690-w-gandy-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 4532 W Kennedy Blvd",
+      "area": "Westshore · W Kennedy Blvd (33609)",
+      "address": "4532 W Kennedy Blvd, Tampa, FL 33609",
+      "phone": "(813) 286-7775",
+      "website": "https://locations.theupsstore.com/fl/tampa/4532-w-kennedy-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/4532-w-kennedy-blvd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/4532-w-kennedy-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/4532-w-kennedy-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 2541 N Dale Mabry Hwy",
+      "area": "West Tampa · N Dale Mabry Hwy (33607)",
+      "address": "2541 N Dale Mabry Hwy, Tampa, FL 33607",
+      "phone": "(813) 542-3836",
+      "website": "https://locations.theupsstore.com/fl/tampa/2541-n-dale-mabry-hwy",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/2541-n-dale-mabry-hwy/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:30 PM",
+        "tuesday": "9:00 AM–7:30 PM",
+        "wednesday": "9:00 AM–7:30 PM",
+        "thursday": "9:00 AM–7:30 PM",
+        "friday": "9:00 AM–7:30 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "10:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/2541-n-dale-mabry-hwy"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/2541-n-dale-mabry-hwy/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 5004 E Fowler Ave",
+      "area": "University area · E Fowler Ave (33617)",
+      "address": "5004 E Fowler Ave, Tampa, FL 33617",
+      "phone": "(813) 514-2511",
+      "website": "https://locations.theupsstore.com/fl/tampa/5004-e-fowler-ave",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/5004-e-fowler-ave/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:30 PM",
+        "tuesday": "9:00 AM–7:30 PM",
+        "wednesday": "9:00 AM–7:30 PM",
+        "thursday": "9:00 AM–7:30 PM",
+        "friday": "9:00 AM–7:30 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "10:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/5004-e-fowler-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/5004-e-fowler-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 218 E Bearss Ave",
+      "area": "North Tampa · E Bearss Ave (33613)",
+      "address": "218 E Bearss Ave, Tampa, FL 33613",
+      "phone": "(813) 960-5500",
+      "website": "https://locations.theupsstore.com/fl/tampa/218-e-bearss-ave",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/218-e-bearss-ave/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–6:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/218-e-bearss-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/218-e-bearss-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 8870 N Himes Ave",
+      "area": "North Tampa · N Himes Ave (33614)",
+      "address": "8870 N Himes Ave, Tampa, FL 33614",
+      "phone": "(813) 935-1808",
+      "website": "https://locations.theupsstore.com/fl/tampa/8870-n-himes-ave",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/8870-n-himes-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/8870-n-himes-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/8870-n-himes-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 5470 E Busch Blvd",
+      "area": "Northeast Tampa · E Busch Blvd (33617)",
+      "address": "5470 E Busch Blvd, Tampa, FL 33617",
+      "phone": "(813) 987-2656",
+      "website": "https://locations.theupsstore.com/fl/tampa/5470-e-busch-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/5470-e-busch-blvd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/5470-e-busch-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/5470-e-busch-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 16057 Tampa Palms Blvd W",
+      "area": "Tampa Palms · Tampa Palms Blvd W (33647)",
+      "address": "16057 Tampa Palms Blvd W, Tampa, FL 33647",
+      "phone": "(813) 971-2345",
+      "website": "https://locations.theupsstore.com/fl/tampa/16057-tampa-palms-blvd-w",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/16057-tampa-palms-blvd-w/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "8:30 AM–4:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/16057-tampa-palms-blvd-w"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/16057-tampa-palms-blvd-w/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 10006 Cross Creek Blvd",
+      "area": "New Tampa · Cross Creek Blvd (33647)",
+      "address": "10006 Cross Creek Blvd, Tampa, FL 33647",
+      "phone": "(813) 907-7200",
+      "website": "https://locations.theupsstore.com/fl/tampa/10006-cross-creek-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/10006-cross-creek-blvd/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/10006-cross-creek-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/10006-cross-creek-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 13014 N Dale Mabry Hwy",
+      "area": "Carrollwood · N Dale Mabry Hwy (33618)",
+      "address": "13014 N Dale Mabry Hwy, Tampa, FL 33618",
+      "phone": "(813) 969-1848",
+      "website": "https://locations.theupsstore.com/fl/tampa/13014-n-dale-mabry-hwy",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/13014-n-dale-mabry-hwy/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/13014-n-dale-mabry-hwy"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/13014-n-dale-mabry-hwy/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 3853 Northdale Blvd",
+      "area": "Northdale · Northdale Blvd (33624)",
+      "address": "3853 Northdale Blvd, Tampa, FL 33624",
+      "phone": "(813) 960-4447",
+      "website": "https://locations.theupsstore.com/fl/tampa/3853-northdale-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/3853-northdale-blvd/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–6:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/3853-northdale-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/3853-northdale-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "The UPS Store — 7853 Gunn Highway",
+      "area": "Citrus Park · Gunn Hwy (33626)",
+      "address": "7853 Gunn Highway, Tampa, FL 33626",
+      "phone": "(813) 616-8039",
+      "website": "https://locations.theupsstore.com/fl/tampa/7853-gunn-highway",
+      "bookingUrl": "https://locations.theupsstore.com/fl/tampa/7853-gunn-highway/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "8:30 AM–6:00 PM",
+        "sunday": "10:00 AM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/fl/tampa/7853-gunn-highway"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/fl/tampa/7853-gunn-highway/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    }
+  ]
+}
