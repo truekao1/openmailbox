@@ -1,0 +1,852 @@
+{
+  "slug": "ca-san-diego",
+  "city": "San Diego",
+  "citySlug": "san-diego",
+  "state": "CA",
+  "stateName": "California",
+  "focus": "San Diego — Downtown, East Village, Little Italy, Hillcrest, University Heights, North Park, Normal Heights, the College Area, Point Loma, the Midway District, Pacific Beach, Mission Valley, Clairemont, University City, Sorrento Valley, Mira Mesa, Tierrasanta, Scripps Ranch, Carmel Mountain Ranch and Otay Mesa",
+  "lastUpdated": "2026-12-02",
+  "intro": "This first San Diego page covers 20 UPS Store locations inside the city of San Diego whose official location and mailbox-services pages list staffed hours and package acceptance from all carriers: Downtown, East Village and Little Italy; Hillcrest, University Heights, North Park, Normal Heights and the College Area; Point Loma, the Midway District and Pacific Beach; Mission Valley and Clairemont; the northern neighborhoods from University City and Mira Mesa to Scripps Ranch and Carmel Mountain Ranch; and Otay Mesa near the border. 19 of the 20 publish Sunday hours, and 7 stay open until 7:00 PM or later on weekdays. None of these stores’ own pages confirm 24-hour lobby access or publish mailbox prices, so ask about both. It is not a complete inventory: independent pack-and-ship stores, USPS Premium PO Boxes, more UPS Stores in the city, and Coronado, Chula Vista, La Mesa, El Cajon or North County storefronts are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+  "listings": [
+    {
+      "name": "The UPS Store — 1041 Market St",
+      "area": "East Village · Market St (92101)",
+      "address": "1041 Market St, San Diego, CA 92101",
+      "phone": "(619) 531-8880",
+      "website": "https://locations.theupsstore.com/ca/san-diego/1041-market-st",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/1041-market-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/1041-market-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/1041-market-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 501 W Broadway",
+      "area": "Downtown · W Broadway (92101)",
+      "address": "501 W Broadway, San Diego, CA 92101",
+      "phone": "(619) 232-0332",
+      "website": "https://locations.theupsstore.com/ca/san-diego/501-w-broadway",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/501-w-broadway/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/501-w-broadway"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/501-w-broadway/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 2020 Columbia St",
+      "area": "Little Italy · Columbia St (92101)",
+      "address": "2020 Columbia St, San Diego, CA 92101",
+      "phone": "(619) 255-4348",
+      "website": "https://locations.theupsstore.com/ca/san-diego/2020-columbia-st",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/2020-columbia-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/2020-columbia-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/2020-columbia-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 302 Washington St",
+      "area": "Hillcrest · Washington St (92103)",
+      "address": "302 Washington St, San Diego, CA 92103",
+      "phone": "(619) 291-5678",
+      "website": "https://locations.theupsstore.com/ca/san-diego/302-washington-st",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/302-washington-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/302-washington-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/302-washington-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 4075 Park Blvd",
+      "area": "University Heights · Park Blvd (92103)",
+      "address": "4075 Park Blvd, San Diego, CA 92103",
+      "phone": "(619) 550-5310",
+      "website": "https://locations.theupsstore.com/ca/san-diego/4075-park-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/4075-park-blvd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page does not mention 24-hour access for this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/4075-park-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/4075-park-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 3245 University Ave",
+      "area": "North Park · University Ave (92104)",
+      "address": "3245 University Ave, San Diego, CA 92104",
+      "phone": "(619) 482-0123",
+      "website": "https://locations.theupsstore.com/ca/san-diego/3245-university-ave",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/3245-university-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/3245-university-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/3245-university-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 4142 Adams Ave",
+      "area": "Normal Heights / Kensington · Adams Ave (92116)",
+      "address": "4142 Adams Ave, San Diego, CA 92116",
+      "phone": "(619) 285-5717",
+      "website": "https://locations.theupsstore.com/ca/san-diego/4142-adams-ave",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/4142-adams-ave/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/4142-adams-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/4142-adams-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 6353 El Cajon Blvd",
+      "area": "College Area · El Cajon Blvd (92115)",
+      "address": "6353 El Cajon Blvd, San Diego, CA 92115",
+      "phone": "(619) 487-9511",
+      "website": "https://locations.theupsstore.com/ca/san-diego/6353-el-cajon-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/6353-el-cajon-blvd/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/6353-el-cajon-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/6353-el-cajon-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 1180 Rosecrans St",
+      "area": "Point Loma · Rosecrans St (92106)",
+      "address": "1180 Rosecrans St, San Diego, CA 92106",
+      "phone": "(619) 269-7125",
+      "website": "https://locations.theupsstore.com/ca/san-diego/1180-rosecrans-st",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/1180-rosecrans-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/1180-rosecrans-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/1180-rosecrans-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 3555 Rosecrans St",
+      "area": "Midway District · Rosecrans St (92110)",
+      "address": "3555 Rosecrans St, San Diego, CA 92110",
+      "phone": "(858) 777-1710",
+      "website": "https://locations.theupsstore.com/ca/san-diego/3555-rosecrans-st",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/3555-rosecrans-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page does not mention 24-hour access for this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/3555-rosecrans-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/3555-rosecrans-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 1804 Garnet Ave",
+      "area": "Pacific Beach · Garnet Ave (92109)",
+      "address": "1804 Garnet Ave, San Diego, CA 92109",
+      "phone": "(858) 273-6661",
+      "website": "https://locations.theupsstore.com/ca/san-diego/1804-garnet-ave",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/1804-garnet-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/1804-garnet-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/1804-garnet-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 5694 Mission Center Rd",
+      "area": "Mission Valley · Mission Center Rd (92108)",
+      "address": "5694 Mission Center Rd, San Diego, CA 92108",
+      "phone": "(619) 298-8213",
+      "website": "https://locations.theupsstore.com/ca/san-diego/5694-mission-center-rd",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/5694-mission-center-rd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/5694-mission-center-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/5694-mission-center-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 3952 Clairemont Mesa Blvd",
+      "area": "Clairemont · Clairemont Mesa Blvd (92117)",
+      "address": "3952 Clairemont Mesa Blvd, San Diego, CA 92117",
+      "phone": "(858) 490-1690",
+      "website": "https://locations.theupsstore.com/ca/san-diego/3952-clairemont-mesa-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/3952-clairemont-mesa-blvd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/3952-clairemont-mesa-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/3952-clairemont-mesa-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 7770 Regents Rd",
+      "area": "University City · Regents Rd (92122)",
+      "address": "7770 Regents Rd, San Diego, CA 92122",
+      "phone": "(858) 454-3131",
+      "website": "https://locations.theupsstore.com/ca/san-diego/7770-regents-rd",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/7770-regents-rd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/7770-regents-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/7770-regents-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 6755 Mira Mesa Blvd",
+      "area": "Sorrento Valley / Mira Mesa · Mira Mesa Blvd (92121)",
+      "address": "6755 Mira Mesa Blvd, San Diego, CA 92121",
+      "phone": "(858) 558-7147",
+      "website": "https://locations.theupsstore.com/ca/san-diego/6755-mira-mesa-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/6755-mira-mesa-blvd/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/6755-mira-mesa-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/6755-mira-mesa-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 9450 Mira Mesa Blvd",
+      "area": "Mira Mesa · Mira Mesa Blvd (92126)",
+      "address": "9450 Mira Mesa Blvd, San Diego, CA 92126",
+      "phone": "(858) 454-3131",
+      "website": "https://locations.theupsstore.com/ca/san-diego/9450-mira-mesa-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/9450-mira-mesa-blvd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/9450-mira-mesa-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/9450-mira-mesa-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 10601 Tierrasanta Blvd",
+      "area": "Tierrasanta · Tierrasanta Blvd (92124)",
+      "address": "10601 Tierrasanta Blvd, San Diego, CA 92124",
+      "phone": "(858) 292-8633",
+      "website": "https://locations.theupsstore.com/ca/san-diego/10601-tierrasanta-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/10601-tierrasanta-blvd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/10601-tierrasanta-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/10601-tierrasanta-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 10755 Scripps Poway Pkwy",
+      "area": "Scripps Ranch · Scripps Poway Pkwy (92131)",
+      "address": "10755 Scripps Poway Pkwy, San Diego, CA 92131",
+      "phone": "(858) 586-1126",
+      "website": "https://locations.theupsstore.com/ca/san-diego/10755-scripps-poway-pkwy",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/10755-scripps-poway-pkwy/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/10755-scripps-poway-pkwy"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/10755-scripps-poway-pkwy/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 11835 Carmel Mtn Rd",
+      "area": "Carmel Mountain Ranch · Carmel Mountain Rd (92128)",
+      "address": "11835 Carmel Mtn Rd, San Diego, CA 92128",
+      "phone": "(858) 487-5260",
+      "website": "https://locations.theupsstore.com/ca/san-diego/11835-carmel-mtn-rd",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/11835-carmel-mtn-rd/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/11835-carmel-mtn-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/11835-carmel-mtn-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "The UPS Store — 2364 Paseo De Las Americas",
+      "area": "Otay Mesa · Paseo de las Americas (92154)",
+      "address": "2364 Paseo De Las Americas, San Diego, CA 92154",
+      "phone": "(619) 616-2360",
+      "website": "https://locations.theupsstore.com/ca/san-diego/2364-paseo-de-las-americas",
+      "bookingUrl": "https://locations.theupsstore.com/ca/san-diego/2364-paseo-de-las-americas/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–8:00 PM",
+        "tuesday": "8:00 AM–8:00 PM",
+        "wednesday": "8:00 AM–8:00 PM",
+        "thursday": "8:00 AM–8:00 PM",
+        "friday": "8:00 AM–8:00 PM",
+        "saturday": "10:00 AM–2:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/san-diego/2364-paseo-de-las-americas"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/san-diego/2364-paseo-de-las-americas/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    }
+  ]
+}
