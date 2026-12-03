@@ -10,11 +10,6 @@ eleventyComputed:
   description: "Verified private mailbox stores in {{ city.city }}, {{ city.state }}{% if city.focus %}, with a {{ city.focus }} focus{% endif %}. Hours, carriers, and 24-hour access are copied from public sources and dated when last checked."
   ogType: "article"
   extraJs: "/assets/filters.js"
-  breadcrumbs:
-    - name: Home
-      url: /
-    - name: "{{ city.city }}, {{ city.state }}"
-      url: "/{{ city.state | lower }}/{{ city.citySlug }}/"
 ---
 {% set faqs = city.faqs if city.faqs else (city | defaultCityFaqs) %}
 
