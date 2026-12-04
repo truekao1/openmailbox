@@ -1,0 +1,482 @@
+{
+ "slug": "ca-riverside",
+ "city": "Riverside",
+ "citySlug": "riverside",
+ "state": "CA",
+ "stateName": "California",
+ "focus": "Riverside — La Sierra, Arlington, Magnolia Center, Arlington Heights, Canyon Crest, Mission Grove / Orangecrest, Woodcrest, the downtown / Wood Streets area and the Limonite Ave corridor in Jurupa Valley (Riverside mailing address)",
+ "lastUpdated": "2026-12-03",
+ "intro": "This first Riverside page covers 11 storefront mailbox options checked on official pages on December 3, 2026. Nine are the UPS Store locations The UPS Store lists for Riverside, each with an official location page and mailbox-services page that list staffed hours and package acceptance from all carriers: La Sierra and Arlington along La Sierra, Arlington and Magnolia avenues; Magnolia Center and Arlington Heights; Canyon Crest near UCR; Mission Grove / Orangecrest on East Alessandro Boulevard; Woodcrest on south Van Buren Boulevard; and Limonite Avenue in Jurupa Valley, which uses a Riverside mailing address. Two are independent stores with their own mailbox pages: C and B Pack and Ship near downtown (open Saturday and Sunday) and Post Box & More on La Sierra Avenue, whose page says mailbox holders get 24-hour access to a lit, secured mailbox lobby. 8 of the 11 publish Sunday hours, and 3 UPS Stores stay open until 7:00 PM on weekdays. None of the UPS Stores’ own pages confirm 24-hour lobby access, and none of these pages publish mailbox prices, so ask. It is not a complete inventory: other independent pack-and-ship stores, USPS Premium PO Boxes, and Moreno Valley, Corona or San Bernardino storefronts are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 3380 La Sierra Ave",
+   "area": "La Sierra · La Sierra Ave",
+   "address": "3380 La Sierra Ave, Riverside, CA 92503",
+   "phone": "(951) 688-5671",
+   "website": "https://locations.theupsstore.com/ca/riverside/3380-la-sierra-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/3380-la-sierra-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/riverside/3380-la-sierra-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/riverside/3380-la-sierra-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "The UPS Store — 5198 Arlington Ave",
+   "area": "Arlington Heights / Magnolia Center area · Arlington Ave",
+   "address": "5198 Arlington Ave, Riverside, CA 92504",
+   "phone": "(951) 354-0191",
+   "website": "https://locations.theupsstore.com/ca/riverside/5198-arlington-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/5198-arlington-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "8:30 AM–4:30 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/riverside/5198-arlington-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/riverside/5198-arlington-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "The UPS Store — 5225 Canyon Crest Dr",
+   "area": "Canyon Crest · Canyon Crest Dr (near UCR)",
+   "address": "5225 Canyon Crest Dr, Riverside, CA 92507",
+   "phone": "(951) 781-8486",
+   "website": "https://locations.theupsstore.com/ca/riverside/5225-canyon-crest-dr",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/5225-canyon-crest-dr/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/riverside/5225-canyon-crest-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/riverside/5225-canyon-crest-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "The UPS Store — 6185 Magnolia Ave",
+   "area": "Magnolia Center · Magnolia Ave",
+   "address": "6185 Magnolia Ave, Riverside, CA 92506",
+   "phone": "(951) 781-9928",
+   "website": "https://locations.theupsstore.com/ca/riverside/6185-magnolia-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/6185-magnolia-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/riverside/6185-magnolia-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/riverside/6185-magnolia-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "The UPS Store — 8207 Arlington Ave",
+   "area": "Arlington · Arlington Ave",
+   "address": "8207 Arlington Ave, Riverside, CA 92503",
+   "phone": "(951) 525-3838",
+   "website": "https://locations.theupsstore.com/ca/riverside/8207-arlington-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/8207-arlington-ave/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "10:00 AM–1:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/riverside/8207-arlington-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/riverside/8207-arlington-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "The UPS Store — 9825 Magnolia Ave",
+   "area": "Arlington / La Sierra · Magnolia Ave",
+   "address": "9825 Magnolia Ave, Riverside, CA 92503",
+   "phone": "(951) 354-9877",
+   "website": "https://locations.theupsstore.com/ca/riverside/9825-magnolia-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/9825-magnolia-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "8:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/riverside/9825-magnolia-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/riverside/9825-magnolia-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "The UPS Store — 231 E Alessandro Blvd",
+   "area": "Mission Grove / Orangecrest area · E Alessandro Blvd",
+   "address": "231 E Alessandro Blvd, Riverside, CA 92508",
+   "phone": "(951) 789-8228",
+   "website": "https://locations.theupsstore.com/ca/riverside/231-e-alessandro-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/231-e-alessandro-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:30 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/riverside/231-e-alessandro-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/riverside/231-e-alessandro-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "The UPS Store — 19069 Van Buren Blvd",
+   "area": "Woodcrest / south Van Buren Blvd",
+   "address": "19069 Van Buren Blvd, Riverside, CA 92508",
+   "phone": "(951) 780-9394",
+   "website": "https://locations.theupsstore.com/ca/riverside/19069-van-buren-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/19069-van-buren-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "8:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 8:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/riverside/19069-van-buren-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/riverside/19069-van-buren-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "The UPS Store — 7830 Limonite Ave",
+   "area": "Jurupa Valley (Riverside mailing address) · Limonite Ave",
+   "address": "7830 Limonite Ave, Riverside, CA 92509",
+   "phone": "(951) 332-2235",
+   "website": "https://locations.theupsstore.com/ca/riverside/7830-limonite-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ca/riverside/7830-limonite-ave/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "10:00 AM–1:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the page lists December 24 as 9:00 AM – 3:00 PM and Christmas Day, December 31, New Year’s Day and January 18 as closed."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/riverside/7830-limonite-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/riverside/7830-limonite-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "C and B Pack and Ship",
+   "area": "Downtown / Wood Streets area · Tequesquite Ave (92501)",
+   "address": "4382 Tequesquite Ave, Riverside, CA 92501",
+   "phone": "951.530.8516",
+   "website": "https://www.candbpackandship.com/",
+   "bookingUrl": "https://www.candbpackandship.com/Products-Services/Mailbox-Rental",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "8:00 AM–3:00 PM",
+    "sunday": "8:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the store’s own site, which shows the coming week (Thursday, December 3 through Wednesday, December 9, 2026): 8:00 AM – 6:00 PM weekdays and 8:00 AM – 3:00 PM Saturday and Sunday. Holiday hours are not published."
+   },
+   "carriers": [
+    "USPS",
+    "UPS",
+    "FedEx",
+    "DHL",
+    "Couriers"
+   ],
+   "carriersNotes": "The store’s mailbox rental page says it accepts packages and mail from the Post Office, UPS, FedEx, DHL and couriers, and will sign for them. It does not use the words “all carriers,” so the all-carriers flag is off.",
+   "flags": {
+    "access24": false,
+    "allCarriers": false,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "An independent pack-and-ship store (it also rents U-Haul trucks). The mailbox page lists a real street address, free mail check by phone, email and text notifications and mail forwarding; it does not mention after-hours mailbox access. Call to reserve a mailbox number and confirm a box is open.",
+   "feeNotes": "The page says package receiving and the call-ahead mail check are free; mailbox prices are not published.",
+   "sources": [
+    {
+     "label": "C and B Pack and Ship mailbox rental page",
+     "url": "https://www.candbpackandship.com/Products-Services/Mailbox-Rental"
+    },
+    {
+     "label": "C and B Pack and Ship contact page (address and hours)",
+     "url": "https://www.candbpackandship.com/Contact-Us"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Post Box & More",
+   "area": "La Sierra · La Sierra Ave (92505)",
+   "address": "3870 La Sierra Ave, Riverside, CA 92505",
+   "phone": "951-351-0531",
+   "website": "https://www.postboxandmore.com/",
+   "bookingUrl": "https://www.postboxandmore.com/Home-Business/Mailbox-Rental",
+   "hours": {
+    "monday": "10:00 AM–6:00 PM",
+    "tuesday": "10:00 AM–6:00 PM",
+    "wednesday": "10:00 AM–6:00 PM",
+    "thursday": "10:00 AM–6:00 PM",
+    "friday": "10:00 AM–6:00 PM",
+    "saturday": "11:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the store’s own site, which shows the coming week (Thursday, December 3 through Wednesday, December 9, 2026): 10:00 AM – 6:00 PM weekdays, 11:00 AM – 3:00 PM Saturday, closed Sunday. Holiday hours are not published. Mailbox access is separate; see the notes below."
+   },
+   "carriers": [
+    "USPS",
+    "UPS",
+    "FedEx",
+    "DHL",
+    "Couriers"
+   ],
+   "carriersNotes": "The store’s mailbox rental page says it accepts packages and mail from the Post Office, UPS, FedEx, DHL and couriers, and will sign for them. It does not use the words “all carriers,” so the all-carriers flag is off.",
+   "flags": {
+    "access24": true,
+    "allCarriers": false,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "An independent shipping and business center. Its mailbox rental page says “You’ll have 24 hour access to your mail” and that the mailbox lobby is lit and secured 24/7, so we marked 24-hour access; confirm how after-hours entry works when you sign up. The page also lists free mail check by phone, email and text notifications and mail forwarding. Call to reserve a mailbox number and confirm a box is open.",
+   "feeNotes": "The page says package receiving and the call-ahead mail check are free; mailbox prices are not published.",
+   "sources": [
+    {
+     "label": "Post Box & More mailbox rental page",
+     "url": "https://www.postboxandmore.com/Home-Business/Mailbox-Rental"
+    },
+    {
+     "label": "Post Box & More contact page (address and hours)",
+     "url": "https://www.postboxandmore.com/Contact-Us"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  }
+ ]
+}
