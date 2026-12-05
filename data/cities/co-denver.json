@@ -1,0 +1,520 @@
+{
+ "slug": "co-denver",
+ "city": "Denver",
+ "citySlug": "denver",
+ "state": "CO",
+ "stateName": "Colorado",
+ "focus": "Denver — Downtown/LoDo, Uptown, Cherry Creek, Congress Park, East Colfax, Northeast Park Hill, Highland/Sunnyside, Baker, South Colorado Blvd, South Monaco Pkwy, Green Valley Ranch and southwest Denver along Wadsworth Blvd",
+ "lastUpdated": "2026-12-04",
+ "intro": "This first Denver page covers 12 storefront mailbox options checked on official pages on December 4, 2026. 11 are UPS Store locations with an official location page that lists staffed hours and a mailbox-services page that lists package acceptance from all carriers: Downtown/LoDo, Uptown, Cherry Creek, Congress Park, East Colfax, Northeast Park Hill, Highland/Sunnyside, Baker on South Broadway, South Colorado Boulevard, South Monaco Parkway and Green Valley Ranch. Two more UPS Store pages in Denver (South Sheridan Boulevard and East Hampden Avenue) published no store hours when we checked, so they are left off. One is an independent store in southwest Denver: Blue Bird Pack & Ship on South Wadsworth Boulevard, whose page says mailbox holders get 24-hour access to a lit, secured mailbox lobby. All 11 UPS Stores publish Sunday hours, and 3 stay open until at least 7:00 PM on weekdays. None of the UPS Stores’ own pages confirm 24-hour lobby access, so ask. It is not a complete inventory: other independent pack-and-ship stores, USPS Premium PO Boxes, and Aurora, Lakewood or Denver Tech Center storefronts are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 1550 Larimer St",
+   "area": "Downtown / LoDo · Larimer St (80202)",
+   "address": "1550 Larimer St, Denver, CO 80202",
+   "phone": "(303) 825-8060",
+   "website": "https://locations.theupsstore.com/co/denver/1550-larimer-st",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/1550-larimer-st/mailbox-services",
+   "hours": {
+    "monday": "7:30 AM–6:00 PM",
+    "tuesday": "7:30 AM–6:00 PM",
+    "wednesday": "7:30 AM–6:00 PM",
+    "thursday": "7:30 AM–6:00 PM",
+    "friday": "7:30 AM–6:00 PM",
+    "saturday": "8:30 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 7:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/co/denver/1550-larimer-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/co/denver/1550-larimer-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store — 1685 S Colorado Blvd",
+   "area": "Virginia Village / University Hills area · S Colorado Blvd (80222)",
+   "address": "1685 S Colorado Blvd, Denver, CO 80222",
+   "phone": "(303) 753-0888",
+   "website": "https://locations.theupsstore.com/co/denver/1685-s-colorado-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/1685-s-colorado-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists special hours on 16 other December dates (some as late as 7:00 PM); December 24 as 8:00 AM – 4:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/co/denver/1685-s-colorado-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/co/denver/1685-s-colorado-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store — 18601 Green Valley Ranch Blvd",
+   "area": "Green Valley Ranch · Green Valley Ranch Blvd (80249)",
+   "address": "18601 Green Valley Ranch Blvd, Denver, CO 80249",
+   "phone": "(720) 723-2150",
+   "website": "https://locations.theupsstore.com/co/denver/18601-green-valley-ranch-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/18601-green-valley-ranch-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/co/denver/18601-green-valley-ranch-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/co/denver/18601-green-valley-ranch-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store — 191 University Blvd",
+   "area": "Cherry Creek · University Blvd (80206)",
+   "address": "191 University Blvd, Denver, CO 80206",
+   "phone": "(303) 399-9355",
+   "website": "https://locations.theupsstore.com/co/denver/191-university-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/191-university-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists special hours on 16 other December dates (some as late as 7:00 PM); December 24 as 8:00 AM – 4:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/co/denver/191-university-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/co/denver/191-university-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store — 2921 W 38th Ave",
+   "area": "Highland / Sunnyside · W 38th Ave (80211)",
+   "address": "2921 W 38th Ave, Denver, CO 80211",
+   "phone": "(303) 993-5071",
+   "website": "https://locations.theupsstore.com/co/denver/2921-w-38th-ave",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/2921-w-38th-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:30 PM",
+    "tuesday": "8:00 AM–7:30 PM",
+    "wednesday": "8:00 AM–7:30 PM",
+    "thursday": "8:00 AM–7:30 PM",
+    "friday": "8:00 AM–7:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists special hours on 16 other December dates (some as late as 8:00 PM); December 24 as 8:00 AM – 4:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/co/denver/2921-w-38th-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/co/denver/2921-w-38th-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store — 303 S Broadway",
+   "area": "Baker / South Broadway · S Broadway (80209)",
+   "address": "303 S Broadway, Denver, CO 80209",
+   "phone": "(303) 722-4404",
+   "website": "https://locations.theupsstore.com/co/denver/303-s-broadway",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/303-s-broadway/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists special hours on 9 other December dates (some as late as 7:30 PM); December 24 as 8:00 AM – 4:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/co/denver/303-s-broadway"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/co/denver/303-s-broadway/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store — 3700 Quebec St",
+   "area": "Northeast Park Hill · Quebec St (80207)",
+   "address": "3700 Quebec St, Denver, CO 80207",
+   "phone": "(303) 996-5660",
+   "website": "https://locations.theupsstore.com/co/denver/3700-quebec-st",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/3700-quebec-st/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–6:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/co/denver/3700-quebec-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/co/denver/3700-quebec-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store — 6110 E Colfax Ave",
+   "area": "East Colfax / Montclair area · E Colfax Ave (80220)",
+   "address": "6110 E Colfax Ave, Denver, CO 80220",
+   "phone": "(720) 287-0898",
+   "website": "https://locations.theupsstore.com/co/denver/6110-e-colfax-ave",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/6110-e-colfax-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/co/denver/6110-e-colfax-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/co/denver/6110-e-colfax-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store — 700 N Colorado Blvd",
+   "area": "Congress Park / Hale area · N Colorado Blvd (80206)",
+   "address": "700 N Colorado Blvd, Denver, CO 80206",
+   "phone": "(303) 320-4757",
+   "website": "https://locations.theupsstore.com/co/denver/700-n-colorado-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/700-n-colorado-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/co/denver/700-n-colorado-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/co/denver/700-n-colorado-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store — 757 E 20th Ave",
+   "area": "Uptown · E 20th Ave (80205)",
+   "address": "757 E 20th Ave, Denver, CO 80205",
+   "phone": "(303) 832-2334",
+   "website": "https://locations.theupsstore.com/co/denver/757-e-20th-ave",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/757-e-20th-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/co/denver/757-e-20th-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/co/denver/757-e-20th-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The UPS Store — 820 S Monaco Pkwy 4-B",
+   "area": "Washington Virginia Vale · S Monaco Pkwy (80224)",
+   "address": "820 S Monaco Pkwy 4-B, Denver, CO 80224",
+   "phone": "(303) 333-8858",
+   "website": "https://locations.theupsstore.com/co/denver/820-s-monaco-pkwy-4-b",
+   "bookingUrl": "https://locations.theupsstore.com/co/denver/820-s-monaco-pkwy-4-b/mailbox-services",
+   "hours": {
+    "monday": "7:30 AM–6:00 PM",
+    "tuesday": "7:30 AM–6:00 PM",
+    "wednesday": "7:30 AM–6:00 PM",
+    "thursday": "7:30 AM–6:00 PM",
+    "friday": "7:30 AM–6:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists special hours on 12 other December dates (some as late as 6:30 PM); December 24 as 7:30 AM – 6:30 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/co/denver/820-s-monaco-pkwy-4-b"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/co/denver/820-s-monaco-pkwy-4-b/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Blue Bird Pack & Ship",
+   "area": "Southwest Denver · S Wadsworth Blvd (80227)",
+   "address": "2730 S Wadsworth Blvd Ste A, Denver, CO 80227",
+   "phone": "720-307-2193",
+   "website": "https://www.bluebirdpacknship.com/",
+   "bookingUrl": "https://www.bluebirdpacknship.com/Products-Services/Mailbox-Rental",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "10:00 AM–2:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the store’s own contact page, which shows the coming week (Friday, December 4 through Thursday, December 10, 2026): 9:00 AM – 6:00 PM weekdays, 10:00 AM – 2:00 PM Saturday, closed Sunday. Holiday hours are not published. Mailbox access is separate; see the notes below."
+   },
+   "carriers": [
+    "USPS",
+    "UPS",
+    "FedEx",
+    "DHL",
+    "Couriers"
+   ],
+   "carriersNotes": "The store’s mailbox rental page says it accepts packages and mail from the Post Office, UPS, FedEx, DHL and couriers, and will sign for them. It does not use the words “all carriers,” so the all-carriers flag is off.",
+   "flags": {
+    "access24": true,
+    "allCarriers": false,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "An independent pack-and-ship store. Its mailbox rental page says “You’ll have 24 hour access to your mail” and that the mailbox lobby is lit and secured 24/7, so we marked 24-hour access; confirm how after-hours entry works when you sign up. The page also lists a real street address, free mail check by phone, email and text notifications and mail forwarding. Call to reserve a mailbox number and confirm a box is open.",
+   "feeNotes": "The page says package receiving and the call-ahead mail check are free; mailbox prices are not published.",
+   "sources": [
+    {
+     "label": "Blue Bird Pack & Ship mailbox rental page",
+     "url": "https://www.bluebirdpacknship.com/Products-Services/Mailbox-Rental"
+    },
+    {
+     "label": "Blue Bird Pack & Ship contact page (address and hours)",
+     "url": "https://www.bluebirdpacknship.com/Contact-Us"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  }
+ ]
+}
