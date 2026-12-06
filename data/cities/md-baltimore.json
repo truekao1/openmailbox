@@ -1,0 +1,684 @@
+{
+ "slug": "md-baltimore",
+ "city": "Baltimore",
+ "citySlug": "baltimore",
+ "state": "MD",
+ "stateName": "Maryland",
+ "focus": "Baltimore — Downtown/Inner Harbor, Harbor East, Canton, South Baltimore, Hampden and Govans — plus nearby UPS Store locations on Baltimore National Pike and in Towson, Lutherville, Pikesville, Owings Mills, Halethorpe, Perry Hall, Middle River and Glen Burnie",
+ "lastUpdated": "2026-12-05",
+ "intro": "This first Baltimore page covers 16 UPS Store locations checked on official pages on December 5, 2026. Each has an official location page that lists staffed hours and a mailbox-services page that lists package acceptance from all carriers. 6 are in the city: Downtown near the Inner Harbor, Harbor East, Canton, South Baltimore on East Fort Avenue, Hampden on West 40th Street and Govans on York Road. 10 are just outside it: one on Baltimore National Pike west of the city line, plus Towson, Lutherville, Pikesville, Owings Mills (2), Halethorpe, Perry Hall, Middle River and Glen Burnie. 11 of the 16 publish Sunday hours, and 10 stay open until at least 7:00 PM on weekdays; the rest close at 6:30 PM. One store, Glen Burnie, publishes mailbox prices on its page. None of these stores’ own pages confirm 24-hour lobby access, so ask. It is not a complete inventory: independent pack-and-ship stores, USPS Premium PO Boxes, and Columbia, Ellicott City or Dundalk storefronts are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 211 East Lombard St",
+   "area": "Downtown / Inner Harbor · E Lombard St (21202)",
+   "address": "211 East Lombard St, Baltimore, MD 21202",
+   "phone": "(410) 659-9360",
+   "website": "https://locations.theupsstore.com/md/baltimore/211-east-lombard-st",
+   "bookingUrl": "https://locations.theupsstore.com/md/baltimore/211-east-lombard-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/md/baltimore/211-east-lombard-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/md/baltimore/211-east-lombard-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store — 803 Eastern Ave",
+   "area": "Harbor East / Little Italy · Eastern Ave (21202)",
+   "address": "803 Eastern Ave, Baltimore, MD 21202",
+   "phone": "(410) 910-9652",
+   "website": "https://locations.theupsstore.com/md/baltimore/803-eastern-ave",
+   "bookingUrl": "https://locations.theupsstore.com/md/baltimore/803-eastern-ave/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/md/baltimore/803-eastern-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/md/baltimore/803-eastern-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store — 3717 Boston St",
+   "area": "Canton · Boston St (21224)",
+   "address": "3717 Boston St, Baltimore, MD 21224",
+   "phone": "(443) 873-6780",
+   "website": "https://locations.theupsstore.com/md/baltimore/3717-boston-st",
+   "bookingUrl": "https://locations.theupsstore.com/md/baltimore/3717-boston-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/md/baltimore/3717-boston-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/md/baltimore/3717-boston-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store — 841 E Fort Ave",
+   "area": "South Baltimore / Riverside · E Fort Ave (21230)",
+   "address": "841 E Fort Ave, Baltimore, MD 21230",
+   "phone": "(410) 625-0060",
+   "website": "https://locations.theupsstore.com/md/baltimore/841-e-fort-ave",
+   "bookingUrl": "https://locations.theupsstore.com/md/baltimore/841-e-fort-ave/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/md/baltimore/841-e-fort-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/md/baltimore/841-e-fort-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store — 711 W 40th St",
+   "area": "Hampden / Medfield · W 40th St (21211)",
+   "address": "711 W 40th St, Baltimore, MD 21211",
+   "phone": "(410) 910-9651",
+   "website": "https://locations.theupsstore.com/md/baltimore/711-w-40th-st",
+   "bookingUrl": "https://locations.theupsstore.com/md/baltimore/711-w-40th-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/md/baltimore/711-w-40th-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/md/baltimore/711-w-40th-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store — 6356 York Rd",
+   "area": "Govans · York Rd (21212)",
+   "address": "6356 York Rd, Govans, MD 21212",
+   "phone": "(410) 832-3908",
+   "website": "https://locations.theupsstore.com/md/govans/6356-york-rd",
+   "bookingUrl": "https://locations.theupsstore.com/md/govans/6356-york-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:30 PM",
+    "tuesday": "8:30 AM–7:30 PM",
+    "wednesday": "8:30 AM–7:30 PM",
+    "thursday": "8:30 AM–7:30 PM",
+    "friday": "8:30 AM–7:30 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/md/govans/6356-york-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/md/govans/6356-york-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store — 6400 Baltimore National Pike",
+   "area": "West of the city line (Catonsville area) · Baltimore National Pike (21228)",
+   "address": "6400 Baltimore National Pike, Baltimore, MD 21228",
+   "phone": "(410) 744-9406",
+   "website": "https://locations.theupsstore.com/md/baltimore/6400-baltimore-national-pike",
+   "bookingUrl": "https://locations.theupsstore.com/md/baltimore/6400-baltimore-national-pike/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/md/baltimore/6400-baltimore-national-pike"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/md/baltimore/6400-baltimore-national-pike/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store — 722 Dulaney Valley Road",
+   "area": "Towson · Dulaney Valley Rd (21204)",
+   "address": "722 Dulaney Valley Road, Towson, MD 21204",
+   "phone": "(410) 821-0804",
+   "website": "https://locations.theupsstore.com/md/towson/722-dulaney-valley-road",
+   "bookingUrl": "https://locations.theupsstore.com/md/towson/722-dulaney-valley-road/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/md/towson/722-dulaney-valley-road"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/md/towson/722-dulaney-valley-road/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store — 1810 York Rd",
+   "area": "Lutherville · York Rd (21093)",
+   "address": "1810 York Rd, Lutherville, MD 21093",
+   "phone": "(410) 560-4900",
+   "website": "https://locations.theupsstore.com/md/lutherville/1810-york-rd",
+   "bookingUrl": "https://locations.theupsstore.com/md/lutherville/1810-york-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "12:00 PM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/md/lutherville/1810-york-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/md/lutherville/1810-york-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store — 1777 Reisterstown Rd W-22",
+   "area": "Pikesville · Reisterstown Rd (21208)",
+   "address": "1777 Reisterstown Rd W-22, Pikesville, MD 21208",
+   "phone": "(410) 486-0030",
+   "website": "https://locations.theupsstore.com/md/pikesville/1777-reisterstown-rd-w-22",
+   "bookingUrl": "https://locations.theupsstore.com/md/pikesville/1777-reisterstown-rd-w-22/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/md/pikesville/1777-reisterstown-rd-w-22"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/md/pikesville/1777-reisterstown-rd-w-22/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store — 10999 Red Run Blvd",
+   "area": "Owings Mills · Red Run Blvd (21117)",
+   "address": "10999 Red Run Blvd, Owings Mills, MD 21117",
+   "phone": "(410) 581-8800",
+   "website": "https://locations.theupsstore.com/md/owings-mills/10999-red-run-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/md/owings-mills/10999-red-run-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "The mailbox-services page says all mailboxes have a choice of a 6-month or 12-month term plus an initial $25 set-up fee (as listed on 2026-12-05), with a card on file for auto-renewal. Box rates are not published.",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/md/owings-mills/10999-red-run-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/md/owings-mills/10999-red-run-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store — 9914 Reisterstown Rd",
+   "area": "Owings Mills · Reisterstown Rd (21117)",
+   "address": "9914 Reisterstown Rd, Owings Mills, MD 21117",
+   "phone": "(443) 898-8446",
+   "website": "https://locations.theupsstore.com/md/owings-mills/9914-reisterstown-rd",
+   "bookingUrl": "https://locations.theupsstore.com/md/owings-mills/9914-reisterstown-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/md/owings-mills/9914-reisterstown-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/md/owings-mills/9914-reisterstown-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store — 3581 Washington Blvd",
+   "area": "Halethorpe · Washington Blvd (21227)",
+   "address": "3581 Washington Blvd, Halethorpe, MD 21227",
+   "phone": "(410) 501-3003",
+   "website": "https://locations.theupsstore.com/md/halethorpe/3581-washington-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/md/halethorpe/3581-washington-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "9:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/md/halethorpe/3581-washington-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/md/halethorpe/3581-washington-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store — 5004 Honeygo Center Dr",
+   "area": "Perry Hall · Honeygo Center Dr (21128)",
+   "address": "5004 Honeygo Center Dr, Perry Hall, MD 21128",
+   "phone": "(410) 256-6320",
+   "website": "https://locations.theupsstore.com/md/perry-hall/5004-honeygo-center-dr",
+   "bookingUrl": "https://locations.theupsstore.com/md/perry-hall/5004-honeygo-center-dr/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "9:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/md/perry-hall/5004-honeygo-center-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/md/perry-hall/5004-honeygo-center-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store — 750 Concourse Circle",
+   "area": "Middle River · Concourse Circle (21220)",
+   "address": "750 Concourse Circle, Middle River, MD 21220",
+   "phone": "(410) 344-6593",
+   "website": "https://locations.theupsstore.com/md/middle-river/750-concourse-circle",
+   "bookingUrl": "https://locations.theupsstore.com/md/middle-river/750-concourse-circle/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/md/middle-river/750-concourse-circle"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/md/middle-river/750-concourse-circle/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "The UPS Store — 6720 Ritchie Hwy",
+   "area": "Glen Burnie · Ritchie Hwy (21061)",
+   "address": "6720 Ritchie Hwy, Glen Burnie, MD 21061",
+   "phone": "(410) 761-8933",
+   "website": "https://locations.theupsstore.com/md/glen-burnie/6720-ritchie-hwy",
+   "bookingUrl": "https://locations.theupsstore.com/md/glen-burnie/6720-ritchie-hwy/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "Prices as listed on 2026-12-05 on the mailbox-services page: small personal mailbox $69.00 for 3 months, $126.00 for 6 months, $228.00 for 12 months; medium personal/business mailbox $87.00 / $162.00 / $312.00; large personal/business mailbox $222.00 for 6 months or $432.00 for 12 months (3 months N/A); plus a $25.00 initial set-up fee. Confirm the current rate when you rent.",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/md/glen-burnie/6720-ritchie-hwy"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/md/glen-burnie/6720-ritchie-hwy/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  }
+ ]
+}
