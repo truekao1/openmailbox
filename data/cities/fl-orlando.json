@@ -1,0 +1,768 @@
+{
+ "slug": "fl-orlando",
+ "city": "Orlando",
+ "citySlug": "orlando",
+ "state": "FL",
+ "stateName": "Florida",
+ "focus": "Orlando — Downtown, College Park, SoDo, Conway, Pine Hills, MetroWest, Dr. Phillips, International Drive, Oak Ridge, Hunter’s Creek, Azalea Park, East Orlando, UCF and Lake Nona",
+ "lastUpdated": "2026-12-06",
+ "intro": "This first Orlando page covers 18 UPS Store locations checked on official pages on December 6, 2026. Each has an official location page that lists staffed hours and a mailbox-services page that lists package acceptance from all carriers. They spread across the city: Downtown on East Central Boulevard, College Park, East Colonial Drive, SoDo, Hoffner Avenue near Conway, West Colonial Drive near Pine Hills, Kirkman Road, Dr. Phillips, International Drive, Universal Boulevard, South Orange Blossom Trail near Oak Ridge, Hunter’s Creek, South Semoran Boulevard, Chickasaw Trail, University Boulevard near UCF, Lake Underhill Road and South Alafaya Trail in East Orlando, and Earhart Drive near Lake Nona. 16 of the 18 publish Sunday hours, and 14 stay open until 7:00 PM on weekdays; the rest close at 6:30 PM. None of these stores’ own pages publish mailbox prices or confirm 24-hour lobby access, so ask. It is not a complete inventory: independent pack-and-ship stores, USPS Premium PO Boxes, a few more Orlando UPS Stores, and Winter Park, Kissimmee or Sanford storefronts are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 424 E Central Blvd",
+   "area": "Downtown Orlando · E Central Blvd (32801)",
+   "address": "424 E Central Blvd, Orlando, FL 32801",
+   "phone": "(407) 872-1057",
+   "website": "https://locations.theupsstore.com/fl/orlando/424-e-central-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/424-e-central-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM, December 31 as 10:00 AM – 4:00 PM; closed on Christmas Day, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/424-e-central-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/424-e-central-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store — 2014 Edgewater Dr",
+   "area": "College Park · Edgewater Dr (32804)",
+   "address": "2014 Edgewater Dr, Orlando, FL 32804",
+   "phone": "(407) 601-6969",
+   "website": "https://locations.theupsstore.com/fl/orlando/2014-edgewater-dr",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/2014-edgewater-dr/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/2014-edgewater-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/2014-edgewater-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store — 3208 East Colonial Dr",
+   "area": "Colonialtown / Audubon Park area · E Colonial Dr (32803)",
+   "address": "3208 East Colonial Dr, Orlando, FL 32803",
+   "phone": "(407) 897-3542",
+   "website": "https://locations.theupsstore.com/fl/orlando/3208-east-colonial-dr",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/3208-east-colonial-dr/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/3208-east-colonial-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/3208-east-colonial-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store — 2423 S Orange Ave",
+   "area": "SoDo · S Orange Ave (32806)",
+   "address": "2423 S Orange Ave, Orlando, FL 32806",
+   "phone": "(407) 849-1106",
+   "website": "https://locations.theupsstore.com/fl/orlando/2423-s-orange-ave",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/2423-s-orange-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/2423-s-orange-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/2423-s-orange-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store — 4409 Hoffner Ave",
+   "area": "Conway / Belle Isle area · Hoffner Ave (32812)",
+   "address": "4409 Hoffner Ave, Orlando, FL 32812",
+   "phone": "(407) 851-5772",
+   "website": "https://locations.theupsstore.com/fl/orlando/4409-hoffner-ave",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/4409-hoffner-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/4409-hoffner-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/4409-hoffner-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store — 7355 West Colonial Drive",
+   "area": "Pine Hills area · W Colonial Dr (32818)",
+   "address": "7355 West Colonial Drive, Orlando, FL 32818",
+   "phone": "(407) 501-7942",
+   "website": "https://locations.theupsstore.com/fl/orlando/7355-west-colonial-drive",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/7355-west-colonial-drive/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/7355-west-colonial-drive"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/7355-west-colonial-drive/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store — 4630 S Kirkman Rd",
+   "area": "MetroWest / Kirkman · S Kirkman Rd (32811)",
+   "address": "4630 S Kirkman Rd, Orlando, FL 32811",
+   "phone": "(407) 578-6322",
+   "website": "https://locations.theupsstore.com/fl/orlando/4630-s-kirkman-rd",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/4630-s-kirkman-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "8:30 AM–4:00 PM",
+    "sunday": "11:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/4630-s-kirkman-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/4630-s-kirkman-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store — 7512 Doctor Phillips Blvd",
+   "area": "Dr. Phillips · Doctor Phillips Blvd (32819)",
+   "address": "7512 Doctor Phillips Blvd, Orlando, FL 32819",
+   "phone": "(407) 352-3767",
+   "website": "https://locations.theupsstore.com/fl/orlando/7512-doctor-phillips-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/7512-doctor-phillips-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/7512-doctor-phillips-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/7512-doctor-phillips-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store — 8015 International Dr",
+   "area": "International Drive · I-Drive (32819)",
+   "address": "8015 International Dr, Orlando, FL 32819",
+   "phone": "(407) 413-5858",
+   "website": "https://locations.theupsstore.com/fl/orlando/8015-international-dr",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/8015-international-dr/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/8015-international-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/8015-international-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store — 9924 Universal Blvd",
+   "area": "Universal Blvd near Convention Center (32819)",
+   "address": "9924 Universal Blvd, Orlando, FL 32819",
+   "phone": "(321) 234-0654",
+   "website": "https://locations.theupsstore.com/fl/orlando/9924-universal-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/9924-universal-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/9924-universal-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/9924-universal-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store — 7041 S Orange Blossom Trail",
+   "area": "Oak Ridge area · S Orange Blossom Trail (32809)",
+   "address": "7041 S Orange Blossom Trail, Orlando, FL 32809",
+   "phone": "(407) 698-1411",
+   "website": "https://locations.theupsstore.com/fl/orlando/7041-s-orange-blossom-trail",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/7041-s-orange-blossom-trail/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/7041-s-orange-blossom-trail"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/7041-s-orange-blossom-trail/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store — 3956 Town Center Blvd",
+   "area": "Hunter’s Creek · Town Center Blvd (32837)",
+   "address": "3956 Town Center Blvd, Orlando, FL 32837",
+   "phone": "(407) 855-8766",
+   "website": "https://locations.theupsstore.com/fl/orlando/3956-town-center-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/3956-town-center-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:30 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/3956-town-center-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/3956-town-center-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store — 3936 S Semoran Blvd",
+   "area": "Azalea Park / Semoran · S Semoran Blvd (32822)",
+   "address": "3936 S Semoran Blvd, Orlando, FL 32822",
+   "phone": "(407) 381-1640",
+   "website": "https://locations.theupsstore.com/fl/orlando/3936-s-semoran-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/3936-s-semoran-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/3936-s-semoran-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/3936-s-semoran-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store — 509 S Chickasaw Trail",
+   "area": "East Orlando · S Chickasaw Trail (32825)",
+   "address": "509 S Chickasaw Trail, Orlando, FL 32825",
+   "phone": "(407) 382-3787",
+   "website": "https://locations.theupsstore.com/fl/orlando/509-s-chickasaw-trail",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/509-s-chickasaw-trail/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/509-s-chickasaw-trail"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/509-s-chickasaw-trail/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store — 10151 University Blvd",
+   "area": "UCF / University Blvd (32817)",
+   "address": "10151 University Blvd, Orlando, FL 32817",
+   "phone": "(407) 657-7070",
+   "website": "https://locations.theupsstore.com/fl/orlando/10151-university-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/10151-university-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/10151-university-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/10151-university-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store — 12472 Lake Underhill Rd",
+   "area": "East Orlando near Waterford Lakes · Lake Underhill Rd (32828)",
+   "address": "12472 Lake Underhill Rd, Orlando, FL 32828",
+   "phone": "(407) 658-0101",
+   "website": "https://locations.theupsstore.com/fl/orlando/12472-lake-underhill-rd",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/12472-lake-underhill-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM, December 31 as 10:00 AM – 4:00 PM; closed on Christmas Day, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/12472-lake-underhill-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/12472-lake-underhill-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store — 1969 S Alafaya Trail",
+   "area": "East Orlando · S Alafaya Trail (32828)",
+   "address": "1969 S Alafaya Trail, Orlando, FL 32828",
+   "phone": "(407) 382-0353",
+   "website": "https://locations.theupsstore.com/fl/orlando/1969-s-alafaya-trail",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/1969-s-alafaya-trail/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/1969-s-alafaya-trail"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/1969-s-alafaya-trail/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "The UPS Store — 7151 Earhart Dr",
+   "area": "Lake Nona area · Earhart Dr (32827)",
+   "address": "7151 Earhart Dr, Orlando, FL 32827",
+   "phone": "(407) 813-1926",
+   "website": "https://locations.theupsstore.com/fl/orlando/7151-earhart-dr",
+   "bookingUrl": "https://locations.theupsstore.com/fl/orlando/7151-earhart-dr/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–4:30 PM",
+    "sunday": "10:30 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; closed on Christmas Day, December 31, New Year’s Day and January 18. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/orlando/7151-earhart-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/orlando/7151-earhart-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  }
+ ]
+}
