@@ -1,0 +1,852 @@
+{
+ "slug": "nc-charlotte",
+ "city": "Charlotte",
+ "citySlug": "charlotte",
+ "state": "NC",
+ "stateName": "North Carolina",
+ "focus": "Charlotte — Uptown, South End, Midtown, Elizabeth, NoDa, East Charlotte, West Charlotte, Myers Park, Cotswold, Park Road, Tyvola, Steele Creek, Berewick, Ballantyne area, University City, Davis Lake and Prosperity Church",
+ "lastUpdated": "2026-12-07",
+ "intro": "This first Charlotte page covers 20 UPS Store locations checked on official pages on December 7, 2026. Each has an official location page that lists staffed hours and a mailbox-services page that lists package acceptance from all carriers. They spread across the city: Uptown on East 5th Street, South End, Midtown, Elizabeth, North Tryon near NoDa, Eastway Drive, Wilkinson Boulevard, Corning Place in northwest Charlotte, Selwyn Avenue, Cotswold, Park Road, Tyvola Road, Carmel Road, South Tryon in the Steele Creek area, Berewick, Providence Road near Ballantyne, University City, Davis Lake, Prosperity Church Road and East W.T. Harris Boulevard. 15 of the 20 publish Sunday hours, and 18 stay open until 7:00 PM or later on weekdays (Prosperity Church Road until 8:00 PM); the rest close at 6:30 PM. None of these stores’ own pages publish mailbox prices or confirm 24-hour lobby access, so ask. It is not a complete inventory: independent pack-and-ship stores, USPS Premium PO Boxes, more Charlotte UPS Stores, and Matthews, Pineville, Huntersville or Mint Hill storefronts are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 311 East 5th St",
+   "area": "Uptown · E 5th St (28202)",
+   "address": "311 East 5th St, Charlotte, NC 28202",
+   "phone": "(980) 316-7931",
+   "website": "https://locations.theupsstore.com/nc/charlotte/311-east-5th-st",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/311-east-5th-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/311-east-5th-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/311-east-5th-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 1800 Camden Rd",
+   "area": "South End · Camden Rd (28203)",
+   "address": "1800 Camden Rd, Charlotte, NC 28203",
+   "phone": "(704) 342-1950",
+   "website": "https://locations.theupsstore.com/nc/charlotte/1800-camden-rd",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/1800-camden-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/1800-camden-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/1800-camden-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 601 S Kings Drive",
+   "area": "Midtown / Dilworth edge · S Kings Dr (28204)",
+   "address": "601 S Kings Drive, Charlotte, NC 28204",
+   "phone": "(704) 900-5031",
+   "website": "https://locations.theupsstore.com/nc/charlotte/601-s-kings-drive",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/601-s-kings-drive/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 12 as 8:00 AM – 6:00 PM, December 13 as 10:00 AM – 5:00 PM, December 19 as 8:00 AM – 6:00 PM, December 20 as 10:00 AM – 5:00 PM and December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/601-s-kings-drive"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/601-s-kings-drive/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 401 Hawthorne Lane",
+   "area": "Elizabeth / Plaza Midwood edge · Hawthorne Ln (28204)",
+   "address": "401 Hawthorne Lane, Charlotte, NC 28204",
+   "phone": "(704) 370-6030",
+   "website": "https://locations.theupsstore.com/nc/charlotte/401-hawthorne-lane",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/401-hawthorne-lane/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/401-hawthorne-lane"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/401-hawthorne-lane/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 2729 N Tryon",
+   "area": "North Tryon near NoDa · N Tryon St (28206)",
+   "address": "2729 N Tryon, Charlotte, NC 28206",
+   "phone": "(980) 690-3555",
+   "website": "https://locations.theupsstore.com/nc/charlotte/2729-n-tryon",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/2729-n-tryon/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "10:00 AM–3:30 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/2729-n-tryon"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/2729-n-tryon/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 3124 Eastway Dr",
+   "area": "East Charlotte · Eastway Dr (28205)",
+   "address": "3124 Eastway Dr, Charlotte, NC 28205",
+   "phone": "(980) 224-7275",
+   "website": "https://locations.theupsstore.com/nc/charlotte/3124-eastway-dr",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/3124-eastway-dr/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/3124-eastway-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/3124-eastway-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 3250 Wilkinson Blvd",
+   "area": "West Charlotte · Wilkinson Blvd (28208)",
+   "address": "3250 Wilkinson Blvd, Charlotte, NC 28208",
+   "phone": "(704) 885-0619",
+   "website": "https://locations.theupsstore.com/nc/charlotte/3250-wilkinson-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/3250-wilkinson-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/3250-wilkinson-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/3250-wilkinson-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 4009 Corning Place Dr",
+   "area": "Northwest Charlotte · Corning Place Dr (28216)",
+   "address": "4009 Corning Place Dr, Charlotte, NC 28216",
+   "phone": "(704) 971-0130",
+   "website": "https://locations.theupsstore.com/nc/charlotte/4009-corning-place-dr",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/4009-corning-place-dr/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "9:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/4009-corning-place-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/4009-corning-place-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 2820 Selwyn Ave",
+   "area": "Myers Park / Selwyn · Selwyn Ave (28209)",
+   "address": "2820 Selwyn Ave, Charlotte, NC 28209",
+   "phone": "(704) 338-1713",
+   "website": "https://locations.theupsstore.com/nc/charlotte/2820-selwyn-ave",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/2820-selwyn-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "8:00 AM–2:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/2820-selwyn-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/2820-selwyn-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 338 S Sharon Amity Rd",
+   "area": "Cotswold · S Sharon Amity Rd (28211)",
+   "address": "338 S Sharon Amity Rd, Charlotte, NC 28211",
+   "phone": "(704) 365-4752",
+   "website": "https://locations.theupsstore.com/nc/charlotte/338-s-sharon-amity-rd",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/338-s-sharon-amity-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/338-s-sharon-amity-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/338-s-sharon-amity-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 8508 Park Rd",
+   "area": "Park Road corridor · Park Rd (28210)",
+   "address": "8508 Park Rd, Charlotte, NC 28210",
+   "phone": "(704) 556-9155",
+   "website": "https://locations.theupsstore.com/nc/charlotte/8508-park-rd",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/8508-park-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/8508-park-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/8508-park-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 624 Tyvola Rd",
+   "area": "Tyvola · Tyvola Rd (28217)",
+   "address": "624 Tyvola Rd, Charlotte, NC 28217",
+   "phone": "(704) 523-9850",
+   "website": "https://locations.theupsstore.com/nc/charlotte/624-tyvola-rd",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/624-tyvola-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/624-tyvola-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/624-tyvola-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 4100 Carmel Rd",
+   "area": "Carmel Rd area · Carmel Rd (28226)",
+   "address": "4100 Carmel Rd, Charlotte, NC 28226",
+   "phone": "(704) 541-1161",
+   "website": "https://locations.theupsstore.com/nc/charlotte/4100-carmel-rd",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/4100-carmel-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/4100-carmel-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/4100-carmel-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 8116 South Tryon St",
+   "area": "Steele Creek area · S Tryon St (28273)",
+   "address": "8116 South Tryon St, Charlotte, NC 28273",
+   "phone": "(704) 583-2100",
+   "website": "https://locations.theupsstore.com/nc/charlotte/8116-south-tryon-st",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/8116-south-tryon-st/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "10:00 AM–3:30 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/8116-south-tryon-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/8116-south-tryon-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 4833 Berewick Town Center Dr",
+   "area": "Berewick · Berewick Town Center Dr (28278)",
+   "address": "4833 Berewick Town Center Dr, Charlotte, NC 28278",
+   "phone": "(704) 900-8830",
+   "website": "https://locations.theupsstore.com/nc/charlotte/4833-berewick-town-center-dr",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/4833-berewick-town-center-dr/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/4833-berewick-town-center-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/4833-berewick-town-center-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 10612 Providence Rd",
+   "area": "Providence Rd near Ballantyne · Providence Rd (28277)",
+   "address": "10612 Providence Rd, Charlotte, NC 28277",
+   "phone": "(704) 849-8106",
+   "website": "https://locations.theupsstore.com/nc/charlotte/10612-providence-rd",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/10612-providence-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/10612-providence-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/10612-providence-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 8640 University City Blvd",
+   "area": "University City · University City Blvd (28213)",
+   "address": "8640 University City Blvd, Charlotte, NC 28213",
+   "phone": "(704) 549-8935",
+   "website": "https://locations.theupsstore.com/nc/charlotte/8640-university-city-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/8640-university-city-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/8640-university-city-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/8640-university-city-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 8511 Davis Lake Pkwy",
+   "area": "Davis Lake · Davis Lake Pkwy (28269)",
+   "address": "8511 Davis Lake Pkwy, Charlotte, NC 28269",
+   "phone": "(704) 921-3377",
+   "website": "https://locations.theupsstore.com/nc/charlotte/8511-davis-lake-pkwy",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/8511-davis-lake-pkwy/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/8511-davis-lake-pkwy"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/8511-davis-lake-pkwy/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 3020-I Prosperity Church Rd",
+   "area": "Prosperity Church Rd area · Prosperity Church Rd (28269)",
+   "address": "3020-I Prosperity Church Rd, Charlotte, NC 28269",
+   "phone": "(704) 594-9606",
+   "website": "https://locations.theupsstore.com/nc/charlotte/3020-i-prosperity-church-rd",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/3020-i-prosperity-church-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–8:00 PM",
+    "tuesday": "8:30 AM–8:00 PM",
+    "wednesday": "8:30 AM–8:00 PM",
+    "thursday": "8:30 AM–8:00 PM",
+    "friday": "8:30 AM–8:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/3020-i-prosperity-church-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/3020-i-prosperity-church-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "The UPS Store — 7209 E Wt Harris Blvd",
+   "area": "East Charlotte · E W.T. Harris Blvd (28227)",
+   "address": "7209 E Wt Harris Blvd, Charlotte, NC 28227",
+   "phone": "(704) 567-1545",
+   "website": "https://locations.theupsstore.com/nc/charlotte/7209-e-wt-harris-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/nc/charlotte/7209-e-wt-harris-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nc/charlotte/7209-e-wt-harris-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nc/charlotte/7209-e-wt-harris-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  }
+ ]
+}
