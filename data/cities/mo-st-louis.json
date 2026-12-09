@@ -1,0 +1,726 @@
+{
+ "slug": "mo-st-louis",
+ "city": "St. Louis",
+ "citySlug": "st-louis",
+ "state": "MO",
+ "stateName": "Missouri",
+ "focus": "St. Louis — Central West End, St. Louis Hills, North County and South County, plus inner St. Louis County suburbs: Affton, Richmond Heights, Brentwood, Olivette, Warson Woods, Crestwood, Kirkwood, Creve Coeur, Maryland Heights, Des Peres, Florissant, Manchester and Ballwin",
+ "lastUpdated": "2026-12-08",
+ "intro": "This first St. Louis page covers 17 UPS Store locations checked on official pages on December 8, 2026. Each has an official location page that lists staffed hours and a mailbox-services page that lists package acceptance from all carriers. Four are in St. Louis proper or carry a St. Louis mailing address — the Central West End on Laclede Avenue, St. Louis Hills at Hampton Village, North County on New Halls Ferry Road and South County on Tesson Ferry Road — and the rest are in inner St. Louis County: Affton, Richmond Heights, Brentwood, Olivette, Warson Woods, Crestwood, Kirkwood, Creve Coeur, Maryland Heights, Des Peres, Florissant, Manchester and Ballwin. 13 of the 17 publish Sunday hours, and 5 stay open until 7:00 PM on weekdays (Central West End, New Halls Ferry, Olivette, Creve Coeur and Ballwin); the rest close at 6:30 PM. Every store lists the same holiday closures: Christmas Day, December 31, New Year’s Day and January 18, 2027. Only the Warson Woods store publishes mailbox prices, and only it describes its boxes as 24-hour access; the others do not, so ask. It is not a complete inventory: independent pack-and-ship stores, USPS Premium PO Boxes, Clayton, University City and St. Charles County storefronts are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 4571 Laclede Avenue",
+   "area": "Central West End · Laclede Ave (63108)",
+   "address": "4571 Laclede Avenue, Saint Louis, MO 63108",
+   "phone": "(314) 361-5505",
+   "website": "https://locations.theupsstore.com/mo/saint-louis/4571-laclede-avenue",
+   "bookingUrl": "https://locations.theupsstore.com/mo/saint-louis/4571-laclede-avenue/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/saint-louis/4571-laclede-avenue"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/saint-louis/4571-laclede-avenue/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store — 60 Hampton Village Plaza",
+   "area": "St. Louis Hills · Hampton Village Plaza (63109)",
+   "address": "60 Hampton Village Plaza, Saint Louis, MO 63109",
+   "phone": "(314) 226-9555",
+   "website": "https://locations.theupsstore.com/mo/saint-louis/60-hampton-village-plaza",
+   "bookingUrl": "https://locations.theupsstore.com/mo/saint-louis/60-hampton-village-plaza/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "10:00 AM–3:30 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/saint-louis/60-hampton-village-plaza"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/saint-louis/60-hampton-village-plaza/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store — 10990 New Halls Ferry Rd",
+   "area": "North County · New Halls Ferry Rd (63136)",
+   "address": "10990 New Halls Ferry Rd, Saint Louis, MO 63136",
+   "phone": "(314) 867-9400",
+   "website": "https://locations.theupsstore.com/mo/saint-louis/10990-new-halls-ferry-rd",
+   "bookingUrl": "https://locations.theupsstore.com/mo/saint-louis/10990-new-halls-ferry-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "10:00 AM–3:30 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/saint-louis/10990-new-halls-ferry-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/saint-louis/10990-new-halls-ferry-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store — 12430 Tesson Ferry Rd",
+   "area": "South County · Tesson Ferry Rd (63128)",
+   "address": "12430 Tesson Ferry Rd, Saint Louis, MO 63128",
+   "phone": "(314) 849-4466",
+   "website": "https://locations.theupsstore.com/mo/saint-louis/12430-tesson-ferry-rd",
+   "bookingUrl": "https://locations.theupsstore.com/mo/saint-louis/12430-tesson-ferry-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/saint-louis/12430-tesson-ferry-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/saint-louis/12430-tesson-ferry-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store — 87 Grasso Plaza Shopping Center",
+   "area": "Affton · Grasso Plaza (63123)",
+   "address": "87 Grasso Plaza Shopping Center, Affton, MO 63123",
+   "phone": "(314) 631-0100",
+   "website": "https://locations.theupsstore.com/mo/affton/87-grasso-plaza-shopping-center",
+   "bookingUrl": "https://locations.theupsstore.com/mo/affton/87-grasso-plaza-shopping-center/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "8:30 AM–2:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/affton/87-grasso-plaza-shopping-center"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/affton/87-grasso-plaza-shopping-center/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store — 6642 Clayton Rd",
+   "area": "Richmond Heights · Clayton Rd (63117)",
+   "address": "6642 Clayton Rd, Richmond Heights, MO 63117",
+   "phone": "(314) 781-7244",
+   "website": "https://locations.theupsstore.com/mo/richmond-heights/6642-clayton-rd",
+   "bookingUrl": "https://locations.theupsstore.com/mo/richmond-heights/6642-clayton-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/richmond-heights/6642-clayton-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/richmond-heights/6642-clayton-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store — 8816 Manchester Rd",
+   "area": "Brentwood · Manchester Rd (63144)",
+   "address": "8816 Manchester Rd, Brentwood, MO 63144",
+   "phone": "(314) 962-1622",
+   "website": "https://locations.theupsstore.com/mo/brentwood/8816-manchester-rd",
+   "bookingUrl": "https://locations.theupsstore.com/mo/brentwood/8816-manchester-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/brentwood/8816-manchester-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/brentwood/8816-manchester-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store — 9506 Olive Blvd",
+   "area": "Olivette · Olive Blvd (63132)",
+   "address": "9506 Olive Blvd, Olivette, MO 63132",
+   "phone": "(314) 569-0692",
+   "website": "https://locations.theupsstore.com/mo/olivette/9506-olive-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/mo/olivette/9506-olive-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "11:30 AM–4:30 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page also lists extended holiday-season hours from December 8 through December 23: 8:00 AM – 7:30 PM on weekdays, 9:00 AM – 5:00 PM on Saturdays and 11:00 AM – 5:00 PM on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/olivette/9506-olive-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/olivette/9506-olive-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store — 9909 Manchester Road",
+   "area": "Warson Woods · Manchester Rd (Dierbergs center) (63122)",
+   "address": "9909 Manchester Road, Warson Woods, MO 63122",
+   "phone": "(314) 962-7167",
+   "website": "https://locations.theupsstore.com/mo/warson-woods/9909-manchester-road",
+   "bookingUrl": "https://locations.theupsstore.com/mo/warson-woods/9909-manchester-road/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": true,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "This store’s mailbox-services page prices its boxes as “24 Hour Access” mailboxes and says front door keys are optional, which suggests after-hours box access; confirm how the front-door key works with the store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "As listed on 2026-12-08 on the store’s mailbox-services page (before tax; additional fees may apply): 24 Hour Access mailboxes — Small $60.00 for 3 months, $120.00 for 6 months, $240.00 for 12 months; Medium $90.00 / $180.00 / $360.00; Large $120.00 / $240.00 / $480.00. Full Service mailboxes (no keys; mail held for pickup during business hours) $30.00 / $60.00 / $120.00 for 3 / 6 / 12 months. Key deposits are $10 per key and not included; 3-month minimum; the page advertises 3 months free with a first 12-month prepaid contract.",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/warson-woods/9909-manchester-road"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/warson-woods/9909-manchester-road/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store — 9051 Watson Rd",
+   "area": "Crestwood · Watson Rd (63126)",
+   "address": "9051 Watson Rd, Crestwood, MO 63126",
+   "phone": "(314) 968-5563",
+   "website": "https://locations.theupsstore.com/mo/crestwood/9051-watson-rd",
+   "bookingUrl": "https://locations.theupsstore.com/mo/crestwood/9051-watson-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/crestwood/9051-watson-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/crestwood/9051-watson-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store — 101 W Argonne Dr",
+   "area": "Downtown Kirkwood · W Argonne Dr (63122)",
+   "address": "101 W Argonne Dr, Kirkwood, MO 63122",
+   "phone": "(314) 966-5410",
+   "website": "https://locations.theupsstore.com/mo/kirkwood/101-w-argonne-dr",
+   "bookingUrl": "https://locations.theupsstore.com/mo/kirkwood/101-w-argonne-dr/mailbox-services",
+   "hours": {
+    "monday": "7:30 AM–6:30 PM",
+    "tuesday": "7:30 AM–6:30 PM",
+    "wednesday": "7:30 AM–6:30 PM",
+    "thursday": "7:30 AM–6:30 PM",
+    "friday": "7:30 AM–6:30 PM",
+    "saturday": "10:00 AM–2:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 7:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/kirkwood/101-w-argonne-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/kirkwood/101-w-argonne-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store — 11469 Olive Blvd",
+   "area": "Creve Coeur · Olive Blvd (63141)",
+   "address": "11469 Olive Blvd, Creve Coeur, MO 63141",
+   "phone": "(314) 991-1010",
+   "website": "https://locations.theupsstore.com/mo/creve-coeur/11469-olive-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/mo/creve-coeur/11469-olive-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/creve-coeur/11469-olive-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/creve-coeur/11469-olive-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store — 12685 Dorsett Rd",
+   "area": "Maryland Heights · Dorsett Rd (63043)",
+   "address": "12685 Dorsett Rd, Maryland Heights, MO 63043",
+   "phone": "(314) 542-2270",
+   "website": "https://locations.theupsstore.com/mo/maryland-heights/12685-dorsett-rd",
+   "bookingUrl": "https://locations.theupsstore.com/mo/maryland-heights/12685-dorsett-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/maryland-heights/12685-dorsett-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/maryland-heights/12685-dorsett-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store — 11939 Manchester Rd",
+   "area": "Des Peres · Manchester Rd (63131)",
+   "address": "11939 Manchester Rd, Des Peres, MO 63131",
+   "phone": "(314) 966-4114",
+   "website": "https://locations.theupsstore.com/mo/des-peres/11939-manchester-rd",
+   "bookingUrl": "https://locations.theupsstore.com/mo/des-peres/11939-manchester-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/des-peres/11939-manchester-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/des-peres/11939-manchester-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store — 224 N Hwy 67",
+   "area": "Florissant · N Hwy 67 (63031)",
+   "address": "224 N Hwy 67, Florissant, MO 63031",
+   "phone": "(314) 831-3347",
+   "website": "https://locations.theupsstore.com/mo/florissant/224-n-hwy-67",
+   "bookingUrl": "https://locations.theupsstore.com/mo/florissant/224-n-hwy-67/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/florissant/224-n-hwy-67"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/florissant/224-n-hwy-67/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store — 14248 F Manchester Rd",
+   "area": "Manchester · Manchester Rd (63011)",
+   "address": "14248 F Manchester Rd, Manchester, MO 63011",
+   "phone": "(636) 207-8771",
+   "website": "https://locations.theupsstore.com/mo/manchester/14248-f-manchester-rd",
+   "bookingUrl": "https://locations.theupsstore.com/mo/manchester/14248-f-manchester-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/manchester/14248-f-manchester-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/manchester/14248-f-manchester-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "The UPS Store — 15009 Manchester",
+   "area": "Ballwin · Manchester Rd (63011)",
+   "address": "15009 Manchester, Ballwin, MO 63011",
+   "phone": "(636) 394-9441",
+   "website": "https://locations.theupsstore.com/mo/ballwin/15009-manchester",
+   "bookingUrl": "https://locations.theupsstore.com/mo/ballwin/15009-manchester/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/ballwin/15009-manchester"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/ballwin/15009-manchester/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  }
+ ]
+}
