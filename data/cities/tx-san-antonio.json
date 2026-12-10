@@ -1,0 +1,852 @@
+{
+ "slug": "tx-san-antonio",
+ "city": "San Antonio",
+ "citySlug": "san-antonio",
+ "state": "TX",
+ "stateName": "Texas",
+ "focus": "San Antonio — the Northwest Side and Medical Center, Stone Oak and the Far North Side, the Northeast Side, North Central, Alamo Heights and Olmos Park area, the West and Far West Side (including Alamo Ranch) and the South Side",
+ "lastUpdated": "2026-12-09",
+ "intro": "This first San Antonio page covers 20 UPS Store locations checked on official pages on December 9, 2026. Each has an official location page that lists staffed hours and a mailbox-services page that lists package acceptance from all carriers. They are spread across the city: the Northwest Side and Medical Center (Wurzbach, Huebner, Babcock and Fredericksburg Road), near UTSA on De Zavala Road, Stone Oak and the Far North Side (US 281 North, Evans Road and Overlook Parkway), North Central (Blanco Road and San Pedro Avenue), Alamo Heights and the Alamo Quarry area (Broadway and East Basse Road), near Olmos Park on McCullough Avenue, the Northeast Side (Walzem Road and Austin Highway), the West and Far West Side (Culebra Road, State Highway 151, Potranco Road and Alamo Ranch Parkway) and the South Side on South New Braunfels Avenue. 17 of the 20 publish Sunday hours, and 12 stay open until 7:00 PM on weekdays. Most list the same holiday closures — Christmas Day, December 31, New Year’s Day and January 18, 2027 — but the Potranco Road store lists December 31 and New Year’s Day hours, and the Culebra and Potranco stores post extended December hours. None of these stores publishes mailbox prices or confirms 24-hour box access, so ask. It is not a complete inventory: independent pack-and-ship stores, USPS Premium PO Boxes, Downtown San Antonio and suburbs such as New Braunfels, Schertz and Boerne are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 10004 Wurzbach Rd",
+   "area": "Northwest Side · Wurzbach Rd (78230)",
+   "address": "10004 Wurzbach Rd, San Antonio, TX 78230",
+   "phone": "(210) 697-8481",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/10004-wurzbach-rd",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/10004-wurzbach-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/10004-wurzbach-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/10004-wurzbach-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 10650 Culebra Rd",
+   "area": "West Side · Culebra Rd (78251)",
+   "address": "10650 Culebra Rd, San Antonio, TX 78251",
+   "phone": "(210) 521-6100",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/10650-culebra-rd",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/10650-culebra-rd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page also lists extended holiday-season hours from December 9 through December 30: 8:00 AM – 7:00 PM on weekdays and 9:00 AM – 5:00 PM on Saturdays (December 12, 19 and 26)."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/10650-culebra-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/10650-culebra-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 11703 Huebner Rd",
+   "area": "Northwest Side · Huebner Rd (78230)",
+   "address": "11703 Huebner Rd, San Antonio, TX 78230",
+   "phone": "(210) 699-9200",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/11703-huebner-rd",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/11703-huebner-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "11:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/11703-huebner-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/11703-huebner-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 12016 Alamo Ranch Pkwy",
+   "area": "Far West Side · Alamo Ranch Pkwy (78253)",
+   "address": "12016 Alamo Ranch Pkwy, San Antonio, TX 78253",
+   "phone": "(210) 257-8347",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/12016-alamo-ranch-pkwy",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/12016-alamo-ranch-pkwy/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/12016-alamo-ranch-pkwy"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/12016-alamo-ranch-pkwy/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 14317 Potranco Rd",
+   "area": "Far West Side · Potranco Rd (78245)",
+   "address": "14317 Potranco Rd, San Antonio, TX 78245",
+   "phone": "(210) 455-4801",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/14317-potranco-rd",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/14317-potranco-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 5:00 PM, December 31 as 8:00 AM – 5:00 PM and New Year’s Day as 11:00 AM – 4:00 PM; it lists the store closed on Christmas Day and January 18, 2027. Check the page for a specific date. The page also lists extended holiday-season weekend hours: 9:00 AM – 6:00 PM on Saturdays December 12, 19 and 26 and 11:00 AM – 6:00 PM on Sundays December 13, 20 and 27."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/14317-potranco-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/14317-potranco-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 20770 US Hwy 281 N",
+   "area": "Stone Oak area · US Hwy 281 N (78258)",
+   "address": "20770 US Hwy 281 N, San Antonio, TX 78258",
+   "phone": "(210) 402-3400",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/20770-us-hwy-281-n",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/20770-us-hwy-281-n/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/20770-us-hwy-281-n"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/20770-us-hwy-281-n/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 5003 Walzem Rd",
+   "area": "Northeast Side · Walzem Rd (78218)",
+   "address": "5003 Walzem Rd, San Antonio, TX 78218",
+   "phone": "(210) 310-3008",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/5003-walzem-rd",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/5003-walzem-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/5003-walzem-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/5003-walzem-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 5507 E Evans Rd",
+   "area": "Far North Side · E Evans Rd (78261)",
+   "address": "5507 E Evans Rd, San Antonio, TX 78261",
+   "phone": "(210) 562-3012",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/5507-e-evans-rd",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/5507-e-evans-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/5507-e-evans-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/5507-e-evans-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 5804 Babcock Rd",
+   "area": "Northwest Side · Babcock Rd (78240)",
+   "address": "5804 Babcock Rd, San Antonio, TX 78240",
+   "phone": "(210) 694-5522",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/5804-babcock-rd",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/5804-babcock-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/5804-babcock-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/5804-babcock-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 5886 De Zavala Rd",
+   "area": "Near UTSA · De Zavala Rd (78249)",
+   "address": "5886 De Zavala Rd, San Antonio, TX 78249",
+   "phone": "(210) 641-0081",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/5886-de-zavala-rd",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/5886-de-zavala-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–4:30 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/5886-de-zavala-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/5886-de-zavala-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 8521 Blanco Rd",
+   "area": "North Central · Blanco Rd (78216)",
+   "address": "8521 Blanco Rd, San Antonio, TX 78216",
+   "phone": "(210) 377-3738",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/8521-blanco-rd",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/8521-blanco-rd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/8521-blanco-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/8521-blanco-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 26108 Overlook Pkwy",
+   "area": "Far North Side · Overlook Pkwy (78260)",
+   "address": "26108 Overlook Pkwy, San Antonio, TX 78260",
+   "phone": "(210) 819-4515",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/26108-overlook-pkwy",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/26108-overlook-pkwy/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–2:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/26108-overlook-pkwy"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/26108-overlook-pkwy/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 4007 McCullogh Ave",
+   "area": "Near Olmos Park · McCullough Ave (78212)",
+   "address": "4007 McCullogh Ave, San Antonio, TX 78212",
+   "phone": "(210) 826-8949",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/4007-mccullogh-ave",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/4007-mccullogh-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/4007-mccullogh-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/4007-mccullogh-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 4102 S New Braunfels Ave",
+   "area": "South Side · S New Braunfels Ave (78223)",
+   "address": "4102 S New Braunfels Ave, San Antonio, TX 78223",
+   "phone": "(210) 531-9669",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/4102-s-new-braunfels-ave",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/4102-s-new-braunfels-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/4102-s-new-braunfels-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/4102-s-new-braunfels-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 5150 Broadway St",
+   "area": "Alamo Heights area · Broadway (78209)",
+   "address": "5150 Broadway St, San Antonio, TX 78209",
+   "phone": "(210) 826-9883",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/5150-broadway-st",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/5150-broadway-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/5150-broadway-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/5150-broadway-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 1533 Austin Hwy",
+   "area": "Northeast Side · Austin Hwy (78218)",
+   "address": "1533 Austin Hwy, San Antonio, TX 78218",
+   "phone": "(210) 829-4248",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/1533-austin-hwy",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/1533-austin-hwy/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/1533-austin-hwy"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/1533-austin-hwy/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 7113 San Pedro Ave",
+   "area": "North Central · San Pedro Ave (78216)",
+   "address": "7113 San Pedro Ave, San Antonio, TX 78216",
+   "phone": "(210) 829-1666",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/7113-san-pedro-ave",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/7113-san-pedro-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/7113-san-pedro-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/7113-san-pedro-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 7970 Fredericksburg Rd",
+   "area": "Medical Center · Fredericksburg Rd (78229)",
+   "address": "7970 Fredericksburg Rd, San Antonio, TX 78229",
+   "phone": "(210) 615-0385",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/7970-fredericksburg-rd",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/7970-fredericksburg-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "10:30 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/7970-fredericksburg-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/7970-fredericksburg-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 8403 State Hwy 151",
+   "area": "West Side · State Hwy 151 (78245)",
+   "address": "8403 State Hwy 151, San Antonio, TX 78245",
+   "phone": "(210) 520-0468",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/8403-state-hwy-151",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/8403-state-hwy-151/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "10:00 AM–6:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/8403-state-hwy-151"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/8403-state-hwy-151/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "The UPS Store — 999 E Basse Rd",
+   "area": "Alamo Quarry area · E Basse Rd (78209)",
+   "address": "999 E Basse Rd, San Antonio, TX 78209",
+   "phone": "(210) 828-9559",
+   "website": "https://locations.theupsstore.com/tx/san-antonio/999-e-basse-rd",
+   "bookingUrl": "https://locations.theupsstore.com/tx/san-antonio/999-e-basse-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/999-e-basse-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tx/san-antonio/999-e-basse-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  }
+ ]
+}
