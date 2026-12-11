@@ -1,0 +1,642 @@
+{
+ "slug": "or-portland",
+ "city": "Portland",
+ "citySlug": "portland",
+ "state": "OR",
+ "stateName": "Oregon",
+ "focus": "Portland — Downtown, North Portland, Northeast (Irvington, Hollywood, Gateway and East Portland), Southeast (Hawthorne, Sellwood, Woodstock and Powell), Southwest (Hillsdale, Barbur Boulevard and Raleigh Hills) and the West Hills and Bethany",
+ "lastUpdated": "2026-12-10",
+ "intro": "This first Portland page covers 15 UPS Store locations checked on official pages on December 10, 2026. Each has an official location page that lists staffed hours and a mailbox-services page that lists package acceptance from all carriers. They are spread across the city: Downtown near Portland State on SW 5th Avenue, North Portland on N Lombard Street, Northeast (NE 15th Avenue, NE Sandy Boulevard in the Hollywood area, Gateway on NE 102nd Avenue and East Portland on NE 181st Avenue), Southeast (Hawthorne, Sellwood on SE Tacoma Street, Woodstock and SE Powell Boulevard), Southwest (Hillsdale on Capitol Highway, SW Barbur Boulevard and SW 76th Avenue near Raleigh Hills) and the west side on SW Barnes Road and NW Bethany Boulevard. All 15 publish Sunday hours, and 3 (SW Barnes Road, SW 5th Avenue and SE Powell Boulevard) stay open until 7:00 PM on weekdays. Most list the same holiday closures — Christmas Day, December 31, New Year’s Day and January 18, 2027 — but the SW 5th Avenue and SW Barbur Boulevard stores list December 31 hours, and SW 5th Avenue posts extra December weekend hours. A W Burnside Street store was left out because its page listed it closed every day. None of these stores publishes mailbox prices or confirms 24-hour box access, so ask. It is not a complete inventory: independent pack-and-ship stores, USPS Premium PO Boxes, and suburbs such as Beaverton, Tigard, Lake Oswego, Gresham and Vancouver, WA are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 10940 SW Barnes Rd",
+   "area": "West Portland · SW Barnes Rd (97225)",
+   "address": "10940 SW Barnes Rd, Portland, OR 97225",
+   "phone": "(503) 646-9999",
+   "website": "https://locations.theupsstore.com/or/portland/10940-sw-barnes-rd",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/10940-sw-barnes-rd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/or/portland/10940-sw-barnes-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/or/portland/10940-sw-barnes-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store — 1307 NE 102nd Ave",
+   "area": "Gateway · NE 102nd Ave (97220)",
+   "address": "1307 NE 102nd Ave, Portland, OR 97220",
+   "phone": "(503) 477-6318",
+   "website": "https://locations.theupsstore.com/or/portland/1307-ne-102nd-ave",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/1307-ne-102nd-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/or/portland/1307-ne-102nd-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/or/portland/1307-ne-102nd-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store — 1327 SE Tacoma St",
+   "area": "Sellwood · SE Tacoma St (97202)",
+   "address": "1327 SE Tacoma St, Portland, OR 97202",
+   "phone": "(503) 235-7122",
+   "website": "https://locations.theupsstore.com/or/portland/1327-se-tacoma-st",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/1327-se-tacoma-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/or/portland/1327-se-tacoma-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/or/portland/1327-se-tacoma-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store — 1819 SW 5th Ave",
+   "area": "Downtown / PSU · SW 5th Ave (97201)",
+   "address": "1819 SW 5th Ave, Portland, OR 97201",
+   "phone": "(503) 546-3843",
+   "website": "https://locations.theupsstore.com/or/portland/1819-sw-5th-ave",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/1819-sw-5th-ave/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "11:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 12 as 9:00 AM – 5:00 PM, December 13 as 10:00 AM – 4:00 PM, December 19 as 9:00 AM – 5:00 PM, December 20 as 10:00 AM – 4:00 PM, December 24 as 9:00 AM – 3:00 PM, December 26 as 10:00 AM – 5:00 PM and December 31 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/or/portland/1819-sw-5th-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/or/portland/1819-sw-5th-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store — 2800 N Lombard St",
+   "area": "North Portland · N Lombard St (97217)",
+   "address": "2800 N Lombard St, Portland, OR 97217",
+   "phone": "(503) 477-4672",
+   "website": "https://locations.theupsstore.com/or/portland/2800-n-lombard-st",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/2800-n-lombard-st/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/or/portland/2800-n-lombard-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/or/portland/2800-n-lombard-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store — 3439 NE Sandy Blvd",
+   "area": "Hollywood area · NE Sandy Blvd (97232)",
+   "address": "3439 NE Sandy Blvd, Portland, OR 97232",
+   "phone": "(503) 230-1808",
+   "website": "https://locations.theupsstore.com/or/portland/3439-ne-sandy-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/3439-ne-sandy-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/or/portland/3439-ne-sandy-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/or/portland/3439-ne-sandy-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store — 3519 NE 15th Ave",
+   "area": "Irvington / Alberta area · NE 15th Ave (97212)",
+   "address": "3519 NE 15th Ave, Portland, OR 97212",
+   "phone": "(503) 281-3501",
+   "website": "https://locations.theupsstore.com/or/portland/3519-ne-15th-ave",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/3519-ne-15th-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/or/portland/3519-ne-15th-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/or/portland/3519-ne-15th-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store — 4110 SE Hawthorne",
+   "area": "Hawthorne · SE Hawthorne Blvd (97214)",
+   "address": "4110 SE Hawthorne, Portland, OR 97214",
+   "phone": "(503) 236-5587",
+   "website": "https://locations.theupsstore.com/or/portland/4110-se-hawthorne",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/4110-se-hawthorne/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/or/portland/4110-se-hawthorne"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/or/portland/4110-se-hawthorne/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store — 4207 SE Woodstock Blvd",
+   "area": "Woodstock · SE Woodstock Blvd (97206)",
+   "address": "4207 SE Woodstock Blvd, Portland, OR 97206",
+   "phone": "(503) 788-1400",
+   "website": "https://locations.theupsstore.com/or/portland/4207-se-woodstock-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/4207-se-woodstock-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "10:00 AM–3:30 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/or/portland/4207-se-woodstock-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/or/portland/4207-se-woodstock-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store — 465 NE 181st Ave",
+   "area": "East Portland · NE 181st Ave (97230)",
+   "address": "465 NE 181st Ave, Portland, OR 97230",
+   "phone": "(503) 665-7256",
+   "website": "https://locations.theupsstore.com/or/portland/465-ne-181st-ave",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/465-ne-181st-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/or/portland/465-ne-181st-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/or/portland/465-ne-181st-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store — 4804 NW Bethany Blvd",
+   "area": "Bethany · NW Bethany Blvd (97229)",
+   "address": "4804 NW Bethany Blvd, Portland, OR 97229",
+   "phone": "(503) 533-5522",
+   "website": "https://locations.theupsstore.com/or/portland/4804-nw-bethany-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/4804-nw-bethany-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:30 AM–3:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/or/portland/4804-nw-bethany-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/or/portland/4804-nw-bethany-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store — 4931 SW 76th Ave",
+   "area": "Raleigh Hills area · SW 76th Ave (97225)",
+   "address": "4931 SW 76th Ave, Portland, OR 97225",
+   "phone": "(503) 292-1006",
+   "website": "https://locations.theupsstore.com/or/portland/4931-sw-76th-ave",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/4931-sw-76th-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/or/portland/4931-sw-76th-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/or/portland/4931-sw-76th-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store — 6312 SW Capitol Hwy",
+   "area": "Hillsdale · SW Capitol Hwy (97239)",
+   "address": "6312 SW Capitol Hwy, Portland, OR 97239",
+   "phone": "(503) 293-6559",
+   "website": "https://locations.theupsstore.com/or/portland/6312-sw-capitol-hwy",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/6312-sw-capitol-hwy/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/or/portland/6312-sw-capitol-hwy"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/or/portland/6312-sw-capitol-hwy/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store — 7901 SE Powell Blvd",
+   "area": "Southeast · SE Powell Blvd (97206)",
+   "address": "7901 SE Powell Blvd, Portland, OR 97206",
+   "phone": "(503) 894-8626",
+   "website": "https://locations.theupsstore.com/or/portland/7901-se-powell-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/7901-se-powell-blvd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/or/portland/7901-se-powell-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/or/portland/7901-se-powell-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "The UPS Store — 9220 SW Barbur Blvd",
+   "area": "Southwest · SW Barbur Blvd (97219)",
+   "address": "9220 SW Barbur Blvd, Portland, OR 97219",
+   "phone": "(503) 452-7340",
+   "website": "https://locations.theupsstore.com/or/portland/9220-sw-barbur-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/or/portland/9220-sw-barbur-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/or/portland/9220-sw-barbur-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/or/portland/9220-sw-barbur-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  }
+ ]
+}
