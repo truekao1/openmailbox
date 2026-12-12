@@ -1,0 +1,810 @@
+{
+ "slug": "ca-sacramento",
+ "city": "Sacramento",
+ "citySlug": "sacramento",
+ "state": "CA",
+ "stateName": "California",
+ "focus": "Sacramento — Midtown, East Sacramento and Land Park, South Sacramento (Greenhaven, Florin, Delta Shores and Vineyard), Arden-Arcade and Rosemont, and Natomas",
+ "lastUpdated": "2026-12-11",
+ "intro": "This first Sacramento page covers 19 UPS Store locations checked on official pages on December 11, 2026 — every store the official locator lists under a Sacramento address. Each has an official location page that lists staffed hours and a mailbox-services page that lists package acceptance from all carriers. They are spread across the city: Midtown on S Street, East Sacramento on Folsom Boulevard, Land Park on Freeport Boulevard, the south side (Florin Road near Greenhaven, Delta Shores, Florin Road in South Sacramento, Gerber Road, Calvine Road and Elk Grove Florin Road), Arden-Arcade (Howe Avenue, Fair Oaks Boulevard, El Camino Avenue and Watt Avenue), Bradshaw Road near Rosemont, Madison Avenue on the north edge of the county, and Natomas (W El Camino Avenue, Arena Boulevard, Natomas Crossing Drive and Del Paso Road). 16 of the 19 publish Sunday hours, and 4 (Freeport Boulevard, Gerber Road, Calvine Road and Madison Avenue) stay open until 7:00 PM on weekdays. All list shorter December 24 hours and closures on Christmas Day and New Year’s Day; most are also closed December 31 and January 18, 2027, but six list December 31 hours and the Watt Avenue store lists extra holiday-season hours. None of these stores publishes mailbox prices or confirms 24-hour box access, so ask. It is not a complete inventory: independent pack-and-ship stores, USPS Premium PO Boxes, and nearby cities such as West Sacramento, Elk Grove, Rancho Cordova, Citrus Heights and Roseville are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 1809 S St",
+   "area": "Midtown / Downtown · S St (95811)",
+   "address": "1809 S St, Sacramento, CA 95811",
+   "phone": "(916) 443-2330",
+   "website": "https://locations.theupsstore.com/ca/sacramento/1809-s-st",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/1809-s-st/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/1809-s-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/1809-s-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 5716 Folsom Blvd",
+   "area": "East Sacramento · Folsom Blvd (95819)",
+   "address": "5716 Folsom Blvd, Sacramento, CA 95819",
+   "phone": "(916) 451-8280",
+   "website": "https://locations.theupsstore.com/ca/sacramento/5716-folsom-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/5716-folsom-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/5716-folsom-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/5716-folsom-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 3053 Freeport Blvd",
+   "area": "Land Park · Freeport Blvd (95818)",
+   "address": "3053 Freeport Blvd, Sacramento, CA 95818",
+   "phone": "(916) 441-5026",
+   "website": "https://locations.theupsstore.com/ca/sacramento/3053-freeport-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/3053-freeport-blvd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3053-freeport-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3053-freeport-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 1026 Florin Rd",
+   "area": "Greenhaven / Pocket area · Florin Rd (95831)",
+   "address": "1026 Florin Rd, Sacramento, CA 95831",
+   "phone": "(916) 422-2620",
+   "website": "https://locations.theupsstore.com/ca/sacramento/1026-florin-rd",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/1026-florin-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 8:30 AM – 6:30 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/1026-florin-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/1026-florin-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 8300 Delta Shores South Circle",
+   "area": "Delta Shores · Delta Shores South Circle (95832)",
+   "address": "8300 Delta Shores South Circle, Sacramento, CA 95832",
+   "phone": "(916) 629-9202",
+   "website": "https://locations.theupsstore.com/ca/sacramento/8300-delta-shores-south-circle",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/8300-delta-shores-south-circle/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 8:30 AM – 6:30 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/8300-delta-shores-south-circle"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/8300-delta-shores-south-circle/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 4540 Florin Rd",
+   "area": "South Sacramento · Florin Rd (95823)",
+   "address": "4540 Florin Rd, Sacramento, CA 95823",
+   "phone": "(916) 399-9922",
+   "website": "https://locations.theupsstore.com/ca/sacramento/4540-florin-rd",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/4540-florin-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 8:30 AM – 6:30 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/4540-florin-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/4540-florin-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 7902 Gerber Rd",
+   "area": "Florin area · Gerber Rd (95828)",
+   "address": "7902 Gerber Rd, Sacramento, CA 95828",
+   "phone": "(916) 689-5800",
+   "website": "https://locations.theupsstore.com/ca/sacramento/7902-gerber-rd",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/7902-gerber-rd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/7902-gerber-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/7902-gerber-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 8250 Calvine Rd",
+   "area": "Vineyard area · Calvine Rd (95828)",
+   "address": "8250 Calvine Rd, Sacramento, CA 95828",
+   "phone": "(916) 525-2369",
+   "website": "https://locations.theupsstore.com/ca/sacramento/8250-calvine-rd",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/8250-calvine-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "9:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/8250-calvine-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/8250-calvine-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 8359 Elk Grove Florin Rd",
+   "area": "Vineyard area · Elk Grove Florin Rd (95829)",
+   "address": "8359 Elk Grove Florin Rd, Sacramento, CA 95829",
+   "phone": "(916) 691-6330",
+   "website": "https://locations.theupsstore.com/ca/sacramento/8359-elk-grove-florin-rd",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/8359-elk-grove-florin-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 8:30 AM – 6:30 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/8359-elk-grove-florin-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/8359-elk-grove-florin-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 3643 Bradshaw Road",
+   "area": "Rosemont area · Bradshaw Rd (95827)",
+   "address": "3643 Bradshaw Road, Sacramento, CA 95827",
+   "phone": "(916) 362-5470",
+   "website": "https://locations.theupsstore.com/ca/sacramento/3643-bradshaw-road",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/3643-bradshaw-road/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 8:30 AM – 6:30 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3643-bradshaw-road"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3643-bradshaw-road/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 1731 Howe Ave",
+   "area": "Arden-Arcade · Howe Ave (95825)",
+   "address": "1731 Howe Ave, Sacramento, CA 95825",
+   "phone": "(916) 921-9221",
+   "website": "https://locations.theupsstore.com/ca/sacramento/1731-howe-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/1731-howe-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/1731-howe-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/1731-howe-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 2443 Fair Oaks Blvd",
+   "area": "Arden-Arcade · Fair Oaks Blvd (95825)",
+   "address": "2443 Fair Oaks Blvd, Sacramento, CA 95825",
+   "phone": "(916) 971-4957",
+   "website": "https://locations.theupsstore.com/ca/sacramento/2443-fair-oaks-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/2443-fair-oaks-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/2443-fair-oaks-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/2443-fair-oaks-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 3308 El Camino Ave",
+   "area": "Arden-Arcade · El Camino Ave (95821)",
+   "address": "3308 El Camino Ave, Sacramento, CA 95821",
+   "phone": "(916) 481-7676",
+   "website": "https://locations.theupsstore.com/ca/sacramento/3308-el-camino-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/3308-el-camino-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3308-el-camino-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3308-el-camino-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 3335 Watt Ave",
+   "area": "Arden-Arcade · Watt Ave (95821)",
+   "address": "3335 Watt Ave, Sacramento, CA 95821",
+   "phone": "(916) 484-0938",
+   "website": "https://locations.theupsstore.com/ca/sacramento/3335-watt-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/3335-watt-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 20 as 10:00 AM – 4:00 PM, December 24 as 8:30 AM – 3:00 PM, December 31 as 8:30 AM – 6:30 PM and January 18, 2027 as 8:30 AM – 6:30 PM; it lists the store closed on Christmas Day and New Year’s Day. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3335-watt-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3335-watt-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 5044 Madison Ave",
+   "area": "North Sacramento County · Madison Ave (95841)",
+   "address": "5044 Madison Ave, Sacramento, CA 95841",
+   "phone": "(916) 418-4711",
+   "website": "https://locations.theupsstore.com/ca/sacramento/5044-madison-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/5044-madison-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/5044-madison-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/5044-madison-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 1520 W El Camino Ave",
+   "area": "South Natomas · W El Camino Ave (95833)",
+   "address": "1520 W El Camino Ave, Sacramento, CA 95833",
+   "phone": "(916) 648-1041",
+   "website": "https://locations.theupsstore.com/ca/sacramento/1520-w-el-camino-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/1520-w-el-camino-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/1520-w-el-camino-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/1520-w-el-camino-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 3230 Arena Blvd",
+   "area": "North Natomas · Arena Blvd (95834)",
+   "address": "3230 Arena Blvd, Sacramento, CA 95834",
+   "phone": "(916) 419-0600",
+   "website": "https://locations.theupsstore.com/ca/sacramento/3230-arena-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/3230-arena-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3230-arena-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/3230-arena-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 2121 Natomas Crossing Dr",
+   "area": "North Natomas · Natomas Crossing Dr (95834)",
+   "address": "2121 Natomas Crossing Dr, Sacramento, CA 95834",
+   "phone": "(916) 419-6267",
+   "website": "https://locations.theupsstore.com/ca/sacramento/2121-natomas-crossing-dr",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/2121-natomas-crossing-dr/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/2121-natomas-crossing-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/2121-natomas-crossing-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The UPS Store — 2701 Del Paso Rd",
+   "area": "North Natomas · Del Paso Rd (95835)",
+   "address": "2701 Del Paso Rd, Sacramento, CA 95835",
+   "phone": "(916) 285-7193",
+   "website": "https://locations.theupsstore.com/ca/sacramento/2701-del-paso-rd",
+   "bookingUrl": "https://locations.theupsstore.com/ca/sacramento/2701-del-paso-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/sacramento/2701-del-paso-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/sacramento/2701-del-paso-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  }
+ ]
+}
