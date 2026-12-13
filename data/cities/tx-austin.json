@@ -1,0 +1,852 @@
+{
+  "slug": "tx-austin",
+  "city": "Austin",
+  "citySlug": "austin",
+  "state": "TX",
+  "stateName": "Texas",
+  "focus": "Austin — Downtown, Clarksville, East Austin, central Austin and Mueller, Burnet Road, East Riverside, South Congress and South Lamar, South and Southwest Austin, West Austin (Bee Caves Road), North Austin, Wells Branch and the northwest (RR 620 and Lake Creek)",
+  "lastUpdated": "2026-12-12",
+  "intro": "This first Austin page covers 20 UPS Store locations checked on official pages on December 12, 2026. Each has an official location page that lists staffed hours and a mailbox-services page that lists package acceptance from all carriers. They are spread across the city: Downtown (Lavaca Street, East 4th Street and West Martin Luther King Jr Boulevard), Clarksville on West 6th Street, East Austin on East 6th Street, central Austin (West 34th Street and East 41st Street), the Mueller area on East 51st Street, Burnet Road, East Riverside, South Congress (two stores), South Lamar, Westgate Boulevard, West William Cannon Drive, Bee Caves Road, North MoPac, Wells Branch Parkway, and the northwest (RR 620 N and North Lake Creek Parkway). 18 of the 20 publish Sunday hours (North Lake Creek Parkway until 6:00 PM), and 16 stay open until 7:00 PM or later on weekdays (RR 620 N until 7:30 PM). All list shorter December 24 hours and closures on Christmas Day and New Year’s Day; most are also closed December 31 and January 18, 2027, but seven list December 31 hours. Only the East 6th Street store publishes mailbox prices, and none confirms 24-hour box access, so ask. It is not a complete inventory: other UPS Stores in Austin, independent pack-and-ship stores, USPS Premium PO Boxes, and nearby cities such as Round Rock, Cedar Park, Pflugerville and Georgetown are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+  "listings": [
+    {
+      "name": "The UPS Store — 1108 Lavaca St",
+      "area": "Downtown · Lavaca St (78701)",
+      "address": "1108 Lavaca St, Ste 110, Austin, TX 78701",
+      "phone": "(512) 478-2917",
+      "website": "https://locations.theupsstore.com/tx/austin/1108-lavaca-st",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/1108-lavaca-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/1108-lavaca-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/1108-lavaca-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 500 E 4th St",
+      "area": "Downtown · E 4th St (78701)",
+      "address": "500 E 4th St, Austin, TX 78701",
+      "phone": "(512) 682-2828",
+      "website": "https://locations.theupsstore.com/tx/austin/500-e-4th-st",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/500-e-4th-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "10:00 AM–5:00 PM",
+        "sunday": "10:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/500-e-4th-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/500-e-4th-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 512 W Martin Luther King Jr Blvd",
+      "area": "Downtown / UT · W Martin Luther King Jr Blvd (78701)",
+      "address": "512 W Martin Luther King Jr Blvd, Austin, TX 78701",
+      "phone": "(512) 478-2334",
+      "website": "https://locations.theupsstore.com/tx/austin/512-w-martin-luther-king-jr-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/512-w-martin-luther-king-jr-blvd/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/512-w-martin-luther-king-jr-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/512-w-martin-luther-king-jr-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 1211 W 6th St",
+      "area": "Clarksville · W 6th St (78703)",
+      "address": "1211 W 6th St, Ste 600, Austin, TX 78703",
+      "phone": "(512) 297-2500",
+      "website": "https://locations.theupsstore.com/tx/austin/1211-w-6th-st",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/1211-w-6th-st/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM and December 31 as 9:00 AM – 7:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/1211-w-6th-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/1211-w-6th-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 2401 E 6th Street",
+      "area": "East Austin · E 6th St (78702)",
+      "address": "2401 E 6th Street, Ste 3037, Austin, TX 78702",
+      "phone": "(512) 814-0286",
+      "website": "https://locations.theupsstore.com/tx/austin/2401-e-6th-street",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/2401-e-6th-street/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM, December 31 as 8:30 AM – 5:00 PM and January 18, 2027 as 8:30 AM – 7:00 PM; it lists the store closed on Christmas Day and New Year’s Day. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "As listed on 2026-12-12 on the store’s mailbox-services page: Full Service Mailbox $90.00 for 3 months, $168.00 for 6 months, $312.00 for 12 months; All Access Mailbox $105.00 / $198.00 / $372.00 for 3 / 6 / 12 months; set-up fee $20.00. The page does not say whether taxes or key deposits are extra, so confirm the total with the store.",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/2401-e-6th-street"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/2401-e-6th-street/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 1101 W 34th St",
+      "area": "Central · W 34th St (78705)",
+      "address": "1101 W 34th St, Austin, TX 78705",
+      "phone": "(512) 454-0020",
+      "website": "https://locations.theupsstore.com/tx/austin/1101-w-34th-st",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/1101-w-34th-st/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/1101-w-34th-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/1101-w-34th-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 1000 E 41st St",
+      "area": "Hyde Park area · E 41st St (78751)",
+      "address": "1000 E 41st St, Ste 250, Austin, TX 78751",
+      "phone": "(512) 615-3570",
+      "website": "https://locations.theupsstore.com/tx/austin/1000-e-41st-st",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/1000-e-41st-st/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM, December 31 as 8:30 AM – 5:00 PM and January 18, 2027 as 8:30 AM – 7:00 PM; it lists the store closed on Christmas Day and New Year’s Day. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/1000-e-41st-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/1000-e-41st-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 1801 E 51st",
+      "area": "Mueller area · E 51st St (78723)",
+      "address": "1801 E 51st, Bldg C Ste 365, Austin, TX 78723",
+      "phone": "(512) 531-9850",
+      "website": "https://locations.theupsstore.com/tx/austin/1801-e-51st",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/1801-e-51st/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:30 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/1801-e-51st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/1801-e-51st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 7421 Burnet Rd",
+      "area": "Crestview / Allandale · Burnet Rd (78757)",
+      "address": "7421 Burnet Rd, Austin, TX 78757",
+      "phone": "(512) 467-8890",
+      "website": "https://locations.theupsstore.com/tx/austin/7421-burnet-rd",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/7421-burnet-rd/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/7421-burnet-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/7421-burnet-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 1920 E Riverside Dr",
+      "area": "East Riverside · E Riverside Dr (78741)",
+      "address": "1920 E Riverside Dr, Ste A120, Austin, TX 78741",
+      "phone": "(512) 240-9340",
+      "website": "https://locations.theupsstore.com/tx/austin/1920-e-riverside-dr",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/1920-e-riverside-dr/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/1920-e-riverside-dr"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/1920-e-riverside-dr/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 2407 S Congress Ave",
+      "area": "South Congress · S Congress Ave (78704)",
+      "address": "2407 S Congress Ave, Ste E, Austin, TX 78704",
+      "phone": "(512) 373-8022",
+      "website": "https://locations.theupsstore.com/tx/austin/2407-s-congress-ave",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/2407-s-congress-ave/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM and December 31 as 9:00 AM – 7:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/2407-s-congress-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/2407-s-congress-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 3005 S Lamar Blvd",
+      "area": "South Lamar · S Lamar Blvd (78704)",
+      "address": "3005 S Lamar Blvd, Ste D109, Austin, TX 78704",
+      "phone": "(512) 707-8600",
+      "website": "https://locations.theupsstore.com/tx/austin/3005-s-lamar-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/3005-s-lamar-blvd/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/3005-s-lamar-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/3005-s-lamar-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 8708 S Congress Ave",
+      "area": "South Austin · S Congress Ave (78745)",
+      "address": "8708 S Congress Ave, Ste 500, Austin, TX 78745",
+      "phone": "(512) 615-1238",
+      "website": "https://locations.theupsstore.com/tx/austin/8708-s-congress-ave",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/8708-s-congress-ave/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM, December 31 as 8:30 AM – 5:00 PM and January 18, 2027 as 8:30 AM – 7:00 PM; it lists the store closed on Christmas Day and New Year’s Day. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/8708-s-congress-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/8708-s-congress-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 6800 Westgate Blvd",
+      "area": "South Austin · Westgate Blvd (78745)",
+      "address": "6800 Westgate Blvd, Ste 132, Austin, TX 78745",
+      "phone": "(512) 444-6466",
+      "website": "https://locations.theupsstore.com/tx/austin/6800-westgate-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/6800-westgate-blvd/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/6800-westgate-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/6800-westgate-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 4301 W William Cannon Dr",
+      "area": "Southwest · W William Cannon Dr (78749)",
+      "address": "4301 W William Cannon Dr, Ste B-150, Austin, TX 78749",
+      "phone": "(512) 358-7100",
+      "website": "https://locations.theupsstore.com/tx/austin/4301-w-william-cannon-dr",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/4301-w-william-cannon-dr/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/4301-w-william-cannon-dr"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/4301-w-william-cannon-dr/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 3267 Bee Caves Rd",
+      "area": "West Austin · Bee Caves Rd (78746)",
+      "address": "3267 Bee Caves Rd, Ste 107, Austin, TX 78746",
+      "phone": "(512) 328-7933",
+      "website": "https://locations.theupsstore.com/tx/austin/3267-bee-caves-rd",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/3267-bee-caves-rd/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "10:30 AM–3:30 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/3267-bee-caves-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/3267-bee-caves-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 12407 Mopac Expwy N",
+      "area": "North Austin · MoPac Expy N (78758)",
+      "address": "12407 Mopac Expwy N, #250, Austin, TX 78758",
+      "phone": "(512) 834-2633",
+      "website": "https://locations.theupsstore.com/tx/austin/12407-mopac-expwy-n",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/12407-mopac-expwy-n/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM and December 31 as 9:00 AM – 7:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/12407-mopac-expwy-n"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/12407-mopac-expwy-n/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 1779 Wells Branch Pkwy",
+      "area": "Far North · Wells Branch Pkwy (78728)",
+      "address": "1779 Wells Branch Pkwy, #110B, Austin, TX 78728",
+      "phone": "(512) 990-7978",
+      "website": "https://locations.theupsstore.com/tx/austin/1779-wells-branch-pkwy",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/1779-wells-branch-pkwy/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/1779-wells-branch-pkwy"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/1779-wells-branch-pkwy/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 7301 Ranch Rd 620 N",
+      "area": "Northwest · RR 620 N (78726)",
+      "address": "7301 Ranch Rd 620 N, Ste 155, Austin, TX 78726",
+      "phone": "(512) 219-8022",
+      "website": "https://locations.theupsstore.com/tx/austin/7301-ranch-rd-620-n",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/7301-ranch-rd-620-n/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:30 PM",
+        "tuesday": "9:00 AM–7:30 PM",
+        "wednesday": "9:00 AM–7:30 PM",
+        "thursday": "9:00 AM–7:30 PM",
+        "friday": "9:00 AM–7:30 PM",
+        "saturday": "10:00 AM–3:00 PM",
+        "sunday": "10:00 AM–3:30 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/7301-ranch-rd-620-n"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/7301-ranch-rd-620-n/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "The UPS Store — 9741 N Lake Creek Pkwy",
+      "area": "Northwest · N Lake Creek Pkwy (78717)",
+      "address": "9741 N Lake Creek Pkwy, Ste C, Austin, TX 78717",
+      "phone": "(512) 953-8150",
+      "website": "https://locations.theupsstore.com/tx/austin/9741-n-lake-creek-pkwy",
+      "bookingUrl": "https://locations.theupsstore.com/tx/austin/9741-n-lake-creek-pkwy/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "10:00 AM–6:00 PM",
+        "sunday": "10:00 AM–6:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM, December 31 as 8:00 AM – 3:00 PM and January 18, 2027 as 8:00 AM – 7:00 PM; it lists the store closed on Christmas Day and New Year’s Day. Check the page for a specific date."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tx/austin/9741-n-lake-creek-pkwy"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tx/austin/9741-n-lake-creek-pkwy/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-12"
+    }
+  ]
+}
