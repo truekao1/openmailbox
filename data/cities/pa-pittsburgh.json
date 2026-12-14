@@ -1,0 +1,642 @@
+{
+ "slug": "pa-pittsburgh",
+ "city": "Pittsburgh",
+ "citySlug": "pittsburgh",
+ "state": "PA",
+ "stateName": "Pennsylvania",
+ "focus": "Pittsburgh — South Side, Oakland, the Fox Chapel area on Freeport Road, the North Hills, the Robinson area, the South Hills and Plum — plus nearby UPS Store locations in Bethel Park, Bridgeville, Monroeville, Wexford, Moon Township and White Oak",
+ "lastUpdated": "2026-12-13",
+ "intro": "This first Pittsburgh page covers 15 UPS Store locations checked on official pages on December 13, 2026 — all 9 stores the official locator lists under a Pittsburgh address, plus 6 nearby stores in Bethel Park, Bridgeville, Monroeville, Wexford, Moon Township and White Oak. Each has an official location page that lists staffed hours and a mailbox-services page that lists package acceptance from all carriers. In the city and its Pittsburgh-address suburbs they are on East Carson Street in the South Side, Forbes Avenue in Oakland, Freeport Road near Fox Chapel, McKnight Road and Covenant Avenue in the North Hills, Park Manor Boulevard near Robinson, Old Clairton Road and South Hills Village in the South Hills, and Golden Mile Highway near Plum. 10 of the 15 publish Sunday hours, and 6 stay open until at least 7:00 PM on weekdays (Park Manor Boulevard, South Hills Village, Bridgeville, Monroeville and Moon Township until 7:00 PM; Golden Mile Highway until 7:30 PM). All list shorter December 24 hours and closures on Christmas Day and New Year’s Day; most are also closed December 31 and January 18, 2027, but four list December 31 hours and the White Oak store lists extra holiday-season hours. None of these stores publishes mailbox prices or confirms 24-hour box access, so ask. It is not a complete inventory: independent pack-and-ship stores, USPS Premium PO Boxes, Downtown and the East End beyond Oakland, and other suburbs are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 1735 E Carson St",
+   "area": "South Side · E Carson St (15203)",
+   "address": "1735 E Carson St, Pittsburgh, PA 15203",
+   "phone": "(412) 381-7755",
+   "website": "https://locations.theupsstore.com/pa/pittsburgh/1735-e-carson-st",
+   "bookingUrl": "https://locations.theupsstore.com/pa/pittsburgh/1735-e-carson-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/1735-e-carson-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/1735-e-carson-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store — 3945 Forbes Ave",
+   "area": "Oakland · Forbes Ave (15213)",
+   "address": "3945 Forbes Ave, Pittsburgh, PA 15213",
+   "phone": "(412) 621-6261",
+   "website": "https://locations.theupsstore.com/pa/pittsburgh/3945-forbes-ave",
+   "bookingUrl": "https://locations.theupsstore.com/pa/pittsburgh/3945-forbes-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/3945-forbes-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/3945-forbes-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store — 1151 Freeport Rd",
+   "area": "Fox Chapel area · Freeport Rd (15238)",
+   "address": "1151 Freeport Rd, Pittsburgh, PA 15238",
+   "phone": "(412) 782-4003",
+   "website": "https://locations.theupsstore.com/pa/pittsburgh/1151-freeport-rd",
+   "bookingUrl": "https://locations.theupsstore.com/pa/pittsburgh/1151-freeport-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/1151-freeport-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/1151-freeport-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store — 4885 Mc Knight Rd",
+   "area": "North Hills · McKnight Rd (15237)",
+   "address": "4885 Mc Knight Rd, Pittsburgh, PA 15237",
+   "phone": "(412) 369-9200",
+   "website": "https://locations.theupsstore.com/pa/pittsburgh/4885-mc-knight-rd",
+   "bookingUrl": "https://locations.theupsstore.com/pa/pittsburgh/4885-mc-knight-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "9:00 AM–6:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/4885-mc-knight-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/4885-mc-knight-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store — 8878 Covenant Ave",
+   "area": "North Hills · Covenant Ave (15237)",
+   "address": "8878 Covenant Ave, Pittsburgh, PA 15237",
+   "phone": "(412) 364-8850",
+   "website": "https://locations.theupsstore.com/pa/pittsburgh/8878-covenant-ave",
+   "bookingUrl": "https://locations.theupsstore.com/pa/pittsburgh/8878-covenant-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM and December 31 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/8878-covenant-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/8878-covenant-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store — 1525 Park Manor Blvd",
+   "area": "Robinson area · Park Manor Blvd (15205)",
+   "address": "1525 Park Manor Blvd, Pittsburgh, PA 15205",
+   "phone": "(412) 787-5912",
+   "website": "https://locations.theupsstore.com/pa/pittsburgh/1525-park-manor-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/pa/pittsburgh/1525-park-manor-blvd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "9:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/1525-park-manor-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/1525-park-manor-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store — 10 Old Clairton Rd",
+   "area": "South Hills · Old Clairton Rd (15236)",
+   "address": "10 Old Clairton Rd, Pittsburgh, PA 15236",
+   "phone": "(412) 653-8020",
+   "website": "https://locations.theupsstore.com/pa/pittsburgh/10-old-clairton-rd",
+   "bookingUrl": "https://locations.theupsstore.com/pa/pittsburgh/10-old-clairton-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/10-old-clairton-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/10-old-clairton-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store — 301 South Hills Village",
+   "area": "South Hills · South Hills Village (15241)",
+   "address": "301 South Hills Village, Pittsburgh, PA 15241",
+   "phone": "(412) 833-5714",
+   "website": "https://locations.theupsstore.com/pa/pittsburgh/301-south-hills-village",
+   "bookingUrl": "https://locations.theupsstore.com/pa/pittsburgh/301-south-hills-village/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/301-south-hills-village"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/301-south-hills-village/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store — 2366 Golden Mile Hwy",
+   "area": "Plum area · Golden Mile Hwy (15239)",
+   "address": "2366 Golden Mile Hwy, Pittsburgh, PA 15239",
+   "phone": "(724) 733-1111",
+   "website": "https://locations.theupsstore.com/pa/pittsburgh/2366-golden-mile-hwy",
+   "bookingUrl": "https://locations.theupsstore.com/pa/pittsburgh/2366-golden-mile-hwy/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:30 PM",
+    "tuesday": "9:00 AM–7:30 PM",
+    "wednesday": "9:00 AM–7:30 PM",
+    "thursday": "9:00 AM–7:30 PM",
+    "friday": "9:00 AM–7:30 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/2366-golden-mile-hwy"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/pa/pittsburgh/2366-golden-mile-hwy/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store — 5225 Library Road South Park Shops",
+   "area": "Bethel Park · Library Rd (15102)",
+   "address": "5225 Library Road South Park Shops, Bethel Park, PA 15102",
+   "phone": "(412) 854-5955",
+   "website": "https://locations.theupsstore.com/pa/bethel-park/5225-library-road-south-park-shops",
+   "bookingUrl": "https://locations.theupsstore.com/pa/bethel-park/5225-library-road-south-park-shops/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/pa/bethel-park/5225-library-road-south-park-shops"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/pa/bethel-park/5225-library-road-south-park-shops/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store — 1597 Washington Pike",
+   "area": "Bridgeville · Washington Pike (15017)",
+   "address": "1597 Washington Pike, Bridgeville, PA 15017",
+   "phone": "(412) 446-2777",
+   "website": "https://locations.theupsstore.com/pa/bridgeville/1597-washington-pike",
+   "bookingUrl": "https://locations.theupsstore.com/pa/bridgeville/1597-washington-pike/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/pa/bridgeville/1597-washington-pike"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/pa/bridgeville/1597-washington-pike/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store — 322 Mall Blvd",
+   "area": "Monroeville · Mall Blvd (15146)",
+   "address": "322 Mall Blvd, Monroeville, PA 15146",
+   "phone": "(412) 856-9818",
+   "website": "https://locations.theupsstore.com/pa/monroeville/322-mall-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/pa/monroeville/322-mall-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 10:00 AM – 2:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/pa/monroeville/322-mall-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/pa/monroeville/322-mall-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store — 3000 Village Run Rd",
+   "area": "Wexford · Village Run Rd (15090)",
+   "address": "3000 Village Run Rd, Wexford, PA 15090",
+   "phone": "(724) 934-1088",
+   "website": "https://locations.theupsstore.com/pa/wexford/3000-village-run-rd",
+   "bookingUrl": "https://locations.theupsstore.com/pa/wexford/3000-village-run-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM and December 31 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/pa/wexford/3000-village-run-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/pa/wexford/3000-village-run-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store — 5990 University Blvd",
+   "area": "Moon Township · University Blvd (15108)",
+   "address": "5990 University Blvd, Moon Township, PA 15108",
+   "phone": "(412) 264-9333",
+   "website": "https://locations.theupsstore.com/pa/moon-township/5990-university-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/pa/moon-township/5990-university-blvd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/pa/moon-township/5990-university-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/pa/moon-township/5990-university-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "The UPS Store — 1985 Lincoln Way",
+   "area": "White Oak · Lincoln Way (15131)",
+   "address": "1985 Lincoln Way, White Oak, PA 15131",
+   "phone": "(412) 664-1482",
+   "website": "https://locations.theupsstore.com/pa/white-oak/1985-lincoln-way",
+   "bookingUrl": "https://locations.theupsstore.com/pa/white-oak/1985-lincoln-way/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "11:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 13 as 10:00 AM – 3:00 PM, December 19 as 9:00 AM – 3:00 PM, December 20 as 10:00 AM – 3:00 PM, December 24 as 8:00 AM – 3:00 PM, December 31 as 8:00 AM – 2:00 PM and January 18, 2027 as 8:00 AM – 6:30 PM; it lists the store closed on Christmas Day and New Year’s Day. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/pa/white-oak/1985-lincoln-way"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/pa/white-oak/1985-lincoln-way/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  }
+ ]
+}
