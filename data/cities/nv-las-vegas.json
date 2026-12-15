@@ -1,0 +1,768 @@
+{
+ "slug": "nv-las-vegas",
+ "city": "Las Vegas",
+ "citySlug": "las-vegas",
+ "state": "NV",
+ "stateName": "Nevada",
+ "focus": "Las Vegas — Summerlin South, The Lakes, Spring Valley, the Southwest, Southern Highlands, Silverado Ranch, the University District, Paradise Road, East Las Vegas, the North and Northwest and Centennial Hills (Las Vegas–address UPS Store locations only)",
+ "lastUpdated": "2026-12-14",
+ "intro": "This first Las Vegas page covers 18 of the 59 UPS Store locations the official locator lists under a Las Vegas address, checked on official pages on December 14, 2026. We picked stores with longer weekday or weekend hours and spread them across the valley: Summerlin South (Lavender Hill Drive), The Lakes and West Sahara Avenue, Spring Valley (West Tropicana Avenue), South Rainbow Boulevard and Blue Diamond Road in the Southwest, Southern Highlands, Silverado Ranch (South Maryland Parkway), the University District (East Flamingo Road), Paradise Road near the Convention Center, East Flamingo Road, East Charleston Boulevard, Boulder Highway, Rancho Drive near downtown, and Craig Road, North Decatur Boulevard and West Farm Road in the north and northwest. Each has an official location page that lists staffed hours and a mailbox-services page that lists package acceptance from all carriers. 17 of the 18 publish Sunday hours, and 4 stay open until at least 7:00 PM on weekdays (9250 South Rainbow Boulevard until 8:00 PM; Blue Diamond Road, Lavender Hill Drive and West Sahara Avenue until 7:00 PM). The Paradise Road store keeps unusual hours: weekdays until 4:00 PM but Saturday until 9:00 PM and Sunday until 8:00 PM. All list shorter December 24 hours and closures on Christmas Day and New Year’s Day; most are also closed December 31 and January 18, 2027, and a few list extended December hours. None of these stores publishes mailbox prices or confirms 24-hour box access, so ask. It is not a complete inventory: the other Las Vegas UPS Stores, independent pack-and-ship stores, USPS Premium PO Boxes, and Henderson and North Las Vegas are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 9250 S Rainbow Blvd",
+   "area": "Southwest · S Rainbow Blvd (89139)",
+   "address": "9250 S Rainbow Blvd, Las Vegas, NV 89139",
+   "phone": "(725) 214-4573",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/9250-s-rainbow-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/9250-s-rainbow-blvd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–8:00 PM",
+    "tuesday": "9:00 AM–8:00 PM",
+    "wednesday": "9:00 AM–8:00 PM",
+    "thursday": "9:00 AM–8:00 PM",
+    "friday": "9:00 AM–8:00 PM",
+    "saturday": "9:00 AM–6:00 PM",
+    "sunday": "10:00 AM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/9250-s-rainbow-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/9250-s-rainbow-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store — 3400 Paradise Rd",
+   "area": "Paradise Rd near the Convention Center (89169)",
+   "address": "3400 Paradise Rd, Las Vegas, NV 89169",
+   "phone": "(702) 784-5783",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/3400-paradise-rd",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/3400-paradise-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–4:00 PM",
+    "tuesday": "8:00 AM–4:00 PM",
+    "wednesday": "8:00 AM–4:00 PM",
+    "thursday": "8:00 AM–4:00 PM",
+    "friday": "8:00 AM–4:00 PM",
+    "saturday": "8:00 AM–9:00 PM",
+    "sunday": "10:00 AM–8:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/3400-paradise-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/3400-paradise-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store — 7995 Blue Diamond Rd",
+   "area": "Southwest · Blue Diamond Rd (89178)",
+   "address": "7995 Blue Diamond Rd, Las Vegas, NV 89178",
+   "phone": "(702) 972-2800",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/7995-blue-diamond-rd",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/7995-blue-diamond-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–6:00 PM",
+    "sunday": "10:00 AM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. The page also lists extended December and January hours on many dates (for example December 14 as 7:30 AM – 7:30 PM and December 15 as 7:30 AM – 7:30 PM). Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/7995-blue-diamond-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/7995-blue-diamond-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store — 11035 Lavender Hill Drive",
+   "area": "Summerlin South · Lavender Hill Dr (89135)",
+   "address": "11035 Lavender Hill Drive, Las Vegas, NV 89135",
+   "phone": "(702) 331-5512",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/11035-lavender-hill-drive",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/11035-lavender-hill-drive/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "11:00 AM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/11035-lavender-hill-drive"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/11035-lavender-hill-drive/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store — 4616 W Sahara Ave",
+   "area": "West Sahara Ave (89102)",
+   "address": "4616 W Sahara Ave, Las Vegas, NV 89102",
+   "phone": "(702) 878-8999",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/4616-w-sahara-ave",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/4616-w-sahara-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/4616-w-sahara-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/4616-w-sahara-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store — 10170 W Tropicana Ave",
+   "area": "Spring Valley west · W Tropicana Ave (89147)",
+   "address": "10170 W Tropicana Ave, Las Vegas, NV 89147",
+   "phone": "(702) 307-8078",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/10170-w-tropicana-ave",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/10170-w-tropicana-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "9:00 AM–2:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/10170-w-tropicana-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/10170-w-tropicana-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store — 1027 S Rainbow Blvd",
+   "area": "S Rainbow Blvd near Charleston (89145)",
+   "address": "1027 S Rainbow Blvd, Las Vegas, NV 89145",
+   "phone": "(702) 870-6065",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/1027-s-rainbow-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/1027-s-rainbow-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/1027-s-rainbow-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/1027-s-rainbow-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store — 3870 E Flamingo Rd",
+   "area": "East Flamingo Rd (89121)",
+   "address": "3870 E Flamingo Rd, Las Vegas, NV 89121",
+   "phone": "(702) 454-1700",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/3870-e-flamingo-rd",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/3870-e-flamingo-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "8:30 AM–5:30 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/3870-e-flamingo-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/3870-e-flamingo-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store — 5841 E Charleston Blvd",
+   "area": "East Las Vegas · E Charleston Blvd (89142)",
+   "address": "5841 E Charleston Blvd, Las Vegas, NV 89142",
+   "phone": "(702) 452-6400",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/5841-e-charleston-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/5841-e-charleston-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/5841-e-charleston-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/5841-e-charleston-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store — 8461 W Farm Rd",
+   "area": "Centennial Hills · W Farm Rd (89131)",
+   "address": "8461 W Farm Rd, Las Vegas, NV 89131",
+   "phone": "(702) 399-2296",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/8461-w-farm-rd",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/8461-w-farm-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "8:30 AM–6:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/8461-w-farm-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/8461-w-farm-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store — 9030 W Sahara Ave",
+   "area": "The Lakes · W Sahara Ave (89117)",
+   "address": "9030 W Sahara Ave, Las Vegas, NV 89117",
+   "phone": "(702) 363-0254",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/9030-w-sahara-ave",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/9030-w-sahara-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 19 as 9:00 AM – 5:00 PM, December 20 as 10:00 AM – 4:00 PM and December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/9030-w-sahara-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/9030-w-sahara-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store — 6592 N Decatur Blvd",
+   "area": "Northwest · N Decatur Blvd (89131)",
+   "address": "6592 N Decatur Blvd, Las Vegas, NV 89131",
+   "phone": "(702) 475-7100",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/6592-n-decatur-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/6592-n-decatur-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "8:00 AM–6:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. The page also lists extended December and January hours on many dates (for example December 14 as 8:00 AM – 7:00 PM and December 15 as 8:00 AM – 7:00 PM). Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/6592-n-decatur-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/6592-n-decatur-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store — 1350 E Flamingo Rd",
+   "area": "University District · E Flamingo Rd (89119)",
+   "address": "1350 E Flamingo Rd, Las Vegas, NV 89119",
+   "phone": "(702) 732-0024",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/1350-e-flamingo-rd",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/1350-e-flamingo-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. The page also lists extended December and January hours on many dates (for example December 14 as 8:00 AM – 7:00 PM and December 15 as 8:00 AM – 7:00 PM). Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/1350-e-flamingo-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/1350-e-flamingo-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store — 840 S Rancho Dr",
+   "area": "Rancho Dr near downtown (89106)",
+   "address": "840 S Rancho Dr, Las Vegas, NV 89106",
+   "phone": "(702) 870-7260",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/840-s-rancho-dr",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/840-s-rancho-dr/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "8:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/840-s-rancho-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/840-s-rancho-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store — 10620 Southern Highlands Pkwy",
+   "area": "Southern Highlands (89141)",
+   "address": "10620 Southern Highlands Pkwy, Las Vegas, NV 89141",
+   "phone": "(702) 896-6148",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/10620-southern-highlands-pkwy",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/10620-southern-highlands-pkwy/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM and December 31 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/10620-southern-highlands-pkwy"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/10620-southern-highlands-pkwy/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store — 9850 S Maryland Parkway",
+   "area": "Silverado Ranch area · S Maryland Pkwy (89183)",
+   "address": "9850 S Maryland Parkway, Las Vegas, NV 89183",
+   "phone": "(702) 215-4546",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/9850-s-maryland-parkway",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/9850-s-maryland-parkway/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM and December 31 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/9850-s-maryland-parkway"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/9850-s-maryland-parkway/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store — 5840 W Craig Rd",
+   "area": "North · W Craig Rd (89130)",
+   "address": "5840 W Craig Rd, Las Vegas, NV 89130",
+   "phone": "(702) 396-9400",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/5840-w-craig-rd",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/5840-w-craig-rd/mailbox-services",
+   "hours": {
+    "monday": "7:00 AM–5:30 PM",
+    "tuesday": "7:00 AM–5:30 PM",
+    "wednesday": "7:00 AM–5:30 PM",
+    "thursday": "7:00 AM–5:30 PM",
+    "friday": "7:00 AM–5:30 PM",
+    "saturday": "7:00 AM–12:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 7:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/5840-w-craig-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/5840-w-craig-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "The UPS Store — 5516 Boulder Hwy",
+   "area": "Boulder Hwy (east) (89122)",
+   "address": "5516 Boulder Hwy, Las Vegas, NV 89122",
+   "phone": "(702) 547-4356",
+   "website": "https://locations.theupsstore.com/nv/las-vegas/5516-boulder-hwy",
+   "bookingUrl": "https://locations.theupsstore.com/nv/las-vegas/5516-boulder-hwy/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/5516-boulder-hwy"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/nv/las-vegas/5516-boulder-hwy/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  }
+ ]
+}
