@@ -1,0 +1,726 @@
+{
+ "slug": "oh-cincinnati",
+ "city": "Cincinnati",
+ "citySlug": "cincinnati",
+ "state": "OH",
+ "stateName": "Ohio",
+ "focus": "Cincinnati — Hyde Park/Oakley, the West Side, Kenwood, Montgomery, Anderson Township, Eastgate, Colerain Township and the Springdale area — plus nearby UPS Store locations in Blue Ash, West Chester, Mason, Loveland, Milford, and Newport and Florence in Northern Kentucky",
+ "lastUpdated": "2026-12-15",
+ "intro": "This first Cincinnati page covers 17 UPS Store locations checked on official pages on December 15, 2026: 8 of the 10 stores the official locator lists under a Cincinnati address — Hyde Park/Oakley (Madison Road), the West Side (Glenway Avenue), Kenwood and Montgomery (Montgomery Road), Anderson Township (Beechmont Avenue), Eastgate, Colerain Township and the Springdale area (Princeton Pike) — plus nearby stores in Blue Ash, West Chester (2), Mason (2), Loveland, Milford, and Newport and Florence across the river in Northern Kentucky. Each has an official location page that lists staffed hours and a mailbox-services page that lists package acceptance from all carriers. 16 of the 17 stay open until 7:00 PM on weekdays (Florence closes at 6:30 PM), and 16 publish Sunday hours (Eastgate is closed Sundays). The Glenway Avenue and Milford stores also list extended December hours until 8:00 PM on many weekdays. All list shorter December 24 hours and closures on Christmas Day and New Year’s Day; most are also closed December 31 and January 18, 2027. None of these stores publishes mailbox prices or confirms 24-hour box access, so ask. It is not a complete inventory: two Cincinnati-address stores whose official pages we could not fully verify (Wooster Pike and Winton Road), other suburbs, independent pack-and-ship stores and USPS Premium PO Boxes are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 11711 Princeton Pike",
+   "area": "Springdale area · Princeton Pike (45246)",
+   "address": "11711 Princeton Pike, Cincinnati, OH 45246",
+   "phone": "(513) 671-5333",
+   "website": "https://locations.theupsstore.com/oh/cincinnati/11711-princeton-pike",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cincinnati/11711-princeton-pike/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/11711-princeton-pike"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/11711-princeton-pike/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store — 2692 Madison Rd",
+   "area": "Hyde Park / Oakley · Madison Rd (45208)",
+   "address": "2692 Madison Rd, Cincinnati, OH 45208",
+   "phone": "(513) 531-0100",
+   "website": "https://locations.theupsstore.com/oh/cincinnati/2692-madison-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cincinnati/2692-madison-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/2692-madison-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/2692-madison-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store — 6457 Glenway Ave",
+   "area": "West Side · Glenway Ave (45211)",
+   "address": "6457 Glenway Ave, Cincinnati, OH 45211",
+   "phone": "(513) 598-1888",
+   "website": "https://locations.theupsstore.com/oh/cincinnati/6457-glenway-ave",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cincinnati/6457-glenway-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. The page also lists extended December and January hours on many dates (for example December 15 as 8:00 AM – 8:00 PM and December 16 as 8:00 AM – 8:00 PM). Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM and December 31 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day and New Year’s Day. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/6457-glenway-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/6457-glenway-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store — 7672 Montgomery Rd",
+   "area": "Kenwood · Montgomery Rd (45236)",
+   "address": "7672 Montgomery Rd, Cincinnati, OH 45236",
+   "phone": "(513) 793-4933",
+   "website": "https://locations.theupsstore.com/oh/cincinnati/7672-montgomery-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cincinnati/7672-montgomery-rd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:30 PM",
+    "sunday": "9:00 AM–3:30 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/7672-montgomery-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/7672-montgomery-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store — 810 Eastgate North Drive",
+   "area": "Eastgate · Eastgate North Dr (45245)",
+   "address": "810 Eastgate North Drive, Cincinnati, OH 45245",
+   "phone": "(513) 449-4728",
+   "website": "https://locations.theupsstore.com/oh/cincinnati/810-eastgate-north-drive",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cincinnati/810-eastgate-north-drive/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 19 as 9:00 AM – 6:00 PM, December 20 as 10:00 AM – 4:00 PM and December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/810-eastgate-north-drive"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/810-eastgate-north-drive/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store — 8190-A Beechmont Ave",
+   "area": "Anderson Township · Beechmont Ave (45255)",
+   "address": "8190-A Beechmont Ave, Cincinnati, OH 45255",
+   "phone": "(513) 474-6405",
+   "website": "https://locations.theupsstore.com/oh/cincinnati/8190-a-beechmont-ave",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cincinnati/8190-a-beechmont-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM, December 31 as 8:00 AM – 7:00 PM and January 18, 2027 as 8:00 AM – 7:00 PM; it lists the store closed on Christmas Day and New Year’s Day. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/8190-a-beechmont-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/8190-a-beechmont-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store — 9674 Colerain Ave",
+   "area": "Colerain Township · Colerain Ave (45251)",
+   "address": "9674 Colerain Ave, Cincinnati, OH 45251",
+   "phone": "(513) 825-0400",
+   "website": "https://locations.theupsstore.com/oh/cincinnati/9674-colerain-ave",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cincinnati/9674-colerain-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/9674-colerain-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/9674-colerain-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store — 9891 Montgomery Rd",
+   "area": "Montgomery area · Montgomery Rd (45242)",
+   "address": "9891 Montgomery Rd, Cincinnati, OH 45242",
+   "phone": "(513) 873-2070",
+   "website": "https://locations.theupsstore.com/oh/cincinnati/9891-montgomery-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cincinnati/9891-montgomery-rd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 9:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/9891-montgomery-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/cincinnati/9891-montgomery-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store — 4832 Cooper Rd",
+   "area": "Blue Ash · Cooper Rd (45242)",
+   "address": "4832 Cooper Rd, Blue Ash, OH 45242",
+   "phone": "(513) 791-6724",
+   "website": "https://locations.theupsstore.com/oh/blue-ash/4832-cooper-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/blue-ash/4832-cooper-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/blue-ash/4832-cooper-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/blue-ash/4832-cooper-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store — 7723 Tylers Place Blvd",
+   "area": "West Chester · Tylers Place Blvd (45069)",
+   "address": "7723 Tylers Place Blvd, West Chester, OH 45069",
+   "phone": "(513) 755-6662",
+   "website": "https://locations.theupsstore.com/oh/west-chester/7723-tylers-place-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/west-chester/7723-tylers-place-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM and December 31 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/west-chester/7723-tylers-place-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/west-chester/7723-tylers-place-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store — 8216 Princeton-Glendale Rd",
+   "area": "West Chester · Princeton-Glendale Rd (45069)",
+   "address": "8216 Princeton-Glendale Rd, West Chester, OH 45069",
+   "phone": "(513) 860-9220",
+   "website": "https://locations.theupsstore.com/oh/west-chester/8216-princeton-glendale-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/west-chester/8216-princeton-glendale-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/west-chester/8216-princeton-glendale-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/west-chester/8216-princeton-glendale-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store — 5212-A Kings Mills Road",
+   "area": "Mason · Kings Mills Rd (45040)",
+   "address": "5212-A Kings Mills Road, Mason, OH 45040",
+   "phone": "(513) 486-1011",
+   "website": "https://locations.theupsstore.com/oh/mason/5212-a-kings-mills-road",
+   "bookingUrl": "https://locations.theupsstore.com/oh/mason/5212-a-kings-mills-road/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/mason/5212-a-kings-mills-road"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/mason/5212-a-kings-mills-road/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store — 9378 Mason Montgomery Rd",
+   "area": "Mason · Mason Montgomery Rd (45040)",
+   "address": "9378 Mason Montgomery Rd, Mason, OH 45040",
+   "phone": "(513) 754-1578",
+   "website": "https://locations.theupsstore.com/oh/mason/9378-mason-montgomery-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/mason/9378-mason-montgomery-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/mason/9378-mason-montgomery-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/mason/9378-mason-montgomery-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store — 10663 Loveland-Madeira Rd",
+   "area": "Loveland · Loveland-Madeira Rd (45140)",
+   "address": "10663 Loveland-Madeira Rd, Loveland, OH 45140",
+   "phone": "(513) 677-9760",
+   "website": "https://locations.theupsstore.com/oh/loveland/10663-loveland-madeira-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/loveland/10663-loveland-madeira-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/loveland/10663-loveland-madeira-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/loveland/10663-loveland-madeira-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store — 1081-B State Route 28 Bypass",
+   "area": "Milford · State Route 28 (45150)",
+   "address": "1081-B State Route 28 Bypass, Milford, OH 45150",
+   "phone": "(513) 248-7500",
+   "website": "https://locations.theupsstore.com/oh/milford/1081-b-state-route-28-bypass",
+   "bookingUrl": "https://locations.theupsstore.com/oh/milford/1081-b-state-route-28-bypass/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. The page also lists extended December and January hours on many dates (for example December 15 as 8:00 AM – 8:00 PM and December 16 as 8:00 AM – 8:00 PM). Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM and December 31 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day and New Year’s Day. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/milford/1081-b-state-route-28-bypass"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/milford/1081-b-state-route-28-bypass/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store — 187 Pavilion Pkwy",
+   "area": "Newport, KY · Pavilion Pkwy (41071)",
+   "address": "187 Pavilion Pkwy, Newport, KY 41071",
+   "phone": "(859) 261-5777",
+   "website": "https://locations.theupsstore.com/ky/newport/187-pavilion-pkwy",
+   "bookingUrl": "https://locations.theupsstore.com/ky/newport/187-pavilion-pkwy/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ky/newport/187-pavilion-pkwy"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ky/newport/187-pavilion-pkwy/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "The UPS Store — 8459 US 42",
+   "area": "Florence, KY · US 42 (41042)",
+   "address": "8459 US 42, Florence, KY 41042",
+   "phone": "(859) 746-1182",
+   "website": "https://locations.theupsstore.com/ky/florence/8459-us-42",
+   "bookingUrl": "https://locations.theupsstore.com/ky/florence/8459-us-42/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ky/florence/8459-us-42"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ky/florence/8459-us-42/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  }
+ ]
+}
