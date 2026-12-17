@@ -1,0 +1,852 @@
+{
+ "slug": "mo-kansas-city",
+ "city": "Kansas City",
+ "citySlug": "kansas-city",
+ "state": "MO",
+ "stateName": "Missouri",
+ "focus": "Kansas City, Missouri — downtown, the Crossroads, the Country Club Plaza, Brookside, south Kansas City and the Northland — plus nearby UPS Store locations in Independence, Raytown, Liberty and Lee’s Summit, Missouri, and Kansas City, Mission, Shawnee, Lenexa, Overland Park, Leawood and Olathe, Kansas",
+ "lastUpdated": "2026-12-16",
+ "intro": "This first Kansas City page covers 20 UPS Store locations on both sides of the state line, checked on official pages on December 16, 2026: all 8 stores the official locator lists under a Kansas City, Missouri address — downtown (McGee Street), the Crossroads/Westside edge (Wyandotte Street), the Country Club Plaza (Central Street), Brookside (W 63rd Street), south Kansas City (W 103rd Street) and the Northland (NW Barry Road, N Chatham Avenue and NE Antioch Road) — plus nearby stores in Independence, Raytown, Liberty and Lee’s Summit on the Missouri side, and Kansas City (Parallel Parkway), Mission, Shawnee, Lenexa, Overland Park (2), Leawood and Olathe in Kansas. Each has an official location page that lists staffed hours and a mailbox-services page that lists package acceptance from all carriers. 15 of the 20 stay open until 7:00 PM on weekdays (the other 5 close at 6:30 PM), and 18 publish Sunday hours (the W 103rd Street and Overland Park Metcalf Avenue stores are closed Sundays). The Lenexa Woodland Road store also lists extended December hours until 8:00 PM on many weekdays. All list shorter December 24 hours and closures on Christmas Day and New Year’s Day; most are also closed December 31 and January 18, 2027. None of these stores publishes mailbox prices or confirms 24-hour box access, so ask. It is not a complete inventory: other UPS Stores in Lee’s Summit, Overland Park, Lenexa, Olathe and the outer suburbs, independent pack-and-ship stores and USPS Premium PO Boxes are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 905 McGee St",
+   "area": "Downtown · McGee St (64106)",
+   "address": "905 McGee St, Kansas City, MO 64106",
+   "phone": "(816) 249-1020",
+   "website": "https://locations.theupsstore.com/mo/kansas-city/905-mcgee-st",
+   "bookingUrl": "https://locations.theupsstore.com/mo/kansas-city/905-mcgee-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/905-mcgee-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/905-mcgee-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 1515 Wyandotte St",
+   "area": "Crossroads / Westside edge · Wyandotte St (64108)",
+   "address": "1515 Wyandotte St, Kansas City, MO 64108",
+   "phone": "(913) 218-4731",
+   "website": "https://locations.theupsstore.com/mo/kansas-city/1515-wyandotte-st",
+   "bookingUrl": "https://locations.theupsstore.com/mo/kansas-city/1515-wyandotte-st/mailbox-services",
+   "hours": {
+    "monday": "7:30 AM–6:30 PM",
+    "tuesday": "7:30 AM–6:30 PM",
+    "wednesday": "7:30 AM–6:30 PM",
+    "thursday": "7:30 AM–6:30 PM",
+    "friday": "7:30 AM–6:30 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 7:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/1515-wyandotte-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/1515-wyandotte-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 4741 Central St",
+   "area": "Country Club Plaza · Central St (64112)",
+   "address": "4741 Central St, Kansas City, MO 64112",
+   "phone": "(816) 561-7411",
+   "website": "https://locations.theupsstore.com/mo/kansas-city/4741-central-st",
+   "bookingUrl": "https://locations.theupsstore.com/mo/kansas-city/4741-central-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/4741-central-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/4741-central-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 107 W 63rd St",
+   "area": "Brookside · W 63rd St (64113)",
+   "address": "107 W 63rd St, Kansas City, MO 64113",
+   "phone": "(816) 363-3456",
+   "website": "https://locations.theupsstore.com/mo/kansas-city/107-w-63rd-st",
+   "bookingUrl": "https://locations.theupsstore.com/mo/kansas-city/107-w-63rd-st/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/107-w-63rd-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/107-w-63rd-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 1221 W 103rd St",
+   "area": "South KC · W 103rd St (64114)",
+   "address": "1221 W 103rd St, Kansas City, MO 64114",
+   "phone": "(816) 942-0388",
+   "website": "https://locations.theupsstore.com/mo/kansas-city/1221-w-103rd-st",
+   "bookingUrl": "https://locations.theupsstore.com/mo/kansas-city/1221-w-103rd-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/1221-w-103rd-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/1221-w-103rd-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 5563 NW Barry Rd",
+   "area": "Northland · NW Barry Rd (64154)",
+   "address": "5563 NW Barry Rd, Kansas City, MO 64154",
+   "phone": "(816) 587-7100",
+   "website": "https://locations.theupsstore.com/mo/kansas-city/5563-nw-barry-rd",
+   "bookingUrl": "https://locations.theupsstore.com/mo/kansas-city/5563-nw-barry-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM, December 31 as 8:00 AM – 5:00 PM and January 18, 2027 as 8:00 AM – 5:00 PM; it lists the store closed on Christmas Day and New Year’s Day. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/5563-nw-barry-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/5563-nw-barry-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 6324 N Chatham Ave",
+   "area": "Northland · N Chatham Ave (64151)",
+   "address": "6324 N Chatham Ave, Kansas City, MO 64151",
+   "phone": "(816) 587-4700",
+   "website": "https://locations.theupsstore.com/mo/kansas-city/6324-n-chatham-ave",
+   "bookingUrl": "https://locations.theupsstore.com/mo/kansas-city/6324-n-chatham-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM, December 31 as 8:00 AM – 5:00 PM and January 18, 2027 as 8:00 AM – 5:00 PM; it lists the store closed on Christmas Day and New Year’s Day. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/6324-n-chatham-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/6324-n-chatham-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 5231 NE Antioch Rd",
+   "area": "Northland · NE Antioch Rd (64119)",
+   "address": "5231 NE Antioch Rd, Kansas City, MO 64119",
+   "phone": "(816) 454-8560",
+   "website": "https://locations.theupsstore.com/mo/kansas-city/5231-ne-antioch-rd",
+   "bookingUrl": "https://locations.theupsstore.com/mo/kansas-city/5231-ne-antioch-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM and December 31 as 9:00 AM – 5:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/5231-ne-antioch-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/kansas-city/5231-ne-antioch-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 16657 E 23rd St",
+   "area": "Independence · E 23rd St (64055)",
+   "address": "16657 E 23rd St, Independence, MO 64055",
+   "phone": "(816) 461-3101",
+   "website": "https://locations.theupsstore.com/mo/independence/16657-e-23rd-st",
+   "bookingUrl": "https://locations.theupsstore.com/mo/independence/16657-e-23rd-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM and December 31 as 9:00 AM – 5:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/independence/16657-e-23rd-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/independence/16657-e-23rd-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 6222 Raytown Traffic Way",
+   "area": "Raytown · Raytown Trafficway (64133)",
+   "address": "6222 Raytown Traffic Way, Raytown, MO 64133",
+   "phone": "(816) 743-8118",
+   "website": "https://locations.theupsstore.com/mo/raytown/6222-raytown-traffic-way",
+   "bookingUrl": "https://locations.theupsstore.com/mo/raytown/6222-raytown-traffic-way/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/raytown/6222-raytown-traffic-way"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/raytown/6222-raytown-traffic-way/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 118 N Conistor Ln",
+   "area": "Liberty · N Conistor Ln (64068)",
+   "address": "118 N Conistor Ln, Liberty, MO 64068",
+   "phone": "(816) 792-9600",
+   "website": "https://locations.theupsstore.com/mo/liberty/118-n-conistor-ln",
+   "bookingUrl": "https://locations.theupsstore.com/mo/liberty/118-n-conistor-ln/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/liberty/118-n-conistor-ln"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/liberty/118-n-conistor-ln/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 833 SW Lemans Ln",
+   "area": "Lee’s Summit · SW Lemans Ln (64082)",
+   "address": "833 SW Lemans Ln, Lees Summit, MO 64082",
+   "phone": "(816) 875-4070",
+   "website": "https://locations.theupsstore.com/mo/lees-summit/833-sw-lemans-ln",
+   "bookingUrl": "https://locations.theupsstore.com/mo/lees-summit/833-sw-lemans-ln/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/mo/lees-summit/833-sw-lemans-ln"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/mo/lees-summit/833-sw-lemans-ln/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 10940 Parallel Pkwy",
+   "area": "Kansas City, KS · Parallel Pkwy (66109)",
+   "address": "10940 Parallel Pkwy, Kansas City, KS 66109",
+   "phone": "(913) 299-3200",
+   "website": "https://locations.theupsstore.com/ks/kansas-city/10940-parallel-pkwy",
+   "bookingUrl": "https://locations.theupsstore.com/ks/kansas-city/10940-parallel-pkwy/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM and December 31 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ks/kansas-city/10940-parallel-pkwy"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ks/kansas-city/10940-parallel-pkwy/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 5400 Johnson Dr",
+   "area": "Mission, KS · Johnson Dr (66205)",
+   "address": "5400 Johnson Dr, Mission, KS 66205",
+   "phone": "(913) 722-1146",
+   "website": "https://locations.theupsstore.com/ks/mission/5400-johnson-dr",
+   "bookingUrl": "https://locations.theupsstore.com/ks/mission/5400-johnson-dr/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:30 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ks/mission/5400-johnson-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ks/mission/5400-johnson-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 13851 W 63rd St",
+   "area": "Shawnee, KS · W 63rd St (66216)",
+   "address": "13851 W 63rd St, Shawnee, KS 66216",
+   "phone": "(913) 962-7788",
+   "website": "https://locations.theupsstore.com/ks/shawnee/13851-w-63rd-st",
+   "bookingUrl": "https://locations.theupsstore.com/ks/shawnee/13851-w-63rd-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ks/shawnee/13851-w-63rd-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ks/shawnee/13851-w-63rd-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 10070 Woodland Rd",
+   "area": "Lenexa, KS · Woodland Rd (66220)",
+   "address": "10070 Woodland Rd, Lenexa, KS 66220",
+   "phone": "(913) 839-4007",
+   "website": "https://locations.theupsstore.com/ks/lenexa/10070-woodland-rd",
+   "bookingUrl": "https://locations.theupsstore.com/ks/lenexa/10070-woodland-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. The page also lists extended December and January hours on many dates (for example December 16 as 8:00 AM – 8:00 PM and December 17 as 8:00 AM – 8:00 PM). Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ks/lenexa/10070-woodland-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ks/lenexa/10070-woodland-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 11937 W 119th St",
+   "area": "Overland Park, KS · W 119th St (66213)",
+   "address": "11937 W 119th St, Overland Park, KS 66213",
+   "phone": "(913) 663-1095",
+   "website": "https://locations.theupsstore.com/ks/overland-park/11937-w-119th-st",
+   "bookingUrl": "https://locations.theupsstore.com/ks/overland-park/11937-w-119th-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ks/overland-park/11937-w-119th-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ks/overland-park/11937-w-119th-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 13725 Metcalf Ave",
+   "area": "Overland Park, KS · Metcalf Ave (66223)",
+   "address": "13725 Metcalf Ave, Overland Park, KS 66223",
+   "phone": "(913) 851-7711",
+   "website": "https://locations.theupsstore.com/ks/overland-park/13725-metcalf-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ks/overland-park/13725-metcalf-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date. The page lists the store as closed on Sundays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ks/overland-park/13725-metcalf-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ks/overland-park/13725-metcalf-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 12120 State Line Rd",
+   "area": "Leawood, KS · State Line Rd (66209)",
+   "address": "12120 State Line Rd, Leawood, KS 66209",
+   "phone": "(913) 663-1477",
+   "website": "https://locations.theupsstore.com/ks/leawood/12120-state-line-rd",
+   "bookingUrl": "https://locations.theupsstore.com/ks/leawood/12120-state-line-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ks/leawood/12120-state-line-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ks/leawood/12120-state-line-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The UPS Store — 15954 Mur-Len Rd",
+   "area": "Olathe, KS · Mur-Len Rd (66062)",
+   "address": "15954 Mur-Len Rd, Olathe, KS 66062",
+   "phone": "(913) 768-1665",
+   "website": "https://locations.theupsstore.com/ks/olathe/15954-mur-len-rd",
+   "bookingUrl": "https://locations.theupsstore.com/ks/olathe/15954-mur-len-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday-season hours differ; the page lists December 24 as 8:00 AM – 3:00 PM; it lists the store closed on Christmas Day, December 31, New Year’s Day and January 18, 2027. Check the page for a specific date."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ks/olathe/15954-mur-len-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ks/olathe/15954-mur-len-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  }
+ ]
+}
