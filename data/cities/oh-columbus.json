@@ -1,0 +1,768 @@
+{
+ "slug": "oh-columbus",
+ "city": "Columbus",
+ "citySlug": "columbus",
+ "state": "OH",
+ "stateName": "Ohio",
+ "focus": "Columbus, Ohio — the Short North, Grandview/Fifth by Northwest, Clintonville, Bethel Road, Polaris, Northland, Easton, Bexley/East Main, East Broad and Westpointe — plus nearby UPS Store locations in Dublin, Gahanna, Grove City and Westerville",
+ "lastUpdated": "2026-12-17",
+ "intro": "This first Columbus page covers 18 UPS Store locations across the metro, checked on official pages on December 17, 2026: all 11 stores the official locator lists under a Columbus address (N High Street in the Short North, W 5th Avenue, Graceland Boulevard, Bethel Road, Polaris Parkway, E Dublin Granville Road, Stelzer Road, E Main Street in 43209 and 43213, E Broad Street and Westpointe Plaza Drive) plus 7 nearby suburban stores in Dublin (3), Gahanna, Grove City and Westerville (2). Each has an official location page with staffed hours and a mailbox-services page stating package acceptance from all carriers. Thirteen of the 18 stay open until 7:00 PM or later on weekdays — including the 569 S State Street store in Westerville, which posts weekday hours until 8:00 PM — and 17 of the 18 publish Sunday hours (1391 W 5th Avenue is closed Sundays). None of these stores publishes mailbox prices or confirms 24-hour lobby access on its page, so ask before signing up. It is not a complete inventory: independent pack-and-ship stores, other suburbs (such as Worthington, Hilliard, Powell, New Albany and Reynoldsburg) and USPS Premium PO Boxes are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 605 N High St",
+   "area": "Short North / Downtown · N High St (43215)",
+   "address": "605 N High St, Columbus, OH 43215",
+   "phone": "(614) 458-1126",
+   "website": "https://locations.theupsstore.com/oh/columbus/605-n-high-st",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/605-n-high-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/columbus/605-n-high-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/columbus/605-n-high-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store — 1391 W 5th Ave",
+   "area": "Grandview / Fifth by Northwest · W 5th Ave (43212)",
+   "address": "1391 W 5th Ave, Columbus, OH 43212",
+   "phone": "(614) 481-7877",
+   "website": "https://locations.theupsstore.com/oh/columbus/1391-w-5th-ave",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/1391-w-5th-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "8:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/columbus/1391-w-5th-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/columbus/1391-w-5th-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store — 118 Graceland Blvd",
+   "area": "Clintonville / Graceland · Graceland Blvd (43214)",
+   "address": "118 Graceland Blvd, Columbus, OH 43214",
+   "phone": "(614) 431-0600",
+   "website": "https://locations.theupsstore.com/oh/columbus/118-graceland-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/118-graceland-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/columbus/118-graceland-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/columbus/118-graceland-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store — 829 Bethel Rd",
+   "area": "Northwest Columbus · Bethel Rd (43214)",
+   "address": "829 Bethel Rd, Columbus, OH 43214",
+   "phone": "(614) 457-7225",
+   "website": "https://locations.theupsstore.com/oh/columbus/829-bethel-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/829-bethel-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–6:00 PM",
+    "sunday": "10:00 AM–6:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/columbus/829-bethel-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/columbus/829-bethel-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store — 1491 Polaris Pkwy",
+   "area": "Polaris · Polaris Pkwy (43240)",
+   "address": "1491 Polaris Pkwy, Columbus, OH 43240",
+   "phone": "(614) 436-8051",
+   "website": "https://locations.theupsstore.com/oh/columbus/1491-polaris-pkwy",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/1491-polaris-pkwy/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/columbus/1491-polaris-pkwy"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/columbus/1491-polaris-pkwy/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store — 1933 E Dublin Granville Rd",
+   "area": "Northland / Forest Park · E Dublin Granville Rd (43229)",
+   "address": "1933 E Dublin Granville Rd, Columbus, OH 43229",
+   "phone": "(614) 841-1661",
+   "website": "https://locations.theupsstore.com/oh/columbus/1933-e-dublin-granville-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/1933-e-dublin-granville-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/columbus/1933-e-dublin-granville-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/columbus/1933-e-dublin-granville-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store — 2868 Stelzer Road",
+   "area": "Easton / Northeast · Stelzer Rd (43219)",
+   "address": "2868 Stelzer Road, Columbus, OH 43219",
+   "phone": "(614) 418-9040",
+   "website": "https://locations.theupsstore.com/oh/columbus/2868-stelzer-road",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/2868-stelzer-road/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/columbus/2868-stelzer-road"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/columbus/2868-stelzer-road/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store — 3000 E Main St",
+   "area": "Bexley / East · E Main St (43209)",
+   "address": "3000 E Main St, Columbus, OH 43209",
+   "phone": "(614) 237-5770",
+   "website": "https://locations.theupsstore.com/oh/columbus/3000-e-main-st",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/3000-e-main-st/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/columbus/3000-e-main-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/columbus/3000-e-main-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store — 6031 East Main St",
+   "area": "Far East / Whitehall edge · E Main St (43213)",
+   "address": "6031 East Main St, Columbus, OH 43213",
+   "phone": "(614) 755-9701",
+   "website": "https://locations.theupsstore.com/oh/columbus/6031-east-main-st",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/6031-east-main-st/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/columbus/6031-east-main-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/columbus/6031-east-main-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store — 6956 E Broad St",
+   "area": "East Broad / Blacklick edge · E Broad St (43213)",
+   "address": "6956 E Broad St, Columbus, OH 43213",
+   "phone": "(614) 866-7990",
+   "website": "https://locations.theupsstore.com/oh/columbus/6956-e-broad-st",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/6956-e-broad-st/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/columbus/6956-e-broad-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/columbus/6956-e-broad-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store — 5458 Westpointe Plaza Dr",
+   "area": "Westpointe / West Side · Westpointe Plaza Dr (43228)",
+   "address": "5458 Westpointe Plaza Dr, Columbus, OH 43228",
+   "phone": "(614) 219-1439",
+   "website": "https://locations.theupsstore.com/oh/columbus/5458-westpointe-plaza-dr",
+   "bookingUrl": "https://locations.theupsstore.com/oh/columbus/5458-westpointe-plaza-dr/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–3:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/columbus/5458-westpointe-plaza-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/columbus/5458-westpointe-plaza-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store — 2783 Martin Rd",
+   "area": "Dublin · Martin Rd (43017)",
+   "address": "2783 Martin Rd, Dublin, OH 43017",
+   "phone": "(614) 799-8595",
+   "website": "https://locations.theupsstore.com/oh/dublin/2783-martin-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/dublin/2783-martin-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/dublin/2783-martin-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/dublin/2783-martin-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store — 6724 Perimeter Loop Rd",
+   "area": "Dublin · Perimeter Loop Rd (43017)",
+   "address": "6724 Perimeter Loop Rd, Dublin, OH 43017",
+   "phone": "(614) 791-0289",
+   "website": "https://locations.theupsstore.com/oh/dublin/6724-perimeter-loop-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/dublin/6724-perimeter-loop-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/dublin/6724-perimeter-loop-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/dublin/6724-perimeter-loop-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store — 7652 Sawmill Rd",
+   "area": "Dublin · Sawmill Rd (43016)",
+   "address": "7652 Sawmill Rd, Dublin, OH 43016",
+   "phone": "(614) 766-1161",
+   "website": "https://locations.theupsstore.com/oh/dublin/7652-sawmill-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/dublin/7652-sawmill-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "12:00 PM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/dublin/7652-sawmill-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/dublin/7652-sawmill-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store — 947 E Johnstown Rd",
+   "area": "Gahanna · E Johnstown Rd (43230)",
+   "address": "947 E Johnstown Rd, Gahanna, OH 43230",
+   "phone": "(614) 475-1991",
+   "website": "https://locations.theupsstore.com/oh/gahanna/947-e-johnstown-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/gahanna/947-e-johnstown-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "9:00 AM–2:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/gahanna/947-e-johnstown-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/gahanna/947-e-johnstown-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store — 3971 Hoover Rd",
+   "area": "Grove City · Hoover Rd (43123)",
+   "address": "3971 Hoover Rd, Grove City, OH 43123",
+   "phone": "(614) 875-7501",
+   "website": "https://locations.theupsstore.com/oh/grove-city/3971-hoover-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/grove-city/3971-hoover-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/grove-city/3971-hoover-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/grove-city/3971-hoover-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store — 569 S State St",
+   "area": "Westerville · S State St (43081)",
+   "address": "569 S State St, Westerville, OH 43081",
+   "phone": "(380) 208-4844",
+   "website": "https://locations.theupsstore.com/oh/westerville/569-s-state-st",
+   "bookingUrl": "https://locations.theupsstore.com/oh/westerville/569-s-state-st/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–8:00 PM",
+    "tuesday": "8:30 AM–8:00 PM",
+    "wednesday": "8:30 AM–8:00 PM",
+    "thursday": "8:30 AM–8:00 PM",
+    "friday": "8:30 AM–8:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/westerville/569-s-state-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/westerville/569-s-state-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "The UPS Store — 752 N State St",
+   "area": "Westerville · N State St (43082)",
+   "address": "752 N State St, Westerville, OH 43082",
+   "phone": "(614) 865-9837",
+   "website": "https://locations.theupsstore.com/oh/westerville/752-n-state-st",
+   "bookingUrl": "https://locations.theupsstore.com/oh/westerville/752-n-state-st/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/westerville/752-n-state-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/westerville/752-n-state-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  }
+ ]
+}
