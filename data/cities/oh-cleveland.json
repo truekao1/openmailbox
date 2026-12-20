@@ -1,0 +1,684 @@
+{
+ "slug": "oh-cleveland",
+ "city": "Cleveland",
+ "citySlug": "cleveland",
+ "state": "OH",
+ "stateName": "Ohio",
+ "focus": "Cleveland, Ohio — Downtown (St Clair Avenue) and University Circle (Mayfield Road) — plus nearby UPS Store locations in Lakewood, Shaker Heights, University Heights, Lyndhurst, Mayfield Heights, Parma, Brooklyn, Garfield Heights, Fairview Park, Rocky River, Westlake and North Olmsted",
+ "lastUpdated": "2026-12-19",
+ "intro": "The official UPS Store locator lists only two stores under a Cleveland address, so this first Cleveland page also includes nearby suburbs. It covers 16 UPS Store locations, checked on official pages on December 19, 2026: Downtown (St Clair Avenue) and University Circle (Mayfield Road) in Cleveland, plus Lakewood, Shaker Heights, University Heights, Lyndhurst, Mayfield Heights, Parma (Broadview Road and W Ridgewood Drive), Brooklyn, Garfield Heights, Fairview Park, Rocky River, Westlake (two stores on Detroit Road) and North Olmsted. Each has an official location page with staffed hours and a mailbox-services page stating package acceptance from all carriers. The University Circle store on Mayfield Road says on its mailbox page that it provides 24-hour access to your mailbox; the other stores only mention 24-hour access “at participating locations.” 13 of the 16 publish Sunday hours (St Clair Avenue, Lakewood and Shaker Heights are closed Sundays). None of these stores publishes mailbox prices, so ask before signing up. It is not a complete inventory: independent pack-and-ship stores, other suburbs such as Euclid, Beachwood, Strongsville and Solon, and USPS PO Boxes are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 11459 Mayfield Rd",
+   "area": "University Circle / Uptown · Mayfield Rd (44106)",
+   "address": "11459 Mayfield Rd, Cleveland, OH 44106",
+   "phone": "(216) 421-7200",
+   "website": "https://locations.theupsstore.com/oh/cleveland/11459-mayfield-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cleveland/11459-mayfield-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": true,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Near Euclid Ave and Mayfield Rd, next to Huntington Bank. The mailbox-services page says “We provide you with 24 hour access to your mailbox,” so this store is flagged for 24-hour access; it does not say whether packages too large for a box can be picked up after staffed hours. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/cleveland/11459-mayfield-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/cleveland/11459-mayfield-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store — 7 St Clair Ave",
+   "area": "Downtown · St Clair Ave (44114)",
+   "address": "7 St Clair Ave, Cleveland, OH 44114",
+   "phone": "(216) 303-9360",
+   "website": "https://locations.theupsstore.com/oh/cleveland/7-st-clair-ave",
+   "bookingUrl": "https://locations.theupsstore.com/oh/cleveland/7-st-clair-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–2:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "At the Huntington Convention Center of Cleveland. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/cleveland/7-st-clair-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/cleveland/7-st-clair-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store — 14837 Detroit Ave",
+   "area": "Lakewood · Detroit Ave (44107)",
+   "address": "14837 Detroit Ave, Lakewood, OH 44107",
+   "phone": "(216) 226-0077",
+   "website": "https://locations.theupsstore.com/oh/lakewood/14837-detroit-ave",
+   "bookingUrl": "https://locations.theupsstore.com/oh/lakewood/14837-detroit-ave/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. The page also lists special hours for dates in mid-to-late December 2026 that differ from these standard hours, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Lakewood City Center, Mark’s Shopping Center. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/lakewood/14837-detroit-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/lakewood/14837-detroit-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store — 16781 Chagrin Blvd",
+   "area": "Shaker Heights · Chagrin Blvd (44120)",
+   "address": "16781 Chagrin Blvd, Shaker Heights, OH 44120",
+   "phone": "(216) 921-5500",
+   "website": "https://locations.theupsstore.com/oh/shaker-heights/16781-chagrin-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/shaker-heights/16781-chagrin-blvd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. The page also lists special hours for dates in mid-to-late December 2026 that differ from these standard hours, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "At the corner of Chagrin Blvd and Lee Rd. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/shaker-heights/16781-chagrin-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/shaker-heights/16781-chagrin-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store — 13940 Cedar Road",
+   "area": "University Heights · Cedar Rd (44118)",
+   "address": "13940 Cedar Road, University Heights, OH 44118",
+   "phone": "(216) 371-9300",
+   "website": "https://locations.theupsstore.com/oh/university-heights/13940-cedar-road",
+   "bookingUrl": "https://locations.theupsstore.com/oh/university-heights/13940-cedar-road/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Cedar Center, southwest corner of Cedar and Warrensville Center Road. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/university-heights/13940-cedar-road"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/university-heights/13940-cedar-road/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store — 5120 Mayfield Rd",
+   "area": "Lyndhurst · Mayfield Rd (44124)",
+   "address": "5120 Mayfield Rd, Lyndhurst, OH 44124",
+   "phone": "(440) 421-9073",
+   "website": "https://locations.theupsstore.com/oh/lyndhurst/5120-mayfield-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/lyndhurst/5120-mayfield-rd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Southeast corner of Mayfield and Richmond Rd, next to Aldi. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/lyndhurst/5120-mayfield-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/lyndhurst/5120-mayfield-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store — 1284 Som Center Rd",
+   "area": "Mayfield Heights · Som Center Rd (44124)",
+   "address": "1284 Som Center Rd, Mayfield Heights, OH 44124",
+   "phone": "(440) 461-5605",
+   "website": "https://locations.theupsstore.com/oh/mayfield-heights/1284-som-center-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/mayfield-heights/1284-som-center-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Across from Eastgate. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/mayfield-heights/1284-som-center-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/mayfield-heights/1284-som-center-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store — 7452 Broadview Rd",
+   "area": "Parma · Broadview Rd (44134)",
+   "address": "7452 Broadview Rd, Parma, OH 44134",
+   "phone": "(216) 236-6000",
+   "website": "https://locations.theupsstore.com/oh/parma/7452-broadview-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/parma/7452-broadview-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–8:00 PM",
+    "tuesday": "8:00 AM–8:00 PM",
+    "wednesday": "8:00 AM–8:00 PM",
+    "thursday": "8:00 AM–8:00 PM",
+    "friday": "8:00 AM–8:00 PM",
+    "saturday": "8:00 AM–6:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Broadview Rd and Pleasant Valley Rd. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/parma/7452-broadview-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/parma/7452-broadview-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store — 7837 W Ridgewood Dr",
+   "area": "Parma · W Ridgewood Dr (44129)",
+   "address": "7837 W Ridgewood Dr, Parma, OH 44129",
+   "phone": "(440) 340-4426",
+   "website": "https://locations.theupsstore.com/oh/parma/7837-w-ridgewood-dr",
+   "bookingUrl": "https://locations.theupsstore.com/oh/parma/7837-w-ridgewood-dr/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. The page also lists special hours for dates in mid-to-late December 2026 that differ from these standard hours, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Next door to Five Below. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/parma/7837-w-ridgewood-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/parma/7837-w-ridgewood-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store — 4758 Ridge Rd",
+   "area": "Brooklyn · Ridge Rd (44144)",
+   "address": "4758 Ridge Rd, Brooklyn, OH 44144",
+   "phone": "(216) 661-2232",
+   "website": "https://locations.theupsstore.com/oh/brooklyn/4758-ridge-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/brooklyn/4758-ridge-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–6:00 PM",
+    "sunday": "11:00 AM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Ridge Park Square at I-480 and Ridge Road. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/brooklyn/4758-ridge-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/brooklyn/4758-ridge-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store — 12600 Rockside Rd",
+   "area": "Garfield Heights · Rockside Rd (44125)",
+   "address": "12600 Rockside Rd, Garfield Heights, OH 44125",
+   "phone": "(216) 220-7255",
+   "website": "https://locations.theupsstore.com/oh/garfield-heights/12600-rockside-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/garfield-heights/12600-rockside-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Garfield Commons, next to Subway. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/garfield-heights/12600-rockside-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/garfield-heights/12600-rockside-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store — 21887 Lorain Rd",
+   "area": "Fairview Park · Lorain Rd (44126)",
+   "address": "21887 Lorain Rd, Fairview Park, OH 44126",
+   "phone": "(440) 333-4877",
+   "website": "https://locations.theupsstore.com/oh/fairview-park/21887-lorain-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/fairview-park/21887-lorain-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Fairview Shopping Center. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/fairview-park/21887-lorain-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/fairview-park/21887-lorain-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store — 19885 Detroit Rd",
+   "area": "Rocky River · Detroit Rd (44116)",
+   "address": "19885 Detroit Rd, Rocky River, OH 44116",
+   "phone": "(440) 333-4810",
+   "website": "https://locations.theupsstore.com/oh/rocky-river/19885-detroit-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/rocky-river/19885-detroit-rd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–8:00 PM",
+    "tuesday": "9:00 AM–8:00 PM",
+    "wednesday": "9:00 AM–8:00 PM",
+    "thursday": "9:00 AM–8:00 PM",
+    "friday": "9:00 AM–8:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "River Square Plaza, next to the medical center. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/rocky-river/19885-detroit-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/rocky-river/19885-detroit-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store — 25935 Detroit Rd (Westlake)",
+   "area": "Westlake · Detroit Rd (44145)",
+   "address": "25935 Detroit Rd, Westlake, OH 44145",
+   "phone": "(440) 835-2650",
+   "website": "https://locations.theupsstore.com/oh/westlake/25935-detroit-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/westlake/25935-detroit-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Between Columbia and Canterbury in Williamsburg Square. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/westlake/25935-detroit-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/westlake/25935-detroit-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store — 30628 Detroit Rd (Westlake)",
+   "area": "Westlake · Detroit Rd (44145)",
+   "address": "30628 Detroit Rd, Westlake, OH 44145",
+   "phone": "(440) 899-7227",
+   "website": "https://locations.theupsstore.com/oh/westlake/30628-detroit-rd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/westlake/30628-detroit-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Corner of Detroit and Bradley (Savannah Commons). The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/westlake/30628-detroit-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/westlake/30628-detroit-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The UPS Store — 4597 Great Northern Blvd",
+   "area": "North Olmsted · Great Northern Blvd (44070)",
+   "address": "4597 Great Northern Blvd, North Olmsted, OH 44070",
+   "phone": "(440) 716-2400",
+   "website": "https://locations.theupsstore.com/oh/north-olmsted/4597-great-northern-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/oh/north-olmsted/4597-great-northern-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "8:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Columbia Plaza. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/oh/north-olmsted/4597-great-northern-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/oh/north-olmsted/4597-great-northern-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  }
+ ]
+}
