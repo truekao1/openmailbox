@@ -1,0 +1,558 @@
+{
+ "slug": "tn-nashville",
+ "city": "Nashville",
+ "citySlug": "nashville",
+ "state": "TN",
+ "stateName": "Tennessee",
+ "focus": "Nashville, Tennessee — UPS Store mailbox locations with Nashville addresses in Downtown, Belmont/12South, the West End, Green Hills, Belle Meade, West Nashville, Berry Hill, East Nashville, Donelson, Southeast Nashville, Nippers Corner and Bellevue",
+ "lastUpdated": "2026-12-20",
+ "intro": "This first Nashville page lists 13 UPS Store locations with Nashville, Tennessee addresses, checked on official pages on December 20, 2026: Downtown (inside the Omni Nashville Hotel on 5th Avenue South), Belmont/12South (12th Avenue South), the West End (West End Avenue), Green Hills (Hillsboro Pike), Belle Meade (Harding Pike), West Nashville (White Bridge Road), Berry Hill (Thompson Lane), East Nashville (Main Street), Donelson (Lebanon Pike), Southeast Nashville (Murfreesboro Road), Nippers Corner (Edmondson Pike) and Bellevue (Highway 70 South and Highway 100). Each has an official location page with staffed hours and a mailbox-services page stating package acceptance from all carriers. The Bellevue store on Highway 70 South says on its mailbox page that you will have 24 hour access to your mailbox there; the other stores only mention 24-hour access “at participating locations.” 12 of the 13 publish Sunday hours (12th Avenue South is closed Sundays). None of these stores publishes mailbox prices, so ask before signing up. It is not a complete inventory: two other Nashville UPS Store pages were left out because one is marked “Coming Soon” (Charlotte Pike) and one says it is only open during scheduled convention events (201 5th Avenue South). Independent pack-and-ship stores, nearby cities such as Brentwood, Franklin, Hendersonville and Madison, and USPS PO Boxes are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 1831 12th Ave S",
+   "area": "Belmont / 12South · 12th Ave S (37203)",
+   "address": "1831 12th Ave S, Nashville, TN 37203",
+   "phone": "(615) 383-8824",
+   "website": "https://locations.theupsstore.com/tn/nashville/1831-12th-ave-s",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/1831-12th-ave-s/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Corner of 12th Ave S and Acklen Ave, at the Belmont University Mail Center. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tn/nashville/1831-12th-ave-s"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tn/nashville/1831-12th-ave-s/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store — 2294 Lebanon Pike",
+   "area": "Donelson · Lebanon Pike (37214)",
+   "address": "2294 Lebanon Pike, Nashville, TN 37214",
+   "phone": "(615) 621-1032",
+   "website": "https://locations.theupsstore.com/tn/nashville/2294-lebanon-pike",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/2294-lebanon-pike/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. The page also lists special hours for dates in mid-to-late December 2026 that differ from these standard hours, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Right off Briley Parkway at the Lebanon Road exit. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tn/nashville/2294-lebanon-pike"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tn/nashville/2294-lebanon-pike/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store — 250 5th Ave S",
+   "area": "Downtown · 5th Ave S (Omni Hotel) (37203)",
+   "address": "250 5th Ave S, Nashville, TN 37203",
+   "phone": "(615) 761-3640",
+   "website": "https://locations.theupsstore.com/tn/nashville/250-5th-ave-s",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/250-5th-ave-s/mailbox-services",
+   "hours": {
+    "monday": "7:00 AM–6:00 PM",
+    "tuesday": "7:00 AM–6:00 PM",
+    "wednesday": "7:00 AM–6:00 PM",
+    "thursday": "7:00 AM–6:00 PM",
+    "friday": "7:00 AM–6:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Inside the Omni Nashville Hotel, 3rd floor. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tn/nashville/250-5th-ave-s"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tn/nashville/250-5th-ave-s/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store — 2500 Murfreesboro Rd Ste 105",
+   "area": "Southeast Nashville · Murfreesboro Rd (37217)",
+   "address": "2500 Murfreesboro Rd Ste 105, Nashville, TN 37217",
+   "phone": "(615) 367-4136",
+   "website": "https://locations.theupsstore.com/tn/nashville/2500-murfreesboro-rd",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/2500-murfreesboro-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. The page also lists special hours for dates in mid-to-late December 2026 that differ from these standard hours, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "At the corner of Murfreesboro Road and Edge Of Lake. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tn/nashville/2500-murfreesboro-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tn/nashville/2500-murfreesboro-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store — 2817 West End Ave #126",
+   "area": "West End / Vanderbilt · West End Ave (37203)",
+   "address": "2817 West End Ave #126, Nashville, TN 37203",
+   "phone": "(615) 327-0407",
+   "website": "https://locations.theupsstore.com/tn/nashville/2817-west-end-ave-126-park-place",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/2817-west-end-ave-126-park-place/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In Park Place, next to Vanderbilt University, near Downtown and Music Row. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tn/nashville/2817-west-end-ave-126-park-place"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tn/nashville/2817-west-end-ave-126-park-place/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store — 4117 Hillsboro Pike #103",
+   "area": "Green Hills · Hillsboro Pike (37215)",
+   "address": "4117 Hillsboro Pike #103, Nashville, TN 37215",
+   "phone": "(615) 298-1020",
+   "website": "https://locations.theupsstore.com/tn/nashville/4117-hillsboro-pike",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/4117-hillsboro-pike/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Next to Noshville, across from McDonald’s. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tn/nashville/4117-hillsboro-pike"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tn/nashville/4117-hillsboro-pike/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store — 5133 Harding Pike Ste B10",
+   "area": "Belle Meade · Harding Pike (37205)",
+   "address": "5133 Harding Pike Ste B10, Nashville, TN 37205",
+   "phone": "(615) 354-0064",
+   "website": "https://locations.theupsstore.com/tn/nashville/5133-harding-pike",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/5133-harding-pike/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "11:00 AM–4:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In the Belle Meade Galleria. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tn/nashville/5133-harding-pike"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tn/nashville/5133-harding-pike/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store — 5543 Edmondson Pike",
+   "area": "Nippers Corner / South Nashville · Edmondson Pike (37211)",
+   "address": "5543 Edmondson Pike, Nashville, TN 37211",
+   "phone": "(615) 331-3300",
+   "website": "https://locations.theupsstore.com/tn/nashville/5543-edmondson-pike",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/5543-edmondson-pike/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. The page also lists special hours for dates in mid-to-late December 2026 that differ from these standard hours, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In Nipper’s Corner, next to Starbucks (Old Hickory Blvd at Edmondson Pike). The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tn/nashville/5543-edmondson-pike"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tn/nashville/5543-edmondson-pike/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store — 7051 Hwy 70 S",
+   "area": "Bellevue · Hwy 70 S (37221)",
+   "address": "7051 Hwy 70 S, Nashville, TN 37221",
+   "phone": "(615) 662-9021",
+   "website": "https://locations.theupsstore.com/tn/nashville/7051-hwy-70-s",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/7051-hwy-70-s/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. The page also lists special hours for dates in mid-to-late December 2026 that differ from these standard hours, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": true,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "On Hwy 70 in the Kroger shopping center, near Dalton’s Grill. The mailbox-services page says “You will have 24 hour access to your mailbox here at The UPS Store,” so this store is flagged for 24-hour access; it does not say whether packages too large for a box can be picked up after staffed hours. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tn/nashville/7051-hwy-70-s"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tn/nashville/7051-hwy-70-s/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store — 718 Thompson Ln Suite 108",
+   "area": "Berry Hill · Thompson Ln (37204)",
+   "address": "718 Thompson Ln Suite 108, Nashville, TN 37204",
+   "phone": "(615) 301-5006",
+   "website": "https://locations.theupsstore.com/tn/nashville/718-thompson-ln",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/718-thompson-ln/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Between Applebee’s and Hugh-Baby’s in Berry Hill Square. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tn/nashville/718-thompson-ln"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tn/nashville/718-thompson-ln/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store — 73 White Bridge Road Suite 103",
+   "area": "West Nashville · White Bridge Rd (37205)",
+   "address": "73 White Bridge Road Suite 103, Nashville, TN 37205",
+   "phone": "(615) 353-9944",
+   "website": "https://locations.theupsstore.com/tn/nashville/73-white-bridge-road",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/73-white-bridge-road/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Across from Target in Paddock Place. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tn/nashville/73-white-bridge-road"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tn/nashville/73-white-bridge-road/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store — 8161 Hwy 100",
+   "area": "Bellevue · Hwy 100 (37221)",
+   "address": "8161 Hwy 100, Nashville, TN 37221",
+   "phone": "(615) 673-1440",
+   "website": "https://locations.theupsstore.com/tn/nashville/8161-hwy-100",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/8161-hwy-100/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "12:00 PM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "On Highway 100 in the Kroger shopping center, across from Harpeth Valley Elementary School. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tn/nashville/8161-hwy-100"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tn/nashville/8161-hwy-100/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The UPS Store — 922 Main St Ste C",
+   "area": "East Nashville · Main St (37206)",
+   "address": "922 Main St Ste C, Nashville, TN 37206",
+   "phone": "(615) 678-4817",
+   "website": "https://locations.theupsstore.com/tn/nashville/922-main-st",
+   "bookingUrl": "https://locations.theupsstore.com/tn/nashville/922-main-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/tn/nashville/922-main-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/tn/nashville/922-main-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  }
+ ]
+}
