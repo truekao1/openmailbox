@@ -1,0 +1,642 @@
+{
+ "slug": "ca-san-jose",
+ "city": "San Jose",
+ "citySlug": "san-jose",
+ "state": "CA",
+ "stateName": "California",
+ "focus": "San Jose, California — UPS Store mailbox locations with San Jose addresses in Downtown, North San Jose, The Alameda, West San Jose, Willow Glen, East San Jose, Berryessa, Southeast and South San Jose",
+ "lastUpdated": "2026-12-21",
+ "intro": "This first San Jose page lists 15 UPS Store locations with San Jose, California addresses, checked on official pages on December 21, 2026: Downtown (South 3rd Street), North San Jose (Gateway Place inside the DoubleTree hotel, East Tasman Drive and East Brokaw Road), The Alameda, West San Jose (Stevens Creek Boulevard and South Winchester Boulevard), the Bird Avenue and Willow Glen area (Bird Avenue and Meridian Avenue), East San Jose (South King Road and Toyon Avenue), Berryessa (Berryessa Road), Southeast San Jose (East Capitol Expressway) and South San Jose (Camden Avenue and Snell Avenue). Each has an official location page with staffed hours and a mailbox-services page stating package acceptance from all carriers. None of the San Jose mailbox pages we checked says this specific store gives 24-hour access; they only mention 24-hour access “at participating locations,” so no store is flagged for 24-hour access. 14 of the 15 publish Sunday hours (Berryessa Road is closed Sundays). None of these stores publishes mailbox prices, so ask before signing up. It is not a complete inventory: the official San Jose locator lists 22 stores, and 7 others (South De Anza Boulevard, Meridian Avenue 6081, South White Road, Almaden Expressway, Prospect Road, West Capitol Expressway and Monterey Road) are not listed here yet. Independent pack-and-ship stores, nearby cities such as Santa Clara, Campbell, Milpitas and Cupertino, and USPS PO Boxes are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 1009 E Capitol Expwy",
+   "area": "Southeast San Jose · E Capitol Expwy (95121)",
+   "address": "1009 E Capitol Expwy, San Jose, CA 95121",
+   "phone": "(408) 365-8877",
+   "website": "https://locations.theupsstore.com/ca/san-jose/1009-e-capitol-expwy",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/1009-e-capitol-expwy/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In Gould Shopping Plaza, at Capitol Expressway and McLaughlin. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1009-e-capitol-expwy"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1009-e-capitol-expwy/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store — 1055 E Brokaw Rd Ste 30",
+   "area": "North San Jose · E Brokaw Rd (95131)",
+   "address": "1055 E Brokaw Rd Ste 30, San Jose, CA 95131",
+   "phone": "(408) 451-9837",
+   "website": "https://locations.theupsstore.com/ca/san-jose/1055-e-brokaw-rd",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/1055-e-brokaw-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In suite 30. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1055-e-brokaw-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1055-e-brokaw-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store — 1120 Bird Ave Ste F",
+   "area": "Bird Ave / Willow Glen area · Bird Ave (95125)",
+   "address": "1120 Bird Ave Ste F, San Jose, CA 95125",
+   "phone": "(408) 564-0909",
+   "website": "https://locations.theupsstore.com/ca/san-jose/1120-bird-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/1120-bird-ave/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:30 AM–5:00 PM",
+    "sunday": "9:30 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In suite F. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1120-bird-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1120-bird-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store — 1150 S King Rd Ste 40",
+   "area": "East San Jose · S King Rd (95122)",
+   "address": "1150 S King Rd Ste 40, San Jose, CA 95122",
+   "phone": "(408) 251-6399",
+   "website": "https://locations.theupsstore.com/ca/san-jose/1150-s-king-rd",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/1150-s-king-rd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "12:00 PM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In suite 40, in Plaza de San Jose at King and Story, next to Smart & Final. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1150-s-king-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1150-s-king-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store — 1346 The Alameda Ste 7",
+   "area": "The Alameda · The Alameda (95126)",
+   "address": "1346 The Alameda Ste 7, San Jose, CA 95126",
+   "phone": "(408) 298-8778",
+   "website": "https://locations.theupsstore.com/ca/san-jose/1346-the-alameda",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/1346-the-alameda/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In suite 7; the cross street is Julian. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1346-the-alameda"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1346-the-alameda/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store — 1442 S Winchester Blvd",
+   "area": "West San Jose · S Winchester Blvd (95128)",
+   "address": "1442 S Winchester Blvd, San Jose, CA 95128",
+   "phone": "(408) 429-8009",
+   "website": "https://locations.theupsstore.com/ca/san-jose/1442-s-winchester-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/1442-s-winchester-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "On the corner of Winchester Blvd and David Ave, next to 7-Eleven. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1442-s-winchester-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1442-s-winchester-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store — 1702 Meridian Ave Unit L",
+   "area": "Willow Glen · Meridian Ave (95125)",
+   "address": "1702 Meridian Ave Unit L, San Jose, CA 95125",
+   "phone": "(408) 265-5005",
+   "website": "https://locations.theupsstore.com/ca/san-jose/1702-meridian-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/1702-meridian-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In unit L, in the Dry Creek shopping center with an Arco gas station and Starbucks, across from the main Willow Glen post office on Lenn Drive and Meridian. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1702-meridian-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/1702-meridian-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store — 181 E Tasman Dr Ste 20",
+   "area": "North San Jose · E Tasman Dr (95134)",
+   "address": "181 E Tasman Dr Ste 20, San Jose, CA 95134",
+   "phone": "(408) 474-5000",
+   "website": "https://locations.theupsstore.com/ca/san-jose/181-e-tasman-dr",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/181-e-tasman-dr/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "11:00 AM–6:00 PM",
+    "sunday": "11:00 AM–5:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In suite 20, on the northwest corner of Tasman and Zanker. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/181-e-tasman-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/181-e-tasman-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store — 2050 Gateway Place Suite 100",
+   "area": "North San Jose / airport area · Gateway Place (95110)",
+   "address": "2050 Gateway Place Suite 100, San Jose, CA 95110",
+   "phone": "(408) 573-8788",
+   "website": "https://locations.theupsstore.com/ca/san-jose/2050-gateway-place",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/2050-gateway-place/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:30 PM",
+    "tuesday": "9:00 AM–7:30 PM",
+    "wednesday": "9:00 AM–7:30 PM",
+    "thursday": "9:00 AM–7:30 PM",
+    "friday": "9:00 AM–7:30 PM",
+    "saturday": "10:30 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In suite 100, inside the DoubleTree hotel (the page notes free and validated parking). The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/2050-gateway-place"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/2050-gateway-place/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store — 2059 Camden Ave",
+   "area": "Cambrian / South San Jose · Camden Ave (95124)",
+   "address": "2059 Camden Ave, San Jose, CA 95124",
+   "phone": "(408) 559-3700",
+   "website": "https://locations.theupsstore.com/ca/san-jose/2059-camden-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/2059-camden-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In the Camden Park shopping center, next to Wells Fargo Bank. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/2059-camden-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/2059-camden-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store — 2530 Berryessa Rd",
+   "area": "Berryessa / Northeast San Jose · Berryessa Rd (95132)",
+   "address": "2530 Berryessa Rd, San Jose, CA 95132",
+   "phone": "(408) 259-5800",
+   "website": "https://locations.theupsstore.com/ca/san-jose/2530-berryessa-rd",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/2530-berryessa-rd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "At the corner of Capitol Ave and Berryessa Rd, in the Safeway shopping center. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/2530-berryessa-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/2530-berryessa-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store — 302 Toyon Ave Suite F",
+   "area": "East San Jose · Toyon Ave (95127)",
+   "address": "302 Toyon Ave Suite F, San Jose, CA 95127",
+   "phone": "(408) 791-6242",
+   "website": "https://locations.theupsstore.com/ca/san-jose/302-toyon-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/302-toyon-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In suite F, at the corner of McKee Rd and Toyon Ave, next to Pizza Maria and a karate studio. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/302-toyon-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/302-toyon-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store — 3141 Stevens Creek Blvd",
+   "area": "West San Jose · Stevens Creek Blvd (95117)",
+   "address": "3141 Stevens Creek Blvd, San Jose, CA 95117",
+   "phone": "(408) 816-8456",
+   "website": "https://locations.theupsstore.com/ca/san-jose/3141-stevens-creek-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/3141-stevens-creek-blvd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "On the corner of Stevens Creek and Winchester, with BevMo! The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/3141-stevens-creek-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/3141-stevens-creek-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store — 5669 Snell Ave",
+   "area": "South San Jose · Snell Ave (95123)",
+   "address": "5669 Snell Ave, San Jose, CA 95123",
+   "phone": "(408) 578-8138",
+   "website": "https://locations.theupsstore.com/ca/san-jose/5669-snell-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/5669-snell-ave/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In Bloom Plaza, at Blossom Hill and Snell. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/5669-snell-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/5669-snell-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "The UPS Store — 88 S 3rd St",
+   "area": "Downtown · S 3rd St (95113)",
+   "address": "88 S 3rd St, San Jose, CA 95113",
+   "phone": "(408) 293-9803",
+   "website": "https://locations.theupsstore.com/ca/san-jose/88-s-3rd-st",
+   "bookingUrl": "https://locations.theupsstore.com/ca/san-jose/88-s-3rd-st/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "10:00 AM–6:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ, so check the store page around the holidays."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "At South 3rd St and East San Fernando. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ca/san-jose/88-s-3rd-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ca/san-jose/88-s-3rd-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  }
+ ]
+}
