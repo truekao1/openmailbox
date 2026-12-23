@@ -1,0 +1,642 @@
+{
+ "slug": "fl-jacksonville",
+ "city": "Jacksonville",
+ "citySlug": "jacksonville",
+ "state": "FL",
+ "stateName": "Florida",
+ "focus": "Jacksonville, Florida — UPS Store mailbox locations with Jacksonville addresses in Downtown, Riverside, the Westside, the San Marco area, Southside, Deerwood, Baymeadows, Arlington, the Northside and Argyle",
+ "lastUpdated": "2026-12-22",
+ "intro": "This first Jacksonville page lists 15 UPS Store locations with Jacksonville, Florida addresses, checked on official pages on December 22, 2026: Downtown (North Hogan Street), Riverside (Margaret Street), the Westside (St. Johns Avenue), the San Marco area (Hendricks Avenue), Southside (Beach Boulevard and Deerwood Lake Parkway), Baymeadows and Deerwood (Baymeadows Road 3832-10, Baymeadows Road 10920 and Old Baymeadows Road), the Mandarin area (Old St. Augustine Road), Arlington and Regency (Arlington Expressway, Atlantic Boulevard and Merrill Road), the Northside (Dunn Avenue) and Argyle (Argyle Forest Boulevard). Each has an official location page with staffed hours and a mailbox-services page stating package acceptance from all carriers. None of the Jacksonville mailbox pages we checked says this specific store gives 24-hour access; they only mention 24-hour access “at participating locations,” so no store is flagged for 24-hour access. 12 of the 15 publish Sunday hours (Margaret Street, St. Johns Avenue and Old St. Augustine Road 11250 are closed Sundays). None of these stores publishes mailbox prices, so ask before signing up. It is not a complete inventory: the official Jacksonville locator lists 28 stores, including some with Jacksonville addresses in the St. Johns County area such as County Road 210 and State Road 13, and 13 others are not listed here yet. Independent pack-and-ship stores, the beaches communities and USPS PO Boxes are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 221 N Hogan St",
+   "area": "Downtown · N Hogan St (32202)",
+   "address": "221 N Hogan St, Jacksonville, FL 32202",
+   "phone": "(904) 355-4190",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/221-n-hogan-st",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/221-n-hogan-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "10:00 AM–4:30 PM",
+    "sunday": "10:00 AM–4:30 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Downtown, between Adams and Monroe, across from Quiznos and next to Happy Grilled Cheese. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/221-n-hogan-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/221-n-hogan-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store — 1650-302 Margaret St",
+   "area": "Riverside · Margaret St (32204)",
+   "address": "1650-302 Margaret St, Jacksonville, FL 32204",
+   "phone": "(904) 381-6678",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/1650-302-margaret-st",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/1650-302-margaret-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In Riverside Market Square. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/1650-302-margaret-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/1650-302-margaret-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store — 4530 St Johns Ave Ste 15",
+   "area": "Avondale / Westside · St Johns Ave (32210)",
+   "address": "4530 St Johns Ave Ste 15, Jacksonville, FL 32210",
+   "phone": "(904) 388-7220",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/4530-st-johns-ave",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/4530-st-johns-ave/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In suite 15, at the corner of St. Johns Avenue and Roosevelt Blvd. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/4530-st-johns-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/4530-st-johns-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store — 4446 Hendricks Ave Ste 1A",
+   "area": "San Marco area · Hendricks Ave (32207)",
+   "address": "4446 Hendricks Ave Ste 1A, Jacksonville, FL 32207",
+   "phone": "(904) 739-9490",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/4446-hendricks-ave",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/4446-hendricks-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM, December 31 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In suite 1A, in the Miramar shopping center, about 2 miles south of historic San Marco. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/4446-hendricks-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/4446-hendricks-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store — 5800 Beach Blvd Ste 203",
+   "area": "Southside · Beach Blvd (32207)",
+   "address": "5800 Beach Blvd Ste 203, Jacksonville, FL 32207",
+   "phone": "(904) 398-6650",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/5800-beach-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/5800-beach-blvd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In suite 203, at the corner of Beach Blvd and University Blvd, behind the Uniform Destination. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/5800-beach-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/5800-beach-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store — 4320 Deerwood Lake Pkwy #101",
+   "area": "Deerwood / Southside · Deerwood Lake Pkwy (32216)",
+   "address": "4320 Deerwood Lake Pkwy #101, Jacksonville, FL 32216",
+   "phone": "(904) 998-2000",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/4320-deerwood-lake-pkwy",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/4320-deerwood-lake-pkwy/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:30 AM–4:00 PM",
+    "sunday": "9:30 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In #101, at Southside Blvd and Touchton Rd. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/4320-deerwood-lake-pkwy"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/4320-deerwood-lake-pkwy/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store — 3832-10 Baymeadows Rd",
+   "area": "Baymeadows · Baymeadows Rd (32217)",
+   "address": "3832-10 Baymeadows Rd, Jacksonville, FL 32217",
+   "phone": "(904) 739-1363",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/3832-10-baymeadows-rd",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/3832-10-baymeadows-rd/mailbox-services",
+   "hours": {
+    "monday": "7:30 AM–6:00 PM",
+    "tuesday": "7:30 AM–6:00 PM",
+    "wednesday": "7:30 AM–6:00 PM",
+    "thursday": "7:30 AM–6:00 PM",
+    "friday": "7:30 AM–6:00 PM",
+    "saturday": "10:30 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 7:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In the Stonewood Restaurant shopping center. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/3832-10-baymeadows-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/3832-10-baymeadows-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store — 10920 Baymeadows Rd Suite 29",
+   "area": "Baymeadows / Southpoint · Baymeadows Rd (32256)",
+   "address": "10920 Baymeadows Rd Suite 29, Jacksonville, FL 32256",
+   "phone": "(904) 559-2101",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/10920-baymeadows-rd",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/10920-baymeadows-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–3:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In suite 29. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/10920-baymeadows-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/10920-baymeadows-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store — 9838 Old Baymeadows Rd",
+   "area": "Deerwood · Old Baymeadows Rd (32256)",
+   "address": "9838 Old Baymeadows Rd, Jacksonville, FL 32256",
+   "phone": "(904) 641-4999",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/9838-old-baymeadows-rd",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/9838-old-baymeadows-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "11:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM, December 31 as 8:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In Deerwood Village, across from the Winn-Dixie supermarket. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/9838-old-baymeadows-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/9838-old-baymeadows-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store — 11250 Old St Augustine Rd Ste 15",
+   "area": "Mandarin area · Old St Augustine Rd (32257)",
+   "address": "11250 Old St Augustine Rd Ste 15, Jacksonville, FL 32257",
+   "phone": "(904) 292-2100",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/11250-old-st-augustine-rd",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/11250-old-st-augustine-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In suite 15, in the Burlington shopping center next to Publix and Hobby Lobby. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/11250-old-st-augustine-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/11250-old-st-augustine-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store — 9378 Arlington Expressway",
+   "area": "Arlington / Regency · Arlington Expressway (32225)",
+   "address": "9378 Arlington Expressway, Jacksonville, FL 32225",
+   "phone": "(904) 727-0027",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/9378-arlington-expressway",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/9378-arlington-expressway/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In Regency Court, across from Regency shopping center. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/9378-arlington-expressway"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/9378-arlington-expressway/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store — 13245 Atlantic Blvd Ste 4",
+   "area": "Intracoastal West / East Arlington · Atlantic Blvd (32225)",
+   "address": "13245 Atlantic Blvd Ste 4, Jacksonville, FL 32225",
+   "phone": "(904) 221-2345",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/13245-atlantic-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/13245-atlantic-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In suite 4, across the street from the Publix center at Atlantic and Hodges Blvd. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/13245-atlantic-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/13245-atlantic-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store — 1036 Dunn Ave Ste 4",
+   "area": "Northside · Dunn Ave (32218)",
+   "address": "1036 Dunn Ave Ste 4, Jacksonville, FL 32218",
+   "phone": "(904) 337-1076",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/1036-dunn-ave",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/1036-dunn-ave/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "8:30 AM–4:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In suite 4, between Concentra Urgent Care and BBVA Compass Bank. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/1036-dunn-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/1036-dunn-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store — 6001 Argyle Forest Blvd Ste 21",
+   "area": "Argyle / Southwest Jacksonville · Argyle Forest Blvd (32244)",
+   "address": "6001 Argyle Forest Blvd Ste 21, Jacksonville, FL 32244",
+   "phone": "(904) 778-3334",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/6001-argyle-forest-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/6001-argyle-forest-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "8:30 AM–4:30 PM",
+    "sunday": "11:30 AM–4:30 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In suite 21, in Argyle Shopping Plaza between Burlington and TJ Maxx. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/6001-argyle-forest-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/6001-argyle-forest-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "The UPS Store — 6999 Merrill Rd Ste 2",
+   "area": "Arlington / Merrill Rd · Merrill Rd (32277)",
+   "address": "6999 Merrill Rd Ste 2, Jacksonville, FL 32277",
+   "phone": "(904) 743-0433",
+   "website": "https://locations.theupsstore.com/fl/jacksonville/6999-merrill-rd",
+   "bookingUrl": "https://locations.theupsstore.com/fl/jacksonville/6999-merrill-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:30 AM–4:00 PM",
+    "sunday": "9:30 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "In suite 2, next to Dunkin’ Donuts, near Wells Fargo and the Publix supermarket at Townsend Blvd. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/6999-merrill-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/fl/jacksonville/6999-merrill-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  }
+ ]
+}
