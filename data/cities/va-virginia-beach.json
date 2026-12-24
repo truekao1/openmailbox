@@ -1,0 +1,432 @@
+{
+ "slug": "va-virginia-beach",
+ "city": "Virginia Beach",
+ "citySlug": "virginia-beach",
+ "state": "VA",
+ "stateName": "Virginia",
+ "focus": "Virginia Beach, Virginia — UPS Store mailbox locations with Virginia Beach addresses on Independence Boulevard, Shore Drive, North Great Neck Road, Upton Drive, North Birdneck Road, Virginia Beach Boulevard, Lynnhaven Parkway, Landstown Center Way and Fordham Drive",
+ "lastUpdated": "2026-12-23",
+ "intro": "This first Virginia Beach page lists all 10 UPS Store locations on the official Virginia Beach locator, checked on official pages on December 23, 2026: Independence Boulevard, Shore Drive, North Great Neck Road, Upton Drive, North Birdneck Road, Virginia Beach Boulevard, Lynnhaven Parkway (869 and 2085), Landstown Center Way and Fordham Drive. Each has an official location page with staffed hours and a mailbox-services page stating package acceptance from all carriers. None of the Virginia Beach mailbox pages we checked says this specific store gives 24-hour access; they only mention 24-hour access “at participating locations,” so no store is flagged for 24-hour access. 7 of the 10 publish Sunday hours (1083 Independence Blvd, 576 N Birdneck Rd, 869 Lynnhaven Pkwy Ste 113 are closed Sundays). None of these stores publishes mailbox prices, so ask before signing up. Independent pack-and-ship stores, USPS PO Boxes and nearby cities such as Norfolk and Chesapeake are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 1083 Independence Blvd",
+   "area": "Independence Blvd · Independence Blvd (23455)",
+   "address": "1083 Independence Blvd, Virginia Beach, VA 23455",
+   "phone": "(757) 460-7460",
+   "website": "https://locations.theupsstore.com/va/virginia-beach/1083-independence-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/va/virginia-beach/1083-independence-blvd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/1083-independence-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/1083-independence-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store — 4701 Shore Drive Ste 103",
+   "area": "Shore Drive area · Shore Drive (23455)",
+   "address": "4701 Shore Drive Ste 103, Virginia Beach, VA 23455",
+   "phone": "(757) 460-2753",
+   "website": "https://locations.theupsstore.com/va/virginia-beach/4701-shore-drive",
+   "bookingUrl": "https://locations.theupsstore.com/va/virginia-beach/4701-shore-drive/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/4701-shore-drive"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/4701-shore-drive/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store — 1340 N Great Neck Rd Ste 1272",
+   "area": "Great Neck · N Great Neck Rd (23454)",
+   "address": "1340 N Great Neck Rd Ste 1272, Virginia Beach, VA 23454",
+   "phone": "(757) 496-9584",
+   "website": "https://locations.theupsstore.com/va/virginia-beach/1340-n-great-neck-rd",
+   "bookingUrl": "https://locations.theupsstore.com/va/virginia-beach/1340-n-great-neck-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/1340-n-great-neck-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/1340-n-great-neck-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store — 2133 Upton Dr Ste 126",
+   "area": "Great Neck area · Upton Dr (23454)",
+   "address": "2133 Upton Dr Ste 126, Virginia Beach, VA 23454",
+   "phone": "(757) 430-7881",
+   "website": "https://locations.theupsstore.com/va/virginia-beach/2133-upton-dr",
+   "bookingUrl": "https://locations.theupsstore.com/va/virginia-beach/2133-upton-dr/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/2133-upton-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/2133-upton-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store — 576 N Birdneck Rd",
+   "area": "Birdneck / oceanfront side · N Birdneck Rd (23451)",
+   "address": "576 N Birdneck Rd, Virginia Beach, VA 23451",
+   "phone": "(757) 282-6233",
+   "website": "https://locations.theupsstore.com/va/virginia-beach/576-n-birdneck-rd",
+   "bookingUrl": "https://locations.theupsstore.com/va/virginia-beach/576-n-birdneck-rd/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/576-n-birdneck-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/576-n-birdneck-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store — 4001-117 Virginia Beach Blvd",
+   "area": "Virginia Beach Blvd · Virginia Beach Blvd (23452)",
+   "address": "4001-117 Virginia Beach Blvd, Virginia Beach, VA 23452",
+   "phone": "(757) 963-2741",
+   "website": "https://locations.theupsstore.com/va/virginia-beach/4001-117-virginia-beach-blvd",
+   "bookingUrl": "https://locations.theupsstore.com/va/virginia-beach/4001-117-virginia-beach-blvd/mailbox-services",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 9:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/4001-117-virginia-beach-blvd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/4001-117-virginia-beach-blvd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store — 869 Lynnhaven Pkwy Ste 113",
+   "area": "Lynnhaven · Lynnhaven Pkwy (23452)",
+   "address": "869 Lynnhaven Pkwy Ste 113, Virginia Beach, VA 23452",
+   "phone": "(757) 306-1877",
+   "website": "https://locations.theupsstore.com/va/virginia-beach/869-lynnhaven-pkwy",
+   "bookingUrl": "https://locations.theupsstore.com/va/virginia-beach/869-lynnhaven-pkwy/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:30 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/869-lynnhaven-pkwy"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/869-lynnhaven-pkwy/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store — 2085 Lynnhaven Pkwy Ste 106",
+   "area": "Lynnhaven Pkwy south · Lynnhaven Pkwy (23456)",
+   "address": "2085 Lynnhaven Pkwy Ste 106, Virginia Beach, VA 23456",
+   "phone": "(757) 471-6471",
+   "website": "https://locations.theupsstore.com/va/virginia-beach/2085-lynnhaven-pkwy",
+   "bookingUrl": "https://locations.theupsstore.com/va/virginia-beach/2085-lynnhaven-pkwy/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "8:30 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/2085-lynnhaven-pkwy"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/2085-lynnhaven-pkwy/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store — 1909 Landstown Center Way Ste 160",
+   "area": "Landstown · Landstown Center Way (23456)",
+   "address": "1909 Landstown Center Way Ste 160, Virginia Beach, VA 23456",
+   "phone": "(757) 430-6300",
+   "website": "https://locations.theupsstore.com/va/virginia-beach/1909-landstown-center-way",
+   "bookingUrl": "https://locations.theupsstore.com/va/virginia-beach/1909-landstown-center-way/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–7:00 PM",
+    "tuesday": "8:30 AM–7:00 PM",
+    "wednesday": "8:30 AM–7:00 PM",
+    "thursday": "8:30 AM–7:00 PM",
+    "friday": "8:30 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Located In Landstown Place, Next To First Watch. The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/1909-landstown-center-way"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/1909-landstown-center-way/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "The UPS Store — 1385 Fordham Dr Ste 105",
+   "area": "Fordham Dr · Fordham Dr (23464)",
+   "address": "1385 Fordham Dr Ste 105, Virginia Beach, VA 23464",
+   "phone": "(757) 479-4634",
+   "website": "https://locations.theupsstore.com/va/virginia-beach/1385-fordham-dr",
+   "bookingUrl": "https://locations.theupsstore.com/va/virginia-beach/1385-fordham-dr/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/1385-fordham-dr"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/va/virginia-beach/1385-fordham-dr/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  }
+ ]
+}
