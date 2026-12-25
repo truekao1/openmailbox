@@ -1,0 +1,474 @@
+{
+ "slug": "ri-providence",
+ "city": "Providence",
+ "citySlug": "providence",
+ "state": "RI",
+ "stateName": "Rhode Island",
+ "focus": "Providence, Rhode Island — the two UPS Store mailbox locations with Providence addresses (Parsonage Street and South Angell Street), an independent mailbox store in neighboring North Providence, and UPS Store mailbox locations in nearby Cranston, Warwick, Smithfield, Cumberland, Barrington, East Greenwich and Bristol",
+ "lastUpdated": "2026-12-24",
+ "intro": "This first Providence page lists 11 private mailbox locations, checked on official pages on December 24, 2026. Only two UPS Store locations have Providence addresses, and both are listed: 22 Parsonage Street (open Sundays) and 11 South Angell Street in Wayland Square (closed Sundays). The page also lists Mailbox Plus Promote Station, an independent pack-and-ship store on Mineral Spring Avenue whose own website gives a North Providence address and publishes mailbox rental prices of $25 for 1 month, $75 for 3 months and $252 for 1 year, as listed on 2026-12-24. Because Providence itself has few storefront mailbox options, the page also includes 8 UPS Store locations in nearby Rhode Island communities: Cranston (Atwood Avenue), Warwick (Warwick Avenue and Centerville Road), Smithfield (Putnam Pike), Cumberland (Mendon Road), Barrington (Maple Avenue), East Greenwich (Post Road) and Bristol (Broadcommon Road). Each UPS Store has an official location page with staffed hours and a mailbox-services page stating package acceptance from all carriers. None of the mailbox pages we checked says this specific store gives 24-hour access; they only mention 24-hour access “at participating locations,” so no store is flagged for 24-hour access. 7 of the 10 UPS Stores publish Sunday hours; South Angell Street, East Greenwich and Bristol are closed Sundays. The UPS Stores do not publish mailbox prices, so ask before signing up. Virtual mailbox addresses listed by online providers, USPS PO Boxes, and the Newport and Narragansett UPS Stores are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 22 Parsonage St",
+   "area": "Providence · Jewelry District · Parsonage St (02903)",
+   "address": "22 Parsonage St, Providence, RI 02903",
+   "phone": "(401) 369-7029",
+   "website": "https://locations.theupsstore.com/ri/providence/22-parsonage-st",
+   "bookingUrl": "https://locations.theupsstore.com/ri/providence/22-parsonage-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ri/providence/22-parsonage-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ri/providence/22-parsonage-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "The UPS Store — 11 S Angell St",
+   "area": "Providence · Wayland Square · S Angell St (02906)",
+   "address": "11 S Angell St, Providence, RI 02906",
+   "phone": "(401) 751-6245",
+   "website": "https://locations.theupsstore.com/ri/providence/11-s-angell-st",
+   "bookingUrl": "https://locations.theupsstore.com/ri/providence/11-s-angell-st/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM, December 31 as 8:30 AM–6:30 PM and January 18, 2027 as 8:30 AM–6:30 PM; it lists the store closed on December 25 (Christmas Day) and New Year’s Day."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ri/providence/11-s-angell-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ri/providence/11-s-angell-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Mailbox Plus Promote Station",
+   "area": "North Providence · Mineral Spring Ave (02904)",
+   "address": "1800 Mineral Spring Ave Ste D, North Providence, RI 02904",
+   "phone": "(401) 354-8810",
+   "website": "https://www.mailboxpluspromotestation.com/home",
+   "bookingUrl": "https://www.mailboxpluspromotestation.com/home",
+   "hours": {
+    "monday": "9:30 AM–5:30 PM",
+    "tuesday": "9:30 AM–5:30 PM",
+    "wednesday": "9:30 AM–5:30 PM",
+    "thursday": "9:30 AM–5:30 PM",
+    "friday": "9:30 AM–5:30 PM",
+    "saturday": "10:00 AM–2:00 PM",
+    "sunday": "Closed",
+    "notes": "Hours from the store’s own website: “M-F 9:30am-5:30pm”, “Sat 10am-2pm”, “Sun CLOSED.” Holiday hours are not published. The store’s own site gives its address as North Providence, RI 02904; the FedEx location page lists the same street address under Providence."
+   },
+   "carriers": [
+    "Not published"
+   ],
+   "carriersNotes": "The store’s website lists mailbox rental, packing and shipping, and shows an “Our shipping partners” section, but it does not name the carriers whose packages mailbox customers can receive. Confirm with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": false,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Independent pack-and-ship store in North Providence, just north of the Providence line. The website lists mailbox rental, moving supplies, notary services, scan-and-email documents, packing and shipping, copies and faxing. “Scan and email documents” is listed as a service, but the site does not say it scans mailbox customers’ mail, so mail scanning is not flagged. Box availability is not published.",
+   "feeNotes": "Prices as listed on 2026-12-24 on the store’s website: mailbox rentals $25 for 1 month, $75 for 3 months, $252 for 1 year.",
+   "sources": [
+    {
+     "label": "Mailbox Plus Promote Station website (address, hours, mailbox prices)",
+     "url": "https://www.mailboxpluspromotestation.com/home"
+    },
+    {
+     "label": "FedEx location page for Mailbox Plus Promote",
+     "url": "https://local.fedex.com/en-us/ri/providence/43455"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "The UPS Store — 148 Atwood Ave",
+   "area": "Cranston · Atwood Ave (02920)",
+   "address": "148 Atwood Ave, Cranston, RI 02920",
+   "phone": "(401) 654-6381",
+   "website": "https://locations.theupsstore.com/ri/cranston/148-atwood-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ri/cranston/148-atwood-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM and December 31 as 8:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ri/cranston/148-atwood-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ri/cranston/148-atwood-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "The UPS Store — 1643 Warwick Ave",
+   "area": "Warwick · Gateway Plaza · Warwick Ave (02889)",
+   "address": "1643 Warwick Ave, Warwick, RI 02889",
+   "phone": "(401) 738-4612",
+   "website": "https://locations.theupsstore.com/ri/warwick/1643-warwick-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ri/warwick/1643-warwick-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM and December 31 as 8:00 AM–6:30 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027. The store’s mailbox-services page shows Saturday hours of 9:00 AM–5:00 PM, which differs from the location page; the location page hours are shown here."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ri/warwick/1643-warwick-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ri/warwick/1643-warwick-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "The UPS Store — 988 Centerville Rd Suite B",
+   "area": "Warwick · Centerville Rd (02886)",
+   "address": "988 Centerville Rd Suite B, Warwick, RI 02886",
+   "phone": "(401) 320-7174",
+   "website": "https://locations.theupsstore.com/ri/warwick/988-centerville-rd",
+   "bookingUrl": "https://locations.theupsstore.com/ri/warwick/988-centerville-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ri/warwick/988-centerville-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ri/warwick/988-centerville-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "The UPS Store — 400 Putnam Pike Ste J",
+   "area": "Smithfield · Putnam Pike (02917)",
+   "address": "400 Putnam Pike Ste J, Smithfield, RI 02917",
+   "phone": "(401) 231-3330",
+   "website": "https://locations.theupsstore.com/ri/smithfield/400-putnam-pike",
+   "bookingUrl": "https://locations.theupsstore.com/ri/smithfield/400-putnam-pike/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM and December 31 as 8:00 AM–6:30 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027. The store’s mailbox-services page shows Saturday hours of 9:00 AM–5:00 PM, which differs from the location page; the location page hours are shown here."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ri/smithfield/400-putnam-pike"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ri/smithfield/400-putnam-pike/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "The UPS Store — 1800 Mendon Rd",
+   "area": "Cumberland · Mendon Rd (02864)",
+   "address": "1800 Mendon Rd, Cumberland, RI 02864",
+   "phone": "(401) 333-9100",
+   "website": "https://locations.theupsstore.com/ri/cumberland/1800-mendon-rd",
+   "bookingUrl": "https://locations.theupsstore.com/ri/cumberland/1800-mendon-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ri/cumberland/1800-mendon-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ri/cumberland/1800-mendon-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "The UPS Store — 18 Maple Ave",
+   "area": "Barrington · Maplewood Square · Maple Ave (02806)",
+   "address": "18 Maple Ave, Barrington, RI 02806",
+   "phone": "(401) 247-0290",
+   "website": "https://locations.theupsstore.com/ri/barrington/18-maple-ave",
+   "bookingUrl": "https://locations.theupsstore.com/ri/barrington/18-maple-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM and December 31 as 8:00 AM–6:30 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027. The store’s mailbox-services page shows Saturday hours of 9:00 AM–4:00 PM, which differs from the location page; the location page hours are shown here."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ri/barrington/18-maple-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ri/barrington/18-maple-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "The UPS Store — 5600 Post Rd #114",
+   "area": "East Greenwich · Post Rd (02818)",
+   "address": "5600 Post Rd #114, East Greenwich, RI 02818",
+   "phone": "(401) 886-7447",
+   "website": "https://locations.theupsstore.com/ri/east-greenwich/5600-post-rd",
+   "bookingUrl": "https://locations.theupsstore.com/ri/east-greenwich/5600-post-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM and December 31 as 8:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ri/east-greenwich/5600-post-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ri/east-greenwich/5600-post-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "The UPS Store — 11 Broadcommon Road",
+   "area": "Bristol · Broadcommon Road (02809)",
+   "address": "11 Broadcommon Road, Bristol, RI 02809",
+   "phone": "(401) 396-9960",
+   "website": "https://locations.theupsstore.com/ri/bristol/11-broadcommon-road",
+   "bookingUrl": "https://locations.theupsstore.com/ri/bristol/11-broadcommon-road/mailbox-services",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "8:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:30 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/ri/bristol/11-broadcommon-road"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/ri/bristol/11-broadcommon-road/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  }
+ ]
+}
