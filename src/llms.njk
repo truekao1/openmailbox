@@ -1,0 +1,27 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{site.name | safe}}
+
+> {{site.tagline | safe}}
+
+{{site.description | safe}}
+
+City pages list private mailbox stores, noting 24-hour lobby access, all-carrier package acceptance, and mail scanning where the store publishes it. Every listing names the public source it was copied from and the date it was checked. {{site.name | safe}} is an independent directory and does not take bookings.
+
+## Start here
+
+- [{{site.name | safe}} home](https://truekao1.github.io/openmailbox/): overview and the full list of cities covered
+- [Virtual mailbox comparison: Anytime Mailbox, iPostal1, PostScan Mail, and Traveling Mailbox](https://truekao1.github.io/openmailbox/virtual-mailboxes/)
+- [About {{site.name | safe}}](https://truekao1.github.io/openmailbox/about/): how listings are chosen and checked
+
+## Cities
+
+{% for c in cities %}- [{{c.city | safe}}, {{c.state | safe}}](https://truekao1.github.io/openmailbox/{{ c.state | lower }}/{{ c.citySlug }}/){% if c.lastUpdated %} - updated {{c.lastUpdated | safe}}{% endif %}
+{% endfor %}
+
+## Related directories
+
+- [LastMinuteMovers](https://truekao1.github.io/lastminutemovers/): moving trucks and loading help when U-Haul is sold out
+- [Storage24](https://truekao1.github.io/storage24/): self-storage you can reach at night
