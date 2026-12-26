@@ -1,0 +1,476 @@
+{
+ "slug": "wi-milwaukee",
+ "city": "Milwaukee",
+ "citySlug": "milwaukee",
+ "state": "WI",
+ "stateName": "Wisconsin",
+ "focus": "Milwaukee, Wisconsin — the three UPS Store mailbox locations with Milwaukee addresses (N Jefferson St, S 1st St and W Brown Deer Rd), plus UPS Store mailbox locations in nearby Wauwatosa, West Allis, West Milwaukee, Shorewood, Greenfield, Oak Creek and Brookfield, and PostalAnnex in Glendale",
+ "lastUpdated": "2026-12-25",
+ "intro": "This first Milwaukee page lists 11 private mailbox locations, checked on official pages on December 25, 2026. The official UPS Store locator lists three stores with Milwaukee addresses, and all three are listed: 1345 N Jefferson St in East Town, 1314 S 1st St in Walker’s Point, and 3900 W Brown Deer Rd on the north side. The page also lists 7 UPS Store locations in nearby communities: Wauwatosa (W State St), West Allis (S 108th St), West Milwaukee (Miller Park Way), Shorewood (N Oakland Ave), Greenfield (W Layton Ave), Oak Creek (S 27th St) and Brookfield (W North Ave). Each UPS Store has an official location page with staffed hours and a mailbox-services page stating package acceptance from all carriers. None of those mailbox pages says this specific store gives 24-hour access; they only mention 24-hour access “at participating locations,” so no UPS Store is flagged for 24-hour access. All 10 UPS Stores publish Saturday and Sunday hours. The eleventh listing is PostalAnnex in Glendale Market, which publishes store hours seven days a week and says it accepts mailbox packages from UPS, FedEx and other couriers. The UPS Stores and PostalAnnex do not publish mailbox prices on the pages we checked, so ask before signing up. Virtual mailbox providers, USPS PO Boxes, and other Brookfield, Mequon and Menomonee Falls stores are not covered yet. Box availability can change; treat it as something to confirm. If you cannot get to a storefront, compare virtual mailbox services.",
+ "listings": [
+  {
+   "name": "The UPS Store — 1345 N Jefferson St",
+   "area": "Milwaukee · East Town · N Jefferson St (53202)",
+   "address": "1345 N Jefferson St, Milwaukee, WI 53202",
+   "phone": "(414) 273-7780",
+   "website": "https://locations.theupsstore.com/wi/milwaukee/1345-n-jefferson-st",
+   "bookingUrl": "https://locations.theupsstore.com/wi/milwaukee/1345-n-jefferson-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/wi/milwaukee/1345-n-jefferson-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/wi/milwaukee/1345-n-jefferson-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "The UPS Store — 1314 S 1st St",
+   "area": "Milwaukee · Walker’s Point · S 1st St (53204)",
+   "address": "1314 S 1st St, Milwaukee, WI 53204",
+   "phone": "(414) 897-7713",
+   "website": "https://locations.theupsstore.com/wi/milwaukee/1314-s-1st-st",
+   "bookingUrl": "https://locations.theupsstore.com/wi/milwaukee/1314-s-1st-st/mailbox-services",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–7:00 PM",
+    "saturday": "10:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 and December 31 as 7:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/wi/milwaukee/1314-s-1st-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/wi/milwaukee/1314-s-1st-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "The UPS Store — 3900 W Brown Deer Rd",
+   "area": "Milwaukee · Brown Deer Rd · W Brown Deer Rd (53209)",
+   "address": "3900 W Brown Deer Rd, Milwaukee, WI 53209",
+   "phone": "(414) 354-3393",
+   "website": "https://locations.theupsstore.com/wi/milwaukee/3900-w-brown-deer-rd",
+   "bookingUrl": "https://locations.theupsstore.com/wi/milwaukee/3900-w-brown-deer-rd/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 and December 31 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/wi/milwaukee/3900-w-brown-deer-rd"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/wi/milwaukee/3900-w-brown-deer-rd/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "The UPS Store — 6650 W State St",
+   "area": "Wauwatosa · W State St (53213)",
+   "address": "6650 W State St, Wauwatosa, WI 53213",
+   "phone": "(414) 257-9570",
+   "website": "https://locations.theupsstore.com/wi/wauwatosa/6650-w-state-st",
+   "bookingUrl": "https://locations.theupsstore.com/wi/wauwatosa/6650-w-state-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/wi/wauwatosa/6650-w-state-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/wi/wauwatosa/6650-w-state-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "The UPS Store — 2931 S 108th St",
+   "area": "West Allis · S 108th St (53227)",
+   "address": "2931 S 108th St, West Allis, WI 53227",
+   "phone": "(414) 546-3232",
+   "website": "https://locations.theupsstore.com/wi/west-allis/2931-s-108th-st",
+   "bookingUrl": "https://locations.theupsstore.com/wi/west-allis/2931-s-108th-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "8:00 AM–1:30 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 and December 31 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/wi/west-allis/2931-s-108th-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/wi/west-allis/2931-s-108th-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "The UPS Store — 2086D Miller Park Way",
+   "area": "West Milwaukee · Miller Park Way (53219)",
+   "address": "2086D Miller Park Way, West Milwaukee, WI 53219",
+   "phone": "(414) 930-0011",
+   "website": "https://locations.theupsstore.com/wi/west-milwaukee/2086d-miller-park-way",
+   "bookingUrl": "https://locations.theupsstore.com/wi/west-milwaukee/2086d-miller-park-way/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/wi/west-milwaukee/2086d-miller-park-way"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/wi/west-milwaukee/2086d-miller-park-way/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "The UPS Store — 4230 N Oakland Ave",
+   "area": "Shorewood · N Oakland Ave (53211)",
+   "address": "4230 N Oakland Ave, Shorewood, WI 53211",
+   "phone": "(414) 332-7221",
+   "website": "https://locations.theupsstore.com/wi/shorewood/4230-n-oakland-ave",
+   "bookingUrl": "https://locations.theupsstore.com/wi/shorewood/4230-n-oakland-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–2:30 PM",
+    "sunday": "10:30 AM–3:30 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/wi/shorewood/4230-n-oakland-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/wi/shorewood/4230-n-oakland-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "The UPS Store — 7915 W Layton Ave",
+   "area": "Greenfield · W Layton Ave (53220)",
+   "address": "7915 W Layton Avenue, Greenfield, WI 53220",
+   "phone": "(414) 401-1000",
+   "website": "https://locations.theupsstore.com/wi/greenfield/7915-w-layton-avenue",
+   "bookingUrl": "https://locations.theupsstore.com/wi/greenfield/7915-w-layton-avenue/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), December 31, New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/wi/greenfield/7915-w-layton-avenue"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/wi/greenfield/7915-w-layton-avenue/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "The UPS Store — 6508 S 27th St",
+   "area": "Oak Creek · S 27th St (53154)",
+   "address": "6508 S 27th St, Oak Creek, WI 53154",
+   "phone": "(414) 856-9175",
+   "website": "https://locations.theupsstore.com/wi/oak-creek/6508-s-27th-st",
+   "bookingUrl": "https://locations.theupsstore.com/wi/oak-creek/6508-s-27th-st/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 as 8:00 AM–3:00 PM, December 26 as 9:00 AM–5:00 PM and December 31 as 8:00 AM–5:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/wi/oak-creek/6508-s-27th-st"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/wi/oak-creek/6508-s-27th-st/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "The UPS Store — 12605 W North Ave",
+   "area": "Brookfield · W North Ave (53005)",
+   "address": "12605 W North Ave, Brookfield, WI 53005",
+   "phone": "(262) 797-0808",
+   "website": "https://locations.theupsstore.com/wi/brookfield/12605-w-north-ave",
+   "bookingUrl": "https://locations.theupsstore.com/wi/brookfield/12605-w-north-ave/mailbox-services",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "8:30 AM–2:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ; the location page lists December 24 and December 31 as 8:00 AM–3:00 PM; it lists the store closed on December 25 (Christmas Day), New Year’s Day and January 18, 2027."
+   },
+   "carriers": [
+    "All carriers"
+   ],
+   "carriersNotes": "The official mailbox-services page for this store says mailbox customers get package acceptance from all carriers and that “You can receive packages from any carrier with your mailbox agreement.” It does not list carrier names. Confirm any size or signing limits with the store.",
+   "flags": {
+    "access24": false,
+    "allCarriers": true,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Official location page (hours and address)",
+     "url": "https://locations.theupsstore.com/wi/brookfield/12605-w-north-ave"
+    },
+    {
+     "label": "Official mailbox services page",
+     "url": "https://locations.theupsstore.com/wi/brookfield/12605-w-north-ave/mailbox-services"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "PostalAnnex — Glendale Market",
+   "area": "Glendale · N Port Washington Rd (53217)",
+   "address": "6969 N Port Washington Rd Ste 150B, Glendale, WI 53217",
+   "phone": "(414) 797-0099",
+   "website": "https://www.postalannex.com/location/glendale/23015",
+   "bookingUrl": "https://www.postalannex.com/mailbox-rental/glendale/23015",
+   "hours": {
+    "monday": "8:30 AM–6:30 PM",
+    "tuesday": "8:30 AM–6:30 PM",
+    "wednesday": "8:30 AM–6:30 PM",
+    "thursday": "8:30 AM–6:30 PM",
+    "friday": "8:30 AM–6:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Store hours from the official PostalAnnex location page: Mon-Fri: 8:30am - 6:30pm; Sat: 9:00am - 5:00pm; Sun: 10:00am - 3:00pm. Holiday hours are not published on the pages we checked."
+   },
+   "carriers": [
+    "UPS",
+    "FedEx",
+    "Other couriers"
+   ],
+   "carriersNotes": "The official private mailbox rental page says “we’ll accept packages from UPS, FedEx and other couriers and keep them secure until you arrive.” It does not say “all carriers,” so the all-carriers flag is off.",
+   "flags": {
+    "access24": false,
+    "allCarriers": false,
+    "mailScanning": false,
+    "noWaitlist": false,
+    "virtual": false
+   },
+   "visitNotes": "Independent-brand pack-and-ship store in Glendale, north of Milwaukee. The location page lists private mailbox rental, a virtual mailbox service, shipping, notary and copying. The mailbox page says mail is kept behind two locks and that customers get a street address. The site menu lists “Scanning and Shredding,” but it does not say the store scans mailbox customers’ mail contents, so mail scanning is not flagged. Box availability is not published.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "PostalAnnex Glendale location page (address and store hours)",
+     "url": "https://www.postalannex.com/location/glendale/23015"
+    },
+    {
+     "label": "PostalAnnex Glendale private mailbox rental page",
+     "url": "https://www.postalannex.com/mailbox-rental/glendale/23015"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  }
+ ]
+}
