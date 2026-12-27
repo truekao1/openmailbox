@@ -1,0 +1,474 @@
+{
+  "slug": "nc-raleigh",
+  "city": "Raleigh",
+  "citySlug": "raleigh",
+  "state": "NC",
+  "stateName": "North Carolina",
+  "focus": "Raleigh, North Carolina — 11 UPS Store mailbox locations with Raleigh addresses, from S Wilmington St and W Morgan St to Daniels St, Avent Ferry Road, Edwards Mill Rd, E Six Forks Rd, New Bern Ave, Glenwood Ave, Fayetteville Rd, Brier Creek Pkwy and Triangle Plantation Dr",
+  "lastUpdated": "2026-12-26",
+  "intro": "This first Raleigh page lists 11 UPS Store private mailbox locations with Raleigh addresses, checked on official pages on December 26, 2026. Each store has an official location page with staffed hours and a mailbox-services page stating that it accepts packages from all carriers. All 11 publish Saturday hours; W Morgan St and Glenwood Ave are closed on Sundays, and the other nine publish Sunday hours. None of the mailbox pages confirms 24-hour access at that specific store; they only mention 24-hour access “at participating locations.” The stores do not publish mailbox prices on the pages checked, so ask before signing up. The Capital Blvd store is marked “Coming Soon” and is not listed. Other Raleigh UPS Stores, independent mailbox shops, virtual mailbox providers, USPS PO Boxes and nearby Cary, Apex and Garner are not covered yet. Box availability can change; confirm with the store. If you cannot get to a storefront, compare virtual mailbox services.",
+  "listings": [
+    {
+      "name": "The UPS Store — 324 S Wilmington St",
+      "area": "Raleigh · S Wilmington St (27601)",
+      "address": "324 S Wilmington St, Raleigh, NC 27601",
+      "phone": "(919) 833-2922",
+      "website": "https://locations.theupsstore.com/nc/raleigh/324-s-wilmington-st",
+      "bookingUrl": "https://locations.theupsstore.com/nc/raleigh/324-s-wilmington-st/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "10:00 AM–3:30 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/nc/raleigh/324-s-wilmington-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/nc/raleigh/324-s-wilmington-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "The UPS Store — 927 W Morgan St",
+      "area": "Raleigh · W Morgan St (27603)",
+      "address": "927 W Morgan St Ste 100, Raleigh, NC 27603",
+      "phone": "(919) 703-0154",
+      "website": "https://locations.theupsstore.com/nc/raleigh/927-w-morgan-st",
+      "bookingUrl": "https://locations.theupsstore.com/nc/raleigh/927-w-morgan-st/mailbox-services",
+      "hours": {
+        "monday": "9:30 AM–6:00 PM",
+        "tuesday": "9:30 AM–6:00 PM",
+        "wednesday": "9:30 AM–6:00 PM",
+        "thursday": "9:30 AM–6:00 PM",
+        "friday": "9:30 AM–6:00 PM",
+        "saturday": "12:00 PM–6:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/nc/raleigh/927-w-morgan-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/nc/raleigh/927-w-morgan-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "The UPS Store — 514 Daniels St",
+      "area": "Raleigh · Daniels St (27605)",
+      "address": "514 Daniels St, Raleigh, NC 27605",
+      "phone": "(919) 834-2121",
+      "website": "https://locations.theupsstore.com/nc/raleigh/514-daniels-st",
+      "bookingUrl": "https://locations.theupsstore.com/nc/raleigh/514-daniels-st/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/nc/raleigh/514-daniels-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/nc/raleigh/514-daniels-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "The UPS Store — 3223 Avent Ferry Road",
+      "area": "Raleigh · Avent Ferry Road (27606)",
+      "address": "3223 Avent Ferry Road Ste A0f, Raleigh, NC 27606",
+      "phone": "(984) 200-1763",
+      "website": "https://locations.theupsstore.com/nc/raleigh/3223-avent-ferry-road",
+      "bookingUrl": "https://locations.theupsstore.com/nc/raleigh/3223-avent-ferry-road/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/nc/raleigh/3223-avent-ferry-road"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/nc/raleigh/3223-avent-ferry-road/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "The UPS Store — 3434 Edwards Mill Rd",
+      "area": "Raleigh · Edwards Mill Rd (27612)",
+      "address": "3434 Edwards Mill Rd Ste 112, Raleigh, NC 27612",
+      "phone": "(919) 786-9993",
+      "website": "https://locations.theupsstore.com/nc/raleigh/3434-edwards-mill-rd",
+      "bookingUrl": "https://locations.theupsstore.com/nc/raleigh/3434-edwards-mill-rd/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: 8:30 AM–5:00 PM; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/nc/raleigh/3434-edwards-mill-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/nc/raleigh/3434-edwards-mill-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "The UPS Store — 404 E Six Forks Rd",
+      "area": "Raleigh · E Six Forks Rd (27609)",
+      "address": "404 E Six Forks Rd Suite 191, Raleigh, NC 27609",
+      "phone": "(919) 322-1420",
+      "website": "https://locations.theupsstore.com/nc/raleigh/404-e-six-forks-rd",
+      "bookingUrl": "https://locations.theupsstore.com/nc/raleigh/404-e-six-forks-rd/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/nc/raleigh/404-e-six-forks-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/nc/raleigh/404-e-six-forks-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "The UPS Store — 4501 New Bern Ave",
+      "area": "Raleigh · New Bern Ave (27610)",
+      "address": "4501 New Bern Ave Ste 130, Raleigh, NC 27610",
+      "phone": "(919) 255-9084",
+      "website": "https://locations.theupsstore.com/nc/raleigh/4501-new-bern-ave",
+      "bookingUrl": "https://locations.theupsstore.com/nc/raleigh/4501-new-bern-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/nc/raleigh/4501-new-bern-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/nc/raleigh/4501-new-bern-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "The UPS Store — 6588 Glenwood Ave",
+      "area": "Raleigh · Glenwood Ave (27612)",
+      "address": "6588 Glenwood Ave, Raleigh, NC 27612",
+      "phone": "(919) 847-5168",
+      "website": "https://locations.theupsstore.com/nc/raleigh/6588-glenwood-ave",
+      "bookingUrl": "https://locations.theupsstore.com/nc/raleigh/6588-glenwood-ave/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: 8:30 AM–3:00 PM; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/nc/raleigh/6588-glenwood-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/nc/raleigh/6588-glenwood-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "The UPS Store — 8105 Fayetteville Rd",
+      "area": "Raleigh · Fayetteville Rd (27603)",
+      "address": "8105 Fayetteville Rd Ste 113, Raleigh, NC 27603",
+      "phone": "(919) 900-7172",
+      "website": "https://locations.theupsstore.com/nc/raleigh/8105-fayetteville-rd",
+      "bookingUrl": "https://locations.theupsstore.com/nc/raleigh/8105-fayetteville-rd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "10:00 AM–5:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/nc/raleigh/8105-fayetteville-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/nc/raleigh/8105-fayetteville-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "The UPS Store — 8311 Brier Creek Pkwy",
+      "area": "Raleigh · Brier Creek Pkwy (27617)",
+      "address": "8311 Brier Creek Pkwy Suite 105, Raleigh, NC 27617",
+      "phone": "(919) 544-4546",
+      "website": "https://locations.theupsstore.com/nc/raleigh/8311-brier-creek-pkwy",
+      "bookingUrl": "https://locations.theupsstore.com/nc/raleigh/8311-brier-creek-pkwy/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: 8:30 AM–5:00 PM; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/nc/raleigh/8311-brier-creek-pkwy"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/nc/raleigh/8311-brier-creek-pkwy/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "The UPS Store — 6401 Triangle Plantation Dr",
+      "area": "Raleigh · Triangle Plantation Dr (27616)",
+      "address": "6401 Triangle Plantation Dr Ste 107, Raleigh, NC 27616",
+      "phone": "(919) 307-4147",
+      "website": "https://locations.theupsstore.com/nc/raleigh/6401-triangle-plantation-dr",
+      "bookingUrl": "https://locations.theupsstore.com/nc/raleigh/6401-triangle-plantation-dr/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "11:00 AM–4:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/nc/raleigh/6401-triangle-plantation-dr"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/nc/raleigh/6401-triangle-plantation-dr/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    }
+  ]
+}
