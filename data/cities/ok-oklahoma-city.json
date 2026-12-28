@@ -1,0 +1,516 @@
+{
+  "slug": "ok-oklahoma-city",
+  "city": "Oklahoma City",
+  "citySlug": "oklahoma-city",
+  "state": "OK",
+  "stateName": "Oklahoma",
+  "focus": "Oklahoma City, Oklahoma — UPS Store mailbox locations in Oklahoma City and nearby Edmond, Moore, Midwest City and Norman",
+  "lastUpdated": "2026-12-27",
+  "intro": "This first Oklahoma City page lists 12 UPS Store private mailbox locations, checked on official pages on December 27, 2026: 7 in Oklahoma City and 5 in nearby Edmond, Moore, Midwest City and Norman. Each store has an official location page with staffed hours and a mailbox-services page stating that it accepts packages from all carriers. The store at 2119 Riverwalk Dr is closed on Sundays; the other listed stores publish Sunday hours. None of the mailbox pages confirms 24-hour access at that specific store; they only mention 24-hour access “at participating locations.” The stores do not publish mailbox prices on the pages checked, so ask before signing up. Independent mailbox shops, virtual mailbox providers and USPS PO Boxes are not covered yet. Box availability can change; confirm with the store.",
+  "listings": [
+    {
+      "name": "The UPS Store — 100 Oklahoma City Blvd",
+      "area": "Oklahoma City · Oklahoma City Blvd (73109)",
+      "address": "100 Oklahoma City Blvd, Oklahoma City, OK 73109",
+      "phone": "(405) 768-4170",
+      "website": "https://locations.theupsstore.com/ok/oklahoma-city/100-oklahoma-city-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/ok/oklahoma-city/100-oklahoma-city-blvd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: 8:00 AM–3:00 PM; 2027-01-01: Closed; 2027-01-18: 8:00 AM–6:30 PM."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ok/oklahoma-city/100-oklahoma-city-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ok/oklahoma-city/100-oklahoma-city-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "The UPS Store — 10600 S Pennsylvania Ave",
+      "area": "Oklahoma City · S Pennsylvania Ave (73170)",
+      "address": "10600 S Pennsylvania Ave Ste 16, Oklahoma City, OK 73170",
+      "phone": "(405) 735-2877",
+      "website": "https://locations.theupsstore.com/ok/oklahoma-city/10600-s-pennsylvania-ave",
+      "bookingUrl": "https://locations.theupsstore.com/ok/oklahoma-city/10600-s-pennsylvania-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ok/oklahoma-city/10600-s-pennsylvania-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ok/oklahoma-city/10600-s-pennsylvania-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "The UPS Store — 12101 N Macarthur Blvd",
+      "area": "Oklahoma City · N Macarthur Blvd (73162)",
+      "address": "12101 N Macarthur Blvd Ste A, Oklahoma City, OK 73162",
+      "phone": "(405) 384-3032",
+      "website": "https://locations.theupsstore.com/ok/oklahoma-city/12101-n-macarthur-blvd",
+      "bookingUrl": "https://locations.theupsstore.com/ok/oklahoma-city/12101-n-macarthur-blvd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ok/oklahoma-city/12101-n-macarthur-blvd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ok/oklahoma-city/12101-n-macarthur-blvd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "The UPS Store — 3000 W Memorial Rd",
+      "area": "Oklahoma City · W Memorial Rd (73120)",
+      "address": "3000 W Memorial Rd Ste 123, Oklahoma City, OK 73120",
+      "phone": "(405) 246-0745",
+      "website": "https://locations.theupsstore.com/ok/oklahoma-city/3000-w-memorial-rd",
+      "bookingUrl": "https://locations.theupsstore.com/ok/oklahoma-city/3000-w-memorial-rd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–4:30 PM",
+        "sunday": "10:30 AM–3:30 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: 8:00 AM–3:00 PM; 2027-01-01: Closed; 2027-01-18: 8:00 AM–6:30 PM."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ok/oklahoma-city/3000-w-memorial-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ok/oklahoma-city/3000-w-memorial-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "The UPS Store — 4 NE 10th St",
+      "area": "Oklahoma City · NE 10th St (73104)",
+      "address": "4 NE 10th St, Oklahoma City, OK 73104",
+      "phone": "(405) 488-0794",
+      "website": "https://locations.theupsstore.com/ok/oklahoma-city/4-ne-10th-st",
+      "bookingUrl": "https://locations.theupsstore.com/ok/oklahoma-city/4-ne-10th-st/mailbox-services",
+      "hours": {
+        "monday": "7:30 AM–6:30 PM",
+        "tuesday": "7:30 AM–6:30 PM",
+        "wednesday": "7:30 AM–6:30 PM",
+        "thursday": "7:30 AM–6:30 PM",
+        "friday": "7:30 AM–6:30 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: 7:30 AM–5:00 PM; 2027-01-01: 10:00 AM–5:00 PM; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ok/oklahoma-city/4-ne-10th-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ok/oklahoma-city/4-ne-10th-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "The UPS Store — 5030 N May Ave",
+      "area": "Oklahoma City · N May Ave (73112)",
+      "address": "5030 N May Ave, Oklahoma City, OK 73112",
+      "phone": "(405) 942-1677",
+      "website": "https://locations.theupsstore.com/ok/oklahoma-city/5030-n-may-ave",
+      "bookingUrl": "https://locations.theupsstore.com/ok/oklahoma-city/5030-n-may-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ok/oklahoma-city/5030-n-may-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ok/oklahoma-city/5030-n-may-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "The UPS Store — 5830 NW Expressway",
+      "area": "Oklahoma City · NW Expressway (73132)",
+      "address": "5830 NW Expressway, Oklahoma City, OK 73132",
+      "phone": "(405) 728-2526",
+      "website": "https://locations.theupsstore.com/ok/oklahoma-city/5830-nw-expressway",
+      "bookingUrl": "https://locations.theupsstore.com/ok/oklahoma-city/5830-nw-expressway/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ok/oklahoma-city/5830-nw-expressway"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ok/oklahoma-city/5830-nw-expressway/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "The UPS Store — 1050 E 2nd St",
+      "area": "Edmond · E 2nd St (73034)",
+      "address": "1050 E 2nd St, Edmond, OK 73034",
+      "phone": "(405) 359-2226",
+      "website": "https://locations.theupsstore.com/ok/edmond/1050-e-2nd-st",
+      "bookingUrl": "https://locations.theupsstore.com/ok/edmond/1050-e-2nd-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ok/edmond/1050-e-2nd-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ok/edmond/1050-e-2nd-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "The UPS Store — 1205 S Air Depot",
+      "area": "Midwest City · S Air Depot (73110)",
+      "address": "1205 S Air Depot, Midwest City, OK 73110",
+      "phone": "(405) 736-6100",
+      "website": "https://locations.theupsstore.com/ok/midwest-city/1205-s-air-depot",
+      "bookingUrl": "https://locations.theupsstore.com/ok/midwest-city/1205-s-air-depot/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–2:30 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ok/midwest-city/1205-s-air-depot"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ok/midwest-city/1205-s-air-depot/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "The UPS Store — 2011 W Danforth Rd",
+      "area": "Edmond · W Danforth Rd (73003)",
+      "address": "2011 W Danforth Rd, Edmond, OK 73003",
+      "phone": "(405) 562-2148",
+      "website": "https://locations.theupsstore.com/ok/edmond/2011-w-danforth-rd",
+      "bookingUrl": "https://locations.theupsstore.com/ok/edmond/2011-w-danforth-rd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–2:30 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ok/edmond/2011-w-danforth-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ok/edmond/2011-w-danforth-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "The UPS Store — 2119 Riverwalk Dr",
+      "area": "Moore · Riverwalk Dr (73160)",
+      "address": "2119 Riverwalk Dr, Moore, OK 73160",
+      "phone": "(405) 735-2500",
+      "website": "https://locations.theupsstore.com/ok/moore/2119-riverwalk-dr",
+      "bookingUrl": "https://locations.theupsstore.com/ok/moore/2119-riverwalk-dr/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ok/moore/2119-riverwalk-dr"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ok/moore/2119-riverwalk-dr/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "The UPS Store — 3334 W Main St",
+      "area": "Norman · W Main St (73072)",
+      "address": "3334 W Main St, Norman, OK 73072",
+      "phone": "(405) 364-1109",
+      "website": "https://locations.theupsstore.com/ok/norman/3334-w-main-st",
+      "bookingUrl": "https://locations.theupsstore.com/ok/norman/3334-w-main-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ok/norman/3334-w-main-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ok/norman/3334-w-main-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    }
+  ]
+}
