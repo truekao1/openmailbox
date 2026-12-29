@@ -1,0 +1,432 @@
+{
+  "slug": "ky-louisville",
+  "city": "Louisville",
+  "citySlug": "louisville",
+  "state": "KY",
+  "stateName": "Kentucky",
+  "focus": "Louisville, Kentucky — UPS Store mailbox locations within Louisville",
+  "lastUpdated": "2026-12-28",
+  "intro": "This first Louisville page lists 10 UPS Store private mailbox locations with Louisville addresses, checked on official pages on December 28, 2026. Each store has an official location page with staffed hours and a mailbox-services page stating that it accepts packages from all carriers. The stores at 291 N Hubbards Ln Ste 172, 3131 S 2nd St, 325 W Main St Waterfront Plaza Ste 150 and 657 So Hurstbourne Pkwy are closed on Sundays; the other listed stores publish Sunday hours. None of the mailbox pages confirms 24-hour access at that specific store; they only mention 24-hour access “at participating locations.” The stores do not publish mailbox prices on the pages checked, so ask before signing up. Independent mailbox shops, virtual mailbox providers and USPS PO Boxes are not covered yet. Box availability can change; confirm with the store.",
+  "listings": [
+    {
+      "name": "The UPS Store — 291 N Hubbards Ln",
+      "area": "Louisville · N Hubbards Ln (40207)",
+      "address": "291 N Hubbards Ln Ste 172, Louisville, KY 40207",
+      "phone": "(502) 897-6058",
+      "website": "https://locations.theupsstore.com/ky/louisville/291-n-hubbards-ln",
+      "bookingUrl": "https://locations.theupsstore.com/ky/louisville/291-n-hubbards-ln/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–4:30 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: 8:30 AM–5:00 PM; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ky/louisville/291-n-hubbards-ln"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ky/louisville/291-n-hubbards-ln/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "The UPS Store — 3044 Bardstown Rd",
+      "area": "Louisville · Bardstown Rd (40205)",
+      "address": "3044 Bardstown Rd, Louisville, KY 40205",
+      "phone": "(502) 451-5335",
+      "website": "https://locations.theupsstore.com/ky/louisville/3044-bardstown-rd",
+      "bookingUrl": "https://locations.theupsstore.com/ky/louisville/3044-bardstown-rd/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: 8:30 AM–3:00 PM; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ky/louisville/3044-bardstown-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ky/louisville/3044-bardstown-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "The UPS Store — 3131 S 2nd St",
+      "area": "Louisville · S 2nd St (40208)",
+      "address": "3131 S 2nd St, Louisville, KY 40208",
+      "phone": "(502) 368-2353",
+      "website": "https://locations.theupsstore.com/ky/louisville/3131-s-2nd-st",
+      "bookingUrl": "https://locations.theupsstore.com/ky/louisville/3131-s-2nd-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ky/louisville/3131-s-2nd-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ky/louisville/3131-s-2nd-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "The UPS Store — 325 W Main St Waterfront Plaza",
+      "area": "Louisville · W Main St Waterfront Plaza (40202)",
+      "address": "325 W Main St Waterfront Plaza Ste 150, Louisville, KY 40202",
+      "phone": "(502) 583-3784",
+      "website": "https://locations.theupsstore.com/ky/louisville/325-w-main-st-waterfront-plaza",
+      "bookingUrl": "https://locations.theupsstore.com/ky/louisville/325-w-main-st-waterfront-plaza/mailbox-services",
+      "hours": {
+        "monday": "7:30 AM–6:30 PM",
+        "tuesday": "7:30 AM–6:30 PM",
+        "wednesday": "7:30 AM–6:30 PM",
+        "thursday": "7:30 AM–6:30 PM",
+        "friday": "7:30 AM–6:30 PM",
+        "saturday": "10:00 AM–2:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ky/louisville/325-w-main-st-waterfront-plaza"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ky/louisville/325-w-main-st-waterfront-plaza/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "The UPS Store — 4621 Outer Loop",
+      "area": "Louisville · Outer Loop (40219)",
+      "address": "4621 Outer Loop, Louisville, KY 40219",
+      "phone": "(502) 966-0095",
+      "website": "https://locations.theupsstore.com/ky/louisville/4621-outer-loop",
+      "bookingUrl": "https://locations.theupsstore.com/ky/louisville/4621-outer-loop/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:30 PM",
+        "tuesday": "9:00 AM–7:30 PM",
+        "wednesday": "9:00 AM–7:30 PM",
+        "thursday": "9:00 AM–7:30 PM",
+        "friday": "9:00 AM–7:30 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "10:00 AM–3:30 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: 9:00 AM–6:00 PM; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ky/louisville/4621-outer-loop"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ky/louisville/4621-outer-loop/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "The UPS Store — 4949 Brownsboro Rd",
+      "area": "Louisville · Brownsboro Rd (40222)",
+      "address": "4949 Brownsboro Rd, Louisville, KY 40222",
+      "phone": "(502) 327-9646",
+      "website": "https://locations.theupsstore.com/ky/louisville/4949-brownsboro-rd",
+      "bookingUrl": "https://locations.theupsstore.com/ky/louisville/4949-brownsboro-rd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:30 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ky/louisville/4949-brownsboro-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ky/louisville/4949-brownsboro-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "The UPS Store — 657 So Hurstbourne Pkwy",
+      "area": "Louisville · So Hurstbourne Pkwy (40222)",
+      "address": "657 So Hurstbourne Pkwy, Louisville, KY 40222",
+      "phone": "(502) 339-7774",
+      "website": "https://locations.theupsstore.com/ky/louisville/657-so-hurstbourne-pkwy",
+      "bookingUrl": "https://locations.theupsstore.com/ky/louisville/657-so-hurstbourne-pkwy/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:30 AM–3:30 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ky/louisville/657-so-hurstbourne-pkwy"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ky/louisville/657-so-hurstbourne-pkwy/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "The UPS Store — 743 E Broadway",
+      "area": "Louisville · E Broadway (40202)",
+      "address": "743 E Broadway, Louisville, KY 40202",
+      "phone": "(502) 584-2802",
+      "website": "https://locations.theupsstore.com/ky/louisville/743-e-broadway",
+      "bookingUrl": "https://locations.theupsstore.com/ky/louisville/743-e-broadway/mailbox-services",
+      "hours": {
+        "monday": "7:30 AM–6:30 PM",
+        "tuesday": "7:30 AM–6:30 PM",
+        "wednesday": "7:30 AM–6:30 PM",
+        "thursday": "7:30 AM–6:30 PM",
+        "friday": "7:30 AM–6:30 PM",
+        "saturday": "10:00 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ky/louisville/743-e-broadway"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ky/louisville/743-e-broadway/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "The UPS Store — 9462 Brownsboro Rd",
+      "area": "Louisville · Brownsboro Rd (40241)",
+      "address": "9462 Brownsboro Rd, Louisville, KY 40241",
+      "phone": "(502) 327-0848",
+      "website": "https://locations.theupsstore.com/ky/louisville/9462-brownsboro-rd",
+      "bookingUrl": "https://locations.theupsstore.com/ky/louisville/9462-brownsboro-rd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ky/louisville/9462-brownsboro-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ky/louisville/9462-brownsboro-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "The UPS Store — 974 Breckenridge Ln",
+      "area": "Louisville · Breckenridge Ln (40207)",
+      "address": "974 Breckenridge Ln, Louisville, KY 40207",
+      "phone": "(502) 894-0771",
+      "website": "https://locations.theupsstore.com/ky/louisville/974-breckenridge-ln",
+      "bookingUrl": "https://locations.theupsstore.com/ky/louisville/974-breckenridge-ln/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:30 PM",
+        "tuesday": "9:00 AM–7:30 PM",
+        "wednesday": "9:00 AM–7:30 PM",
+        "thursday": "9:00 AM–7:30 PM",
+        "friday": "9:00 AM–7:30 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ky/louisville/974-breckenridge-ln"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ky/louisville/974-breckenridge-ln/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    }
+  ]
+}
