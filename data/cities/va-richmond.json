@@ -1,0 +1,474 @@
+{
+  "slug": "va-richmond",
+  "city": "Richmond",
+  "citySlug": "richmond",
+  "state": "VA",
+  "stateName": "Virginia",
+  "focus": "Richmond, Virginia — UPS Store mailbox locations in Richmond, Midlothian, Chesterfield and Mechanicsville",
+  "lastUpdated": "2026-12-29",
+  "intro": "This first Richmond page lists 11 UPS Store private mailbox locations: five with Richmond addresses and six in nearby Midlothian, Chesterfield and Mechanicsville, checked on official pages on December 29, 2026. Each store has an official location page with staffed hours and a mailbox-services page stating that it accepts packages from all carriers. The stores at 3126 W Cary Street, 9702 Gayton Rd, 14241 Midlothian Turnpike and 8005-C Creighton Pkwy are closed on Sundays; the other listed stores publish Sunday hours. None of the mailbox pages confirms 24-hour access at that specific store; they only mention 24-hour access “at participating locations.” The stores do not publish mailbox prices on the pages checked, so ask before signing up. Independent mailbox shops, virtual mailbox providers and USPS PO Boxes are not covered yet. Box availability can change; confirm with the store.",
+  "listings": [
+    {
+      "name": "The UPS Store — 3126 W Cary Street",
+      "area": "Richmond · W Cary Street (23221)",
+      "address": "3126 W Cary Street, Richmond, VA 23221",
+      "phone": "(804) 254-2902",
+      "website": "https://locations.theupsstore.com/va/richmond/3126-w-cary-street",
+      "bookingUrl": "https://locations.theupsstore.com/va/richmond/3126-w-cary-street/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: 8:00 AM–6:30 PM; 2027-01-01: Closed; 2027-01-18: 8:30 AM–6:30 PM."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/va/richmond/3126-w-cary-street"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/va/richmond/3126-w-cary-street/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "The UPS Store — 3420 Pump Rd",
+      "area": "Richmond · Pump Rd (23233)",
+      "address": "3420 Pump Rd, Richmond, VA 23233",
+      "phone": "(804) 360-0189",
+      "website": "https://locations.theupsstore.com/va/richmond/3420-pump-rd",
+      "bookingUrl": "https://locations.theupsstore.com/va/richmond/3420-pump-rd/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "1:00 PM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/va/richmond/3420-pump-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/va/richmond/3420-pump-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "The UPS Store — 5806 Grove Ave",
+      "area": "Richmond · Grove Ave (23226)",
+      "address": "5806 Grove Ave, Richmond, VA 23226",
+      "phone": "(804) 673-1781",
+      "website": "https://locations.theupsstore.com/va/richmond/5806-grove-ave",
+      "bookingUrl": "https://locations.theupsstore.com/va/richmond/5806-grove-ave/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: 8:30 AM–3:00 PM; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/va/richmond/5806-grove-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/va/richmond/5806-grove-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "The UPS Store — 7330 Staples Mill Rd",
+      "area": "Richmond · Staples Mill Rd (23228)",
+      "address": "7330 Staples Mill Rd, Richmond, VA 23228",
+      "phone": "(804) 266-3477",
+      "website": "https://locations.theupsstore.com/va/richmond/7330-staples-mill-rd",
+      "bookingUrl": "https://locations.theupsstore.com/va/richmond/7330-staples-mill-rd/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "1:00 PM–5:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/va/richmond/7330-staples-mill-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/va/richmond/7330-staples-mill-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "The UPS Store — 9702 Gayton Rd",
+      "area": "Richmond · Gayton Rd (23238)",
+      "address": "9702 Gayton Rd, Richmond, VA 23238",
+      "phone": "(804) 740-2986",
+      "website": "https://locations.theupsstore.com/va/richmond/9702-gayton-rd",
+      "bookingUrl": "https://locations.theupsstore.com/va/richmond/9702-gayton-rd/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: 8:30 AM–3:00 PM; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/va/richmond/9702-gayton-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/va/richmond/9702-gayton-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "The UPS Store — 12220 Chattanooga Plaza",
+      "area": "Midlothian · Chattanooga Plaza (23112)",
+      "address": "12220 Chattanooga Plaza, Midlothian, VA 23112",
+      "phone": "(804) 745-8870",
+      "website": "https://locations.theupsstore.com/va/midlothian/12220-chattanooga-plaza",
+      "bookingUrl": "https://locations.theupsstore.com/va/midlothian/12220-chattanooga-plaza/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: 8:30 AM–3:00 PM; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/va/midlothian/12220-chattanooga-plaza"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/va/midlothian/12220-chattanooga-plaza/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "The UPS Store — 14241 Midlothian Turnpike",
+      "area": "Midlothian · Midlothian Turnpike (23113)",
+      "address": "14241 Midlothian Turnpike, Midlothian, VA 23113",
+      "phone": "(804) 379-7608",
+      "website": "https://locations.theupsstore.com/va/midlothian/14241-midlothian-turnpike",
+      "bookingUrl": "https://locations.theupsstore.com/va/midlothian/14241-midlothian-turnpike/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: 8:30 AM–3:00 PM; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/va/midlothian/14241-midlothian-turnpike"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/va/midlothian/14241-midlothian-turnpike/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "The UPS Store — 6933 Commons Plaza",
+      "area": "Chesterfield · Commons Plaza (23832)",
+      "address": "6933 Commons Plaza, Chesterfield, VA 23832",
+      "phone": "(804) 751-0505",
+      "website": "https://locations.theupsstore.com/va/chesterfield/6933-commons-plaza",
+      "bookingUrl": "https://locations.theupsstore.com/va/chesterfield/6933-commons-plaza/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/va/chesterfield/6933-commons-plaza"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/va/chesterfield/6933-commons-plaza/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "The UPS Store — 7305 Hancock Village Dr",
+      "area": "Chesterfield · Hancock Village Dr (23832)",
+      "address": "7305 Hancock Village Dr, Chesterfield, VA 23832",
+      "phone": "(804) 739-9125",
+      "website": "https://locations.theupsstore.com/va/chesterfield/7305-hancock-village-dr",
+      "bookingUrl": "https://locations.theupsstore.com/va/chesterfield/7305-hancock-village-dr/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:30 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/va/chesterfield/7305-hancock-village-dr"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/va/chesterfield/7305-hancock-village-dr/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "The UPS Store — 8005-C Creighton Pkwy",
+      "area": "Mechanicsville · Creighton Pkwy (23111)",
+      "address": "8005-C Creighton Pkwy, Mechanicsville, VA 23111",
+      "phone": "(804) 746-3007",
+      "website": "https://locations.theupsstore.com/va/mechanicsville/8005-c-creighton-pkwy",
+      "bookingUrl": "https://locations.theupsstore.com/va/mechanicsville/8005-c-creighton-pkwy/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:00 AM–3:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/va/mechanicsville/8005-c-creighton-pkwy"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/va/mechanicsville/8005-c-creighton-pkwy/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "The UPS Store — 9369 Atlee Rd",
+      "area": "Mechanicsville · Atlee Rd (23116)",
+      "address": "9369 Atlee Rd Suite 3101 B, Mechanicsville, VA 23116",
+      "phone": "(804) 789-0270",
+      "website": "https://locations.theupsstore.com/va/mechanicsville/9369-atlee-rd",
+      "bookingUrl": "https://locations.theupsstore.com/va/mechanicsville/9369-atlee-rd/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "9:00 AM–3:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. Upcoming holiday hours listed on the page: 2026-12-31: Closed; 2027-01-01: Closed; 2027-01-18: Closed."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement. It does not list individual carrier names. Confirm any size or signing limits with the store.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Box availability is not published as live inventory. Confirm with the store that a box is actually open.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/va/mechanicsville/9369-atlee-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/va/mechanicsville/9369-atlee-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    }
+  ]
+}
