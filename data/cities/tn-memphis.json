@@ -1,0 +1,478 @@
+{
+  "slug": "tn-memphis",
+  "city": "Memphis",
+  "citySlug": "memphis",
+  "state": "TN",
+  "stateName": "Tennessee",
+  "focus": "Memphis, Tennessee — private mailbox stores in Memphis, Cordova, Germantown, Collierville and Bartlett",
+  "lastUpdated": "2026-12-30",
+  "intro": "This first Memphis page lists 11 private mailbox stores checked on December 30, 2026: an independent pack-and-ship store in Midtown Memphis and ten UPS Store locations in Memphis and the nearby communities of Cordova, Germantown, Collierville and Bartlett. It is not a complete list of every mailbox service in the metro area. Confirm mailbox availability and after-hours access with the store before visiting.",
+  "listings": [
+    {
+      "name": "The Mail Center",
+      "area": "Memphis · Midtown (38104)",
+      "address": "1910 Madison Ave, Memphis, TN 38104",
+      "phone": "(901) 725-9173",
+      "website": "https://mailcentermemphis.com/",
+      "bookingUrl": "https://mailcentermemphis.com/mail-box-rental/",
+      "hours": {
+        "monday": "10:00 AM–5:00 PM",
+        "tuesday": "10:00 AM–5:00 PM",
+        "wednesday": "10:00 AM–5:00 PM",
+        "thursday": "10:00 AM–5:00 PM",
+        "friday": "10:00 AM–5:00 PM",
+        "saturday": "10:00 AM–2:00 PM",
+        "sunday": "Not published",
+        "notes": "The official About page says the store is open six days a week, Monday–Friday and Saturday. It does not separately list Sunday hours."
+      },
+      "carriers": [
+        "All major carriers"
+      ],
+      "carriersNotes": "The official mailbox rental page says “We accept mail and packages from all major carriers.”",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": true,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "Rentals include a street address and the option to call in to check for mail. Digital mailboxes are available through iPostal1, with scanning, forwarding or in-store pickup. The mailbox page mentions customers who need 24-hour access but does not clearly state that every mailbox has it; ask the store about after-hours access. Confirm with the store that a box is available.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "The Mail Center mailbox rental",
+          "url": "https://mailcentermemphis.com/mail-box-rental/"
+        },
+        {
+          "label": "The Mail Center about page (hours)",
+          "url": "https://mailcentermemphis.com/about-us/"
+        },
+        {
+          "label": "The Mail Center digital mailbox rental",
+          "url": "https://mailcentermemphis.com/digital-mailbox-rental/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "The UPS Store — 1498 Union Ave",
+      "area": "Memphis · Union Ave (38104)",
+      "address": "1498 Union Ave, Memphis, TN 38104",
+      "phone": "(901) 602-2800",
+      "website": "https://locations.theupsstore.com/tn/memphis/1498-union-ave",
+      "bookingUrl": "https://locations.theupsstore.com/tn/memphis/1498-union-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tn/memphis/1498-union-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tn/memphis/1498-union-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "The UPS Store — 111 S Highland",
+      "area": "Memphis · S Highland (38111)",
+      "address": "111 S Highland, Memphis, TN 38111",
+      "phone": "(901) 324-7282",
+      "website": "https://locations.theupsstore.com/tn/memphis/111-s-highland",
+      "bookingUrl": "https://locations.theupsstore.com/tn/memphis/111-s-highland/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tn/memphis/111-s-highland"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tn/memphis/111-s-highland/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "The UPS Store — 4728 Spottswood Ave",
+      "area": "Memphis · Spottswood Ave (38117)",
+      "address": "4728 Spottswood Ave, Memphis, TN 38117",
+      "phone": "(901) 684-6245",
+      "website": "https://locations.theupsstore.com/tn/memphis/4728-spottswood-ave",
+      "bookingUrl": "https://locations.theupsstore.com/tn/memphis/4728-spottswood-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tn/memphis/4728-spottswood-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tn/memphis/4728-spottswood-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "The UPS Store — 3750 Hacks Cross Road",
+      "area": "Memphis · Hacks Cross Road (38125)",
+      "address": "3750 Hacks Cross Road Ste 102, Memphis, TN 38125",
+      "phone": "(901) 759-2060",
+      "website": "https://locations.theupsstore.com/tn/memphis/3750-hacks-cross-road",
+      "bookingUrl": "https://locations.theupsstore.com/tn/memphis/3750-hacks-cross-road/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tn/memphis/3750-hacks-cross-road"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tn/memphis/3750-hacks-cross-road/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "The UPS Store — 1779 Kirby Pkwy",
+      "area": "Memphis · Kirby Pkwy (38138)",
+      "address": "1779 Kirby Pkwy #1, Memphis, TN 38138",
+      "phone": "(901) 624-7538",
+      "website": "https://locations.theupsstore.com/tn/memphis/1779-kirby-pkwy",
+      "bookingUrl": "https://locations.theupsstore.com/tn/memphis/1779-kirby-pkwy/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tn/memphis/1779-kirby-pkwy"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tn/memphis/1779-kirby-pkwy/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "The UPS Store — 9245 Poplar Ave",
+      "area": "Germantown · Poplar Ave (38138)",
+      "address": "9245 Poplar Ave Ste 5, Germantown, TN 38138",
+      "phone": "(901) 624-9701",
+      "website": "https://locations.theupsstore.com/tn/germantown/9245-poplar-ave",
+      "bookingUrl": "https://locations.theupsstore.com/tn/germantown/9245-poplar-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tn/germantown/9245-poplar-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tn/germantown/9245-poplar-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "The UPS Store — 2095 Exeter Rd",
+      "area": "Germantown · Exeter Rd (38138)",
+      "address": "2095 Exeter Rd Ste 80, Germantown, TN 38138",
+      "phone": "(901) 756-1618",
+      "website": "https://locations.theupsstore.com/tn/germantown/2095-exeter-rd",
+      "bookingUrl": "https://locations.theupsstore.com/tn/germantown/2095-exeter-rd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tn/germantown/2095-exeter-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tn/germantown/2095-exeter-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "The UPS Store — 875 W Poplar",
+      "area": "Collierville · W Poplar (38017)",
+      "address": "875 W Poplar Ste 23, Collierville, TN 38017",
+      "phone": "(901) 854-5950",
+      "website": "https://locations.theupsstore.com/tn/collierville/875-w-poplar",
+      "bookingUrl": "https://locations.theupsstore.com/tn/collierville/875-w-poplar/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tn/collierville/875-w-poplar"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tn/collierville/875-w-poplar/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "The UPS Store — 6025 Stage Rd",
+      "area": "Bartlett · Stage Rd (38134)",
+      "address": "6025 Stage Rd Ste 42, Bartlett, TN 38134",
+      "phone": "(901) 385-8701",
+      "website": "https://locations.theupsstore.com/tn/bartlett/6025-stage-rd",
+      "bookingUrl": "https://locations.theupsstore.com/tn/bartlett/6025-stage-rd/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tn/bartlett/6025-stage-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tn/bartlett/6025-stage-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "The UPS Store — 1138 N Germantown Pkwy",
+      "area": "Cordova · N Germantown Pkwy (38016)",
+      "address": "1138 N Germantown Pkwy Ste 101, Cordova, TN 38016",
+      "phone": "(901) 757-1144",
+      "website": "https://locations.theupsstore.com/tn/cordova/1138-n-germantown-pkwy",
+      "bookingUrl": "https://locations.theupsstore.com/tn/cordova/1138-n-germantown-pkwy/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.” and that mailbox customers can receive packages from any carrier with a mailbox agreement.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/tn/cordova/1138-n-germantown-pkwy"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/tn/cordova/1138-n-germantown-pkwy/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    }
+  ]
+}
