@@ -1,0 +1,473 @@
+{
+  "slug": "ut-salt-lake-city",
+  "city": "Salt Lake City",
+  "citySlug": "salt-lake-city",
+  "state": "UT",
+  "stateName": "Utah",
+  "focus": "Salt Lake City, Utah — private and virtual mailbox stores in Salt Lake City, South Salt Lake, Murray, West Jordan and Millcreek",
+  "lastUpdated": "2026-12-31",
+  "intro": "This first Salt Lake City page lists 11 mailbox stores checked on December 31, 2026: an independent pack-and-ship store in South Salt Lake, a virtual mailbox provider, and nine UPS Store locations in Salt Lake City and nearby Murray, West Jordan and Millcreek. It is not a complete list of every mailbox service in the metro area. Confirm mailbox availability and after-hours access with the store before visiting.",
+  "listings": [
+    {
+      "name": "Boxey",
+      "area": "South Salt Lake (84115)",
+      "address": "2720 S West Temple, South Salt Lake, UT 84115",
+      "phone": "(801) 738-0330",
+      "website": "https://goboxey.com/",
+      "bookingUrl": "https://goboxey.com/mailbox-application/",
+      "hours": {
+        "monday": "8:00 AM–5:00 PM",
+        "tuesday": "8:00 AM–5:00 PM",
+        "wednesday": "8:00 AM–5:00 PM",
+        "thursday": "8:00 AM–5:00 PM",
+        "friday": "8:00 AM–5:00 PM",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "notes": "Hours from the official website."
+      },
+      "carriers": [
+        "Any carrier",
+        "UPS",
+        "FedEx",
+        "USPS",
+        "Amazon"
+      ],
+      "carriersNotes": "The official website says mailboxes receive deliveries from any carrier, including UPS, FedEx, USPS, Amazon and more.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "Independent store offering a physical mailbox and key with a street address. The website says 24-hour access is coming soon. Confirm box availability with the store.",
+      "feeNotes": "As listed on 2026-12-31: small mailbox $180/yr, medium $240/yr, large $300/yr.",
+      "sources": [
+        {
+          "label": "Boxey official website",
+          "url": "https://goboxey.com/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Navis Pack & Ship of Salt Lake City",
+      "area": "Salt Lake City · Parkway Blvd (84119)",
+      "address": "2943 Parkway Blvd, Salt Lake City, UT 84119",
+      "phone": "(801) 487-1036",
+      "website": "https://www.gonavis.com/location/home/salt-lake-city/ut1032",
+      "bookingUrl": "https://www.gonavis.com/location/virtual-mailbox/salt-lake-city/ut1032",
+      "hours": {
+        "monday": "8:00 AM–5:00 PM",
+        "tuesday": "8:00 AM–5:00 PM",
+        "wednesday": "8:00 AM–5:00 PM",
+        "thursday": "8:00 AM–5:00 PM",
+        "friday": "8:00 AM–5:00 PM",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The page lists Monday–Friday hours. Weekend hours are not listed. The 24/7 reference on the page concerns online account access to mail."
+      },
+      "carriers": [
+        "UPS",
+        "FedEx",
+        "USPS",
+        "DHL"
+      ],
+      "carriersNotes": "The virtual mailbox page says customers receive mail and packages from UPS, FedEx, USPS, DHL and more.",
+      "flags": {
+        "access24": false,
+        "allCarriers": false,
+        "mailScanning": true,
+        "noWaitlist": false,
+        "virtual": true
+      },
+      "visitNotes": "Virtual mailbox signup is through iPostal1 or PostScanMail. Confirms mail and packages are delivered to the local Navis Pack & Ship.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Navis Pack & Ship virtual mailbox page",
+          "url": "https://www.gonavis.com/location/virtual-mailbox/salt-lake-city/ut1032"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "The UPS Store — 32 West 200 South",
+      "area": "Salt Lake City (84101)",
+      "address": "32 West 200 South, Salt Lake City, UT 84101",
+      "phone": "(801) 363-7100",
+      "website": "https://locations.theupsstore.com/ut/salt-lake-city/32-west-200-south",
+      "bookingUrl": "https://locations.theupsstore.com/ut/salt-lake-city/32-west-200-south/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–7:00 PM",
+        "tuesday": "8:30 AM–7:00 PM",
+        "wednesday": "8:30 AM–7:00 PM",
+        "thursday": "8:30 AM–7:00 PM",
+        "friday": "8:30 AM–7:00 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.”",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ut/salt-lake-city/32-west-200-south"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ut/salt-lake-city/32-west-200-south/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "The UPS Store — 358 S 700 E",
+      "area": "Salt Lake City (84102)",
+      "address": "358 S 700 E, Salt Lake City, UT 84102",
+      "phone": "(801) 539-8351",
+      "website": "https://locations.theupsstore.com/ut/salt-lake-city/358-s-700-e",
+      "bookingUrl": "https://locations.theupsstore.com/ut/salt-lake-city/358-s-700-e/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ. The official opening-hours data lists no Sunday opening time."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.”",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ut/salt-lake-city/358-s-700-e"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ut/salt-lake-city/358-s-700-e/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "The UPS Store — 2223 S Highland Dr",
+      "area": "Salt Lake City (84106)",
+      "address": "2223 S Highland Dr, Salt Lake City, UT 84106",
+      "phone": "(801) 485-3377",
+      "website": "https://locations.theupsstore.com/ut/salt-lake-city/2223-s-highland-dr",
+      "bookingUrl": "https://locations.theupsstore.com/ut/salt-lake-city/2223-s-highland-dr/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.”",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ut/salt-lake-city/2223-s-highland-dr"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ut/salt-lake-city/2223-s-highland-dr/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "The UPS Store — 869 East 4500 South",
+      "area": "Salt Lake City (84107)",
+      "address": "869 East 4500 South, Salt Lake City, UT 84107",
+      "phone": "(801) 269-9645",
+      "website": "https://locations.theupsstore.com/ut/salt-lake-city/869-east-4500-south",
+      "bookingUrl": "https://locations.theupsstore.com/ut/salt-lake-city/869-east-4500-south/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.”",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ut/salt-lake-city/869-east-4500-south"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ut/salt-lake-city/869-east-4500-south/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "The UPS Store — 1338 S Foothill Dr",
+      "area": "Salt Lake City (84108)",
+      "address": "1338 S Foothill Dr, Salt Lake City, UT 84108",
+      "phone": "(801) 583-8335",
+      "website": "https://locations.theupsstore.com/ut/salt-lake-city/1338-s-foothill-dr",
+      "bookingUrl": "https://locations.theupsstore.com/ut/salt-lake-city/1338-s-foothill-dr/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.”",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ut/salt-lake-city/1338-s-foothill-dr"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ut/salt-lake-city/1338-s-foothill-dr/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "The UPS Store — 4760 S Highland Dr",
+      "area": "Salt Lake City (84117)",
+      "address": "4760 S Highland Dr, Salt Lake City, UT 84117",
+      "phone": "(801) 277-1666",
+      "website": "https://locations.theupsstore.com/ut/salt-lake-city/4760-s-highland-dr",
+      "bookingUrl": "https://locations.theupsstore.com/ut/salt-lake-city/4760-s-highland-dr/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.”",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ut/salt-lake-city/4760-s-highland-dr"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ut/salt-lake-city/4760-s-highland-dr/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "The UPS Store — 5442 S 900 E",
+      "area": "Murray (84117)",
+      "address": "5442 S 900 E, Murray, UT 84117",
+      "phone": "(801) 685-2100",
+      "website": "https://locations.theupsstore.com/ut/murray/5442-s-900-e",
+      "bookingUrl": "https://locations.theupsstore.com/ut/murray/5442-s-900-e/mailbox-services",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.”",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ut/murray/5442-s-900-e"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ut/murray/5442-s-900-e/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "The UPS Store — 7103 S Redwood Road",
+      "area": "West Jordan (84084)",
+      "address": "7103 S Redwood Road, West Jordan, UT 84084",
+      "phone": "(801) 567-0200",
+      "website": "https://locations.theupsstore.com/ut/west-jordan/7103-s-redwood-road",
+      "bookingUrl": "https://locations.theupsstore.com/ut/west-jordan/7103-s-redwood-road/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.”",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ut/west-jordan/7103-s-redwood-road"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ut/west-jordan/7103-s-redwood-road/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "The UPS Store — 3081 E 3300 S",
+      "area": "Millcreek (84109)",
+      "address": "3081 E 3300 S, Millcreek, UT 84109",
+      "phone": "(801) 466-4224",
+      "website": "https://locations.theupsstore.com/ut/millcreek/3081-e-3300-s",
+      "bookingUrl": "https://locations.theupsstore.com/ut/millcreek/3081-e-3300-s/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store says “We accept packages from all carriers.”",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ut/millcreek/3081-e-3300-s"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ut/millcreek/3081-e-3300-s/mailbox-services"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    }
+  ]
+}
