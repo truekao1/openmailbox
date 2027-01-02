@@ -1,0 +1,652 @@
+{
+  "slug": "ca-fresno",
+  "city": "Fresno",
+  "citySlug": "fresno",
+  "state": "CA",
+  "stateName": "California",
+  "focus": "Fresno, California — private and virtual mailbox stores in Fresno and nearby Clovis",
+  "lastUpdated": "2027-01-01",
+  "intro": "This first Fresno page lists 15 mailbox stores checked on January 1, 2027: three independent pack-and-ship stores and seven UPS Store locations in Fresno, plus one independent pack-and-ship store and four UPS Store locations in nearby Clovis. It is not a complete list of every mailbox service in the metro area. Confirm mailbox availability and after-hours access with the store before visiting.",
+  "listings": [
+    {
+      "name": "Dash Packing & Shipping",
+      "area": "Fresno (93710)",
+      "address": "5730 N First St, Suite 105, Fresno, CA 93710",
+      "phone": "(559) 400-2908",
+      "website": "https://dashfresno.com/mailboxes",
+      "bookingUrl": "https://dashfresno.com/mailboxes",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "10:00 AM–4:00 PM",
+        "sunday": "12:00 PM–4:00 PM",
+        "notes": "Staffed store hours from the official website."
+      },
+      "carriers": [
+        "USPS",
+        "UPS",
+        "FedEx",
+        "DHL",
+        "Amazon"
+      ],
+      "carriersNotes": "The official pages say Dash accepts mail and packages from every carrier, including USPS, UPS, FedEx, DHL and Amazon.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": true,
+        "noWaitlist": false,
+        "virtual": true
+      },
+      "visitNotes": "Offers private and virtual mailboxes. Virtual mailbox customers can request scans. For a private mailbox, bring two forms of ID and complete USPS Form 1583. Confirm box availability with the store.",
+      "feeNotes": "As listed on 2027-01-01: virtual mailboxes start at $7.99/month with no long-term contract; open-and-scan services are optional.",
+      "sources": [
+        {
+          "label": "Dash Packing & Shipping official mailbox page",
+          "url": "https://dashfresno.com/mailboxes"
+        },
+        {
+          "label": "Dash Packing & Shipping official virtual mailbox page",
+          "url": "https://dashfresno.com/virtualmailbox"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Ship CV Mailroom",
+      "area": "Fresno (93711)",
+      "address": "132 W Nees Ave, Suite 106, Fresno, CA 93711",
+      "phone": "(559) 570-2937",
+      "website": "https://www.shipcv.net/",
+      "bookingUrl": "https://www.shipcv.net/Mailbox-Rental",
+      "hours": {
+        "monday": "9:30 AM–5:30 PM",
+        "tuesday": "9:30 AM–5:30 PM",
+        "wednesday": "9:30 AM–5:30 PM",
+        "thursday": "9:30 AM–5:30 PM",
+        "friday": "9:30 AM–5:30 PM",
+        "saturday": "9:30 AM–2:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed hours published by the official website for January 1–7, 2027."
+      },
+      "carriers": [
+        "USPS",
+        "UPS",
+        "FedEx",
+        "DHL",
+        "Amazon"
+      ],
+      "carriersNotes": "The official mailbox page lists mail and package receiving from USPS, UPS, FedEx, DHL, Amazon and more.",
+      "flags": {
+        "access24": false,
+        "allCarriers": false,
+        "mailScanning": true,
+        "noWaitlist": false,
+        "virtual": true
+      },
+      "visitNotes": "Offers private lock-and-key mailboxes, virtual mailboxes through partner providers, and a separate package-only receiving service. Virtual features, including opening and scanning on request, depend on the selected provider and plan. Confirm box availability with the store.",
+      "feeNotes": "As listed on 2027-01-01: private month-to-month mailboxes $19.99/month, with savings on longer-term plans; package-only receiving service $9.99/month.",
+      "sources": [
+        {
+          "label": "Ship CV Mailroom official website",
+          "url": "https://www.shipcv.net/"
+        },
+        {
+          "label": "Ship CV Mailroom official mailbox page",
+          "url": "https://www.shipcv.net/Mailbox-Rental"
+        },
+        {
+          "label": "Ship CV Mailroom official store hours",
+          "url": "https://www.shipcv.net/store-hours"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "All Postal",
+      "area": "Fresno (93711)",
+      "address": "2087 W. Shaw Ave, Fresno, CA 93711",
+      "phone": "(559) 570-5136",
+      "website": "https://www.allpostal.org/",
+      "bookingUrl": "https://www.allpostal.org/Products-Services/Mailbox-Rental",
+      "hours": {
+        "monday": "9:00 AM–5:30 PM",
+        "tuesday": "9:00 AM–5:30 PM",
+        "wednesday": "9:00 AM–5:30 PM",
+        "thursday": "9:00 AM–5:30 PM",
+        "friday": "9:00 AM–5:30 PM",
+        "saturday": "9:00 AM–5:30 PM",
+        "sunday": "Closed",
+        "notes": "Staffed hours published by the official website for January 1–7, 2027."
+      },
+      "carriers": [
+        "Post Office",
+        "UPS",
+        "FedEx",
+        "DHL",
+        "couriers"
+      ],
+      "carriersNotes": "The official mailbox page says the store accepts packages and mail from the Post Office, UPS, FedEx, DHL and couriers.",
+      "flags": {
+        "access24": false,
+        "allCarriers": false,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "Private mailbox with a street address, email and text notifications, and free package receiving. Personal mailbox customers need photo ID and address ID and complete USPS Form 1583. Confirm box availability with the store.",
+      "feeNotes": "As listed on 2027-01-01: large mailboxes $25/month for a 6-month term or $18.75/month for a 12-month term, plus a $25 setup fee; full payment for the term is collected when opening.",
+      "sources": [
+        {
+          "label": "All Postal official mailbox page",
+          "url": "https://www.allpostal.org/Products-Services/Mailbox-Rental"
+        },
+        {
+          "label": "All Postal official store hours",
+          "url": "https://www.allpostal.org/store-hours"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Clovis Pack & Ship",
+      "area": "Clovis (93612)",
+      "address": "1175 Shaw Ave, Suite 104, Sierra Pavillion Mall, Clovis, CA 93612",
+      "phone": "(559) 297-9094",
+      "website": "https://www.clovispackandship.com/",
+      "bookingUrl": "https://www.clovispackandship.com/mailbox-rental",
+      "hours": {
+        "monday": "8:30 AM–6:00 PM",
+        "tuesday": "8:30 AM–6:00 PM",
+        "wednesday": "8:30 AM–6:00 PM",
+        "thursday": "8:30 AM–6:00 PM",
+        "friday": "8:30 AM–6:00 PM",
+        "saturday": "9:00 AM–3:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed hours from the official website. The mailbox page advertises secure 24/7 access for picking up mail."
+      },
+      "carriers": [],
+      "carriersNotes": "The mailbox page checked does not name specific carriers. Confirm with the store.",
+      "flags": {
+        "access24": true,
+        "allCarriers": false,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "Personal and business mailbox rentals in Clovis with 24/7 mail pickup. Staff assist with package receiving during business hours. Confirm box availability with the store.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Clovis Pack & Ship official mailbox page",
+          "url": "https://www.clovispackandship.com/mailbox-rental"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "The UPS Store — 373 E Shaw",
+      "area": "Fresno (93710)",
+      "address": "373 E Shaw, Fresno, CA 93710",
+      "phone": "(559) 225-6153",
+      "website": "https://locations.theupsstore.com/ca/fresno/373-e-shaw",
+      "bookingUrl": "https://locations.theupsstore.com/ca/fresno/373-e-shaw/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store lists package acceptance from all carriers.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/fresno/373-e-shaw"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/fresno/373-e-shaw/mailbox-services"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "The UPS Store — 2037 W Bullard Ave",
+      "area": "Fresno (93711)",
+      "address": "2037 W Bullard Ave, Fresno, CA 93711",
+      "phone": "(559) 432-5011",
+      "website": "https://locations.theupsstore.com/ca/fresno/2037-w-bullard-ave",
+      "bookingUrl": "https://locations.theupsstore.com/ca/fresno/2037-w-bullard-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–3:00 PM",
+        "sunday": "9:00 AM–2:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store lists package acceptance from all carriers.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/fresno/2037-w-bullard-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/fresno/2037-w-bullard-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "The UPS Store — 7726 N 1st St",
+      "area": "Fresno (93720)",
+      "address": "7726 N 1st St, Fresno, CA 93720",
+      "phone": "(559) 261-2600",
+      "website": "https://locations.theupsstore.com/ca/fresno/7726-n-1st-st",
+      "bookingUrl": "https://locations.theupsstore.com/ca/fresno/7726-n-1st-st/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store lists package acceptance from all carriers.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/fresno/7726-n-1st-st"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/fresno/7726-n-1st-st/mailbox-services"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "The UPS Store — 1134 E Champlain Dr",
+      "area": "Fresno (93720)",
+      "address": "1134 E Champlain Dr, Fresno, CA 93720",
+      "phone": "(559) 412-7757",
+      "website": "https://locations.theupsstore.com/ca/fresno/1134-e-champlain-dr",
+      "bookingUrl": "https://locations.theupsstore.com/ca/fresno/1134-e-champlain-dr/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store lists package acceptance from all carriers.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/fresno/1134-e-champlain-dr"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/fresno/1134-e-champlain-dr/mailbox-services"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "The UPS Store — 700 Van Ness Ave",
+      "area": "Fresno (93721)",
+      "address": "700 Van Ness Ave, Fresno, CA 93721",
+      "phone": "(559) 272-0600",
+      "website": "https://locations.theupsstore.com/ca/fresno/700-van-ness-ave",
+      "bookingUrl": "https://locations.theupsstore.com/ca/fresno/700-van-ness-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store lists package acceptance from all carriers.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/fresno/700-van-ness-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/fresno/700-van-ness-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "The UPS Store — 6569 N Riverside Dr",
+      "area": "Fresno (93722)",
+      "address": "6569 N Riverside Dr, Fresno, CA 93722",
+      "phone": "(559) 275-4800",
+      "website": "https://locations.theupsstore.com/ca/fresno/6569-n-riverside-dr",
+      "bookingUrl": "https://locations.theupsstore.com/ca/fresno/6569-n-riverside-dr/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store lists package acceptance from all carriers.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/fresno/6569-n-riverside-dr"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/fresno/6569-n-riverside-dr/mailbox-services"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "The UPS Store — 6061 E Kings Canyon Rd",
+      "area": "Fresno (93727)",
+      "address": "6061 E Kings Canyon Rd, Fresno, CA 93727",
+      "phone": "(559) 325-4877",
+      "website": "https://locations.theupsstore.com/ca/fresno/6061-e-kings-canyon-rd",
+      "bookingUrl": "https://locations.theupsstore.com/ca/fresno/6061-e-kings-canyon-rd/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store lists package acceptance from all carriers.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/fresno/6061-e-kings-canyon-rd"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/fresno/6061-e-kings-canyon-rd/mailbox-services"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "The UPS Store — 1865 Herndon Ave",
+      "area": "Clovis (93611)",
+      "address": "1865 Herndon Ave, Clovis, CA 93611",
+      "phone": "(559) 323-7555",
+      "website": "https://locations.theupsstore.com/ca/clovis/1865-herndon-ave",
+      "bookingUrl": "https://locations.theupsstore.com/ca/clovis/1865-herndon-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store lists package acceptance from all carriers.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/clovis/1865-herndon-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/clovis/1865-herndon-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "The UPS Store — 1420 Shaw Ave",
+      "area": "Clovis (93611)",
+      "address": "1420 Shaw Ave, Clovis, CA 93611",
+      "phone": "(559) 878-2378",
+      "website": "https://locations.theupsstore.com/ca/clovis/1420-shaw-ave",
+      "bookingUrl": "https://locations.theupsstore.com/ca/clovis/1420-shaw-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "9:00 AM–3:00 PM",
+        "sunday": "Closed",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store lists package acceptance from all carriers.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/clovis/1420-shaw-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/clovis/1420-shaw-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "The UPS Store — 755 W Herndon Ave",
+      "area": "Clovis (93612)",
+      "address": "755 W Herndon Ave, Clovis, CA 93612",
+      "phone": "(559) 940-7582",
+      "website": "https://locations.theupsstore.com/ca/clovis/755-w-herndon-ave",
+      "bookingUrl": "https://locations.theupsstore.com/ca/clovis/755-w-herndon-ave/mailbox-services",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store lists package acceptance from all carriers.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/clovis/755-w-herndon-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/clovis/755-w-herndon-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "The UPS Store — 3770 Shaw Ave",
+      "area": "Clovis (93619)",
+      "address": "3770 Shaw Ave, Clovis, CA 93619",
+      "phone": "(559) 797-4220",
+      "website": "https://locations.theupsstore.com/ca/clovis/3770-shaw-ave",
+      "bookingUrl": "https://locations.theupsstore.com/ca/clovis/3770-shaw-ave/mailbox-services",
+      "hours": {
+        "monday": "8:00 AM–6:30 PM",
+        "tuesday": "8:00 AM–6:30 PM",
+        "wednesday": "8:00 AM–6:30 PM",
+        "thursday": "8:00 AM–6:30 PM",
+        "friday": "8:00 AM–6:30 PM",
+        "saturday": "10:00 AM–3:30 PM",
+        "sunday": "10:00 AM–3:00 PM",
+        "notes": "Staffed store hours from the official location page’s opening-hours data. Holiday hours can differ."
+      },
+      "carriers": [
+        "All carriers"
+      ],
+      "carriersNotes": "The official mailbox-services page for this store lists package acceptance from all carriers.",
+      "flags": {
+        "access24": false,
+        "allCarriers": true,
+        "mailScanning": false,
+        "noWaitlist": false,
+        "virtual": false
+      },
+      "visitNotes": "The mailbox-services page lists “24-hour access (at participating locations),” which does not confirm after-hours lobby access at this store. Confirm with the store that a box is available.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official location page (hours and address)",
+          "url": "https://locations.theupsstore.com/ca/clovis/3770-shaw-ave"
+        },
+        {
+          "label": "Official mailbox services page",
+          "url": "https://locations.theupsstore.com/ca/clovis/3770-shaw-ave/mailbox-services"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    }
+  ]
+}
