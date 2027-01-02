@@ -6,7 +6,7 @@
   "stateName": "California",
   "focus": "Fresno, California — private and virtual mailbox stores in Fresno and nearby Clovis",
   "lastUpdated": "2027-01-01",
-  "intro": "This first Fresno page lists 15 mailbox stores checked on January 1, 2027: three independent pack-and-ship stores and seven UPS Store locations in Fresno, plus one independent pack-and-ship store and four UPS Store locations in nearby Clovis. It is not a complete list of every mailbox service in the metro area. Confirm mailbox availability and after-hours access with the store before visiting.",
+  "intro": "This first Fresno page lists 14 mailbox stores checked on January 1, 2027: three independent pack-and-ship stores and seven UPS Store locations in Fresno, plus four UPS Store locations in nearby Clovis. It is not a complete list of every mailbox service in the metro area. Confirm mailbox availability and after-hours access with the store before visiting.",
   "listings": [
     {
       "name": "Dash Packing & Shipping",
@@ -146,42 +146,6 @@
         {
           "label": "All Postal official store hours",
           "url": "https://www.allpostal.org/store-hours"
-        }
-      ],
-      "lastChecked": "2027-01-01"
-    },
-    {
-      "name": "Clovis Pack & Ship",
-      "area": "Clovis (93612)",
-      "address": "1175 Shaw Ave, Suite 104, Sierra Pavillion Mall, Clovis, CA 93612",
-      "phone": "(559) 297-9094",
-      "website": "https://www.clovispackandship.com/",
-      "bookingUrl": "https://www.clovispackandship.com/mailbox-rental",
-      "hours": {
-        "monday": "8:30 AM–6:00 PM",
-        "tuesday": "8:30 AM–6:00 PM",
-        "wednesday": "8:30 AM–6:00 PM",
-        "thursday": "8:30 AM–6:00 PM",
-        "friday": "8:30 AM–6:00 PM",
-        "saturday": "9:00 AM–3:00 PM",
-        "sunday": "Closed",
-        "notes": "Staffed hours from the official website. The mailbox page advertises secure 24/7 access for picking up mail."
-      },
-      "carriers": [],
-      "carriersNotes": "The mailbox page checked does not name specific carriers. Confirm with the store.",
-      "flags": {
-        "access24": true,
-        "allCarriers": false,
-        "mailScanning": false,
-        "noWaitlist": false,
-        "virtual": false
-      },
-      "visitNotes": "Personal and business mailbox rentals in Clovis with 24/7 mail pickup. Staff assist with package receiving during business hours. Confirm box availability with the store.",
-      "feeNotes": null,
-      "sources": [
-        {
-          "label": "Clovis Pack & Ship official mailbox page",
-          "url": "https://www.clovispackandship.com/mailbox-rental"
         }
       ],
       "lastChecked": "2027-01-01"
